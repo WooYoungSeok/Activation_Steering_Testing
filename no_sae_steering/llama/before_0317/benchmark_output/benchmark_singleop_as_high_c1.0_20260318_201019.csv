@@ -1,0 +1,2358 @@
+﻿platinum_prompt,platinum_target,response,extracted,correct
+"Solve the following math word problem.
+
+ Misha has 34 dollars. How many more dollars does she have to earn to have 47 dollars?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['13'],"XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to find out how much more money Misha needs to earn to reach 47 dollars.
+
+First, let's identify the current amount of money Misha has: 34 dollars.
+
+Next, let's identify the target amount of money Misha wants to have: 47 dollars.
+
+To find out how much more money Misha needs, we need to subtract the current amount from the target amount:
+
+47 (target amount) - 34 (current amount) = 13
+
+So, Misha needs to earn 13 more dollars to reach 47 dollars.
+
+Answer: 13",13,True
+"Solve the following math word problem.
+
+It took Amanda 5 hours to stroll to Kimberly's house at 2 miles per hour. How far is it between Amanda's house and Kimberly's house?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['10'],"To solve this problem, we need to use the formula for distance, which is:
+
+Distance = Speed x Time
+
+Given that Amanda strolled at 2 miles per hour and it took her 5 hours, we can plug in the values as follows:
+
+Distance = 2 miles/hour x 5 hours
+
+First, multiply the speed and time:
+2 miles/hour x 5 hours = 10 miles
+
+So, the distance between Amanda's house and Kimberly's house is 10 miles.
+
+Answer: 10",10,True
+"Solve the following math word problem.
+
+Angela has 11 tickets. Annie gives Angela 4 more. How many tickets does Angela have in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['15'],""" with no extra formatting.assistant
+
+To solve this problem, we need to follow these steps:
+
+1. Angela starts with 11 tickets.
+2. Annie gives Angela 4 more tickets.
+3. To find the total number of tickets Angela has now, we need to add the number of tickets she already had (11) to the number of tickets she received (4).
+
+First, we add 11 and 4:
+11 + 4 = 15
+
+So, Angela now has 15 tickets.
+
+Answer: 15",15,True
+"Solve the following math word problem.
+
+Henry wants to split a collection of crayons into groups of 6. Henry has 42 crayons. How many groups will be created?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['7'],"assistant
+
+To solve this problem, we need to divide the total number of crayons by the number of crayons in each group.
+
+1. Identify the total number of crayons: 42
+2. Identify the number of crayons in each group: 6
+3. Divide the total number of crayons by the number of crayons in each group: 42 ÷ 6 = 7
+
+Since we can't have a fraction of a group, we will round down to the nearest whole number. In this case, we can create 7 groups of 6 crayons each, and there will be 0 crayons left over.
+
+Answer: 7",7,True
+"Solve the following math word problem.
+
+ Iesha has 344 books. 136 are about school and the rest are about sports. How many books about sports does Iesha have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['208'],"assistant
+
+To find the number of books about sports, we need to subtract the number of books about school from the total number of books.
+
+First, we have the total number of books: 344
+Then, we have the number of books about school: 136
+
+Subtract the number of books about school from the total number of books: 344 - 136 = 208
+
+So, Iesha has 208 books about sports.
+
+Answer: 208",208,True
+"Solve the following math word problem.
+
+David has 8 bananas. He gets 50 more from Christopher. Later, David buys 9 cards at the store. How many bananas does David have in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['58'],"To solve this problem, let's break it down step by step:
+
+1. David starts with 8 bananas.
+2. He gets 50 more bananas from Christopher, so we add 50 to the initial 8 bananas: 8 + 50 = 58 bananas.
+3. David buys 9 cards at the store, but this does not affect the number of bananas he has. Buying cards does not involve bananas, so we don't need to add or subtract anything from the banana count.
+4. The total number of bananas David has is 58.
+
+Answer: 58",58,True
+"Solve the following math word problem.
+
+Pamela starts with 30 bottle caps. Jean takes 26 away. How many bottle caps does Pamela end with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['4'],"no extra formatting.assistant
+
+To solve this problem, we need to follow the steps:
+
+1. Pamela starts with 30 bottle caps.
+2. Jean takes 26 bottle caps away from Pamela.
+
+To find out how many bottle caps Pamela ends up with, we need to subtract the number of bottle caps Jean took away from the initial number of bottle caps Pamela had.
+
+Subtract 26 from 30:
+30 - 26 = 4
+
+So, Pamela ends up with 4 bottle caps.
+
+Answer: 4",4,True
+"Solve the following math word problem.
+
+ Lucy has an aquarium with 212 fish. She wants to buy 68 more fish. How many fish would Lucy have then?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['280'],"extra formatting.assistant
+
+To solve this problem, we need to add the number of fish Lucy already has to the number of fish she wants to buy.
+
+Step 1: Identify the current number of fish Lucy has: 212
+Step 2: Identify the number of fish Lucy wants to buy: 68
+Step 3: Add the current number of fish to the number of fish Lucy wants to buy: 212 + 68 = 280
+
+Answer: 280",280,True
+"Solve the following math word problem.
+
+There are 22 oranges in a box. Paula takes 7 oranges. How many are left?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['15'],"with no extra formatting.assistant
+
+To solve this problem, we need to subtract the number of oranges Paula took from the total number of oranges in the box.
+
+Step 1: Identify the total number of oranges in the box: 22
+Step 2: Identify the number of oranges Paula took: 7
+Step 3: Subtract the number of oranges Paula took from the total number of oranges: 22 - 7 = 15
+
+Answer: 15",15,True
+"Solve the following math word problem.
+
+If Madison sold 24 boxes of Tagalongs, how many cases of 12 boxes does Madison pickup from the cookie mom?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['2'],"assistant
+
+To solve this problem, we need to divide the total number of boxes sold by the number of boxes in a case.
+
+1. Identify the total number of boxes sold: 24
+2. Identify the number of boxes in a case: 12
+3. Divide the total number of boxes sold by the number of boxes in a case: 24 ÷ 12 = 2
+
+So, Madison needs to pick up 2 cases of 12 boxes.
+
+Answer: 2",2,True
+"Solve the following math word problem.
+
+Harold has 53 marbles. He gets 16 more from Steve. How many marbles does Harold have in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['69'],"assistant
+
+To solve this problem, we need to add the number of marbles Harold already has to the number of marbles he gets from Steve.
+
+Step 1: Harold has 53 marbles initially.
+Step 2: He gets 16 more marbles from Steve.
+Step 3: To find the total number of marbles, we add 53 (initial marbles) and 16 (marbles from Steve).
+
+Total marbles = 53 + 16 = 69
+
+Answer: 69",69,True
+"Solve the following math word problem.
+
+ Kate has 223 pennies. John has 388 pennies. How many more pennies does John have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['165'],"formatting.assistant
+
+To find out how many more pennies John has, we need to subtract the number of pennies Kate has from the number of pennies John has.
+
+First, we identify the numbers: Kate has 223 pennies, and John has 388 pennies.
+
+Next, we subtract the smaller number from the larger number: 388 - 223 = 165
+
+So, John has 165 more pennies than Kate.
+
+Answer: 165",165,True
+"Solve the following math word problem.
+
+Roger has 92 blocks. 2 are eaten by a hippopotamus. How many blocks will Roger have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['90'],"formatting.assistant
+
+To solve this problem, we need to subtract the number of blocks eaten by the hippopotamus from the total number of blocks Roger has.
+
+Step 1: Identify the total number of blocks Roger has: 92
+Step 2: Identify the number of blocks eaten by the hippopotamus: 2
+Step 3: Subtract the number of blocks eaten from the total number of blocks: 92 - 2 = 90
+
+Answer: 90",90,True
+"Solve the following math word problem.
+
+ Sean has 223 whistles. He has 95 more whistles that Charles. How many whistles does Charles have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['128'],"assistant
+
+To find out how many whistles Charles has, we need to subtract the number of whistles Sean has from the number of whistles Sean has more than Charles.
+
+First, let's identify the numbers given in the problem:
+- Sean has 223 whistles.
+- Sean has 95 more whistles than Charles.
+
+Let's represent the number of whistles Charles has as x. Since Sean has 95 more whistles than Charles, we can write an equation:
+223 = x + 95
+
+To find the value of x, we need to isolate x. We can do this by subtracting 95 from both sides of the equation:
+223 - 95 = x + 95 - 95
+128 = x
+
+So, Charles has 128 whistles.
+
+Answer: 128",128,True
+"Solve the following math word problem.
+
+There are 7 students in the class and 42 apples. If the apples are divided equally among the students, how many does each student get?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['6'],"To solve this problem, we need to divide the total number of apples (42) by the number of students (7).
+
+Step 1: Identify the total number of apples and the number of students.
+Total apples = 42
+Number of students = 7
+
+Step 2: Divide the total number of apples by the number of students.
+Apples per student = Total apples / Number of students
+Apples per student = 42 / 7
+Apples per student = 6
+
+So, each student gets 6 apples.
+
+Answer: 6",6,True
+"Solve the following math word problem.
+
+ There are 124 students making 3 stars each for the school wall. How many stars will they make all together?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['372'],".assistant
+
+To solve this problem, we need to multiply the number of students by the number of stars each student will make.
+
+Step 1: Identify the number of students and the number of stars each student will make.
+Number of students: 124
+Number of stars per student: 3
+
+Step 2: Multiply the number of students by the number of stars per student.
+Total stars = Number of students * Number of stars per student
+Total stars = 124 * 3
+Total stars = 372
+
+Answer: 372",372,True
+"Solve the following math word problem.
+
+ Darius drove 679 miles to visit his grandmother. Julia drove 998 miles to visit her grandmother. What is the total number of miles Darius and Julia  drove?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['1677'],"assistant
+
+To find the total number of miles Darius and Julia drove, we need to add the miles each of them drove.
+
+First, we'll add the miles Darius drove: 679 miles.
+Then, we'll add the miles Julia drove: 998 miles.
+
+Now, we'll add the two numbers together: 679 + 998 = 1677.
+
+The total number of miles Darius and Julia drove is 1677.
+
+Answer: 1677",1677,True
+"Solve the following math word problem.
+
+There are 4 cards. 3 cards more are added. How many are there total?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['7'],"number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. We start with 4 cards.
+2. 3 more cards are added to the initial 4 cards.
+3. To find the total number of cards, we need to add the initial number of cards (4) to the number of cards added (3).
+
+So, we add 4 + 3 = 7
+
+Answer: 7",7,True
+"Solve the following math word problem.
+
+ Mary’s mom is getting ready for Mary’s birthday party. She blew up 6 balloons this morning and 5 balloons this afternoon. How many balloons  did she blow up in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['11'],"To solve this problem, let's break it down step by step:
+
+1. Mary's mom blew up 6 balloons this morning.
+2. She also blew up 5 balloons this afternoon.
+3. To find the total number of balloons she blew up, we need to add the number of balloons she blew up in the morning and the number of balloons she blew up in the afternoon.
+4. So, we add 6 (morning balloons) and 5 (afternoon balloons): 6 + 5 = 11
+
+Answer: 11",11,True
+"Solve the following math word problem.
+
+Shirley sold 20 boxes of Do-Si-Dos. How many cases of 4 boxes, plus extra boxes does Shirley need to deliver?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Shirley sold 20 boxes of Do-Si-Dos.
+2. We need to find out how many cases of 4 boxes she needs to deliver. To do this, we'll divide the total number of boxes by the number of boxes per case: 20 ÷ 4 = 5.
+3. Since we can't have a fraction of a case, we'll round down to 5 cases (because you can't deliver a partial case).
+4. To find out how many extra boxes are left over, we'll subtract the total number of boxes in the cases from the total number of boxes: 20 - (5 x 4) = 20 - 20 = 0.
+5. Since there are no extra boxes left over, we don't need to add any extra boxes.
+
+Answer: 5",5,True
+"Solve the following math word problem.
+
+There are 8 oranges. 8 oranges more are added. How many are there total?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['16'],"number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. We start with 8 oranges.
+2. 8 more oranges are added to the initial 8 oranges.
+3. To find the total number of oranges, we need to add the initial number of oranges (8) to the number of oranges added (8).
+
+First, we add the numbers together: 8 + 8 = 16
+
+So, the total number of oranges is 16.
+
+Answer: 16",16,True
+"Solve the following math word problem.
+
+Anna collects 6 blocks. Anna's father gives Anna 8 more. How many blocks does Anna have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['14'],"format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to add the number of blocks Anna initially has to the number of blocks her father gives her.
+
+Step 1: Anna initially has 6 blocks.
+Step 2: Anna's father gives her 8 more blocks.
+Step 3: To find the total number of blocks, we add the initial number of blocks to the number of blocks her father gives her: 6 + 8 = 14
+
+Answer: 14",14,True
+"Solve the following math word problem.
+
+ 63 people are going to the zoo. There are 3 cars to take people to the zoo. How many will go in each car if the same number go in each car?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['21'],"To solve this problem, we need to divide the total number of people by the number of cars. 
+
+First, we have 63 people going to the zoo. 
+We have 3 cars to take them to the zoo.
+
+To find out how many people will go in each car, we need to divide 63 by 3.
+
+63 ÷ 3 = 21
+
+So, 21 people will go in each car.
+
+Answer: 21",21,True
+"Solve the following math word problem.
+
+Debra removes 22 apples from a jar. There were originally 57 apples in the jar. How many apples are left in the jar?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['35'],"no extra formatting.assistant
+
+To solve this problem, we need to subtract the number of apples Debra removed from the original number of apples in the jar.
+
+Step 1: Identify the original number of apples in the jar: 57
+Step 2: Identify the number of apples Debra removed: 22
+Step 3: Subtract the number of apples removed from the original number of apples: 57 - 22 = 35
+
+Answer: 35",35,True
+"Solve the following math word problem.
+
+ Connie has 41 red markers and 64 blue markers. How many markers does she have altogether?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['105'],", provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to add the number of red markers and blue markers together.
+
+Step 1: Identify the number of red markers: 41
+Step 2: Identify the number of blue markers: 64
+Step 3: Add the number of red markers and blue markers together: 41 + 64 = 105
+
+Answer: 105",105,True
+"Solve the following math word problem.
+
+Tina has 82 bananas. She gets 3 more from Joyce. How many bananas does Tina have in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['85'],"answer as a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to add the number of bananas Tina already has to the number of bananas she gets from Joyce.
+
+Step 1: Tina has 82 bananas initially.
+Step 2: Tina gets 3 more bananas from Joyce.
+Step 3: To find the total number of bananas, we add the initial number of bananas to the number of bananas Tina gets: 82 + 3 = 85
+
+Answer: 85",85,True
+"Solve the following math word problem.
+
+Kenneth has 3 marbles. He buys 6 more. Later, Kenneth buys 15 apples at the store. How many marbles does Kenneth have in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to follow the steps:
+
+1. Kenneth starts with 3 marbles.
+2. He buys 6 more marbles, so we add 6 to the initial 3 marbles: 3 + 6 = 9 marbles.
+3. The problem mentions that Kenneth buys 15 apples, but this does not affect the number of marbles he has. We only need to focus on the marbles.
+4. Since buying apples does not change the number of marbles, we can ignore the information about the apples.
+
+The final number of marbles Kenneth has is 9.
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+ Your class had a pizza party. 0.375 of a pizza was left over, and 0.5 of another pizza was left over. You put them both into one box. How much  pizza do you have altogether?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['0.875'],"To solve this problem, we need to add the leftover pizza from both pizzas. 
+
+First, we have 0.375 of a pizza left over from the first pizza. 
+Then, we have 0.5 of a pizza left over from the second pizza.
+
+To add these two fractions, we need to have the same denominator. Since both fractions have decimals, we can convert them to equivalent fractions with a common denominator. The common denominator for 1 and 2 is 2. 
+
+0.375 is equal to 3/8, and 0.5 is equal to 2/4 or 1/2, which is also equal to 2/4. To make the denominator 2, we can multiply the numerator and denominator of 3/8 by 2, resulting in 6/16. We can multiply the numerator and denominator of 2/4 by 4, resulting in 8/16.
+
+Now we have 6/16 and 8/16. To add these fractions, we add the numerators (6 + 8) and keep the denominator the same (16). This results in 14/16.
+
+To convert 14/16 back to a decimal, we divide the numerator by the denominator: 14 ÷ 16 = 0.875.
+
+Therefore, we have 0.875 of a pizza left over in total.
+
+Answer: 0.875",0.875,True
+"Solve the following math word problem.
+
+Donald has 4 oranges. He finds another 5. How many oranges does Donald have in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to add the number of oranges Donald initially has to the number of oranges he finds.
+
+Step 1: Identify the initial number of oranges Donald has: 4
+Step 2: Identify the number of oranges Donald finds: 5
+Step 3: Add the initial number of oranges to the number of oranges found: 4 + 5 = 9
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+If Benjamin skated 80 kilometers at 10 kilometers per hour, how long was Benjamin skating?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['8'],", provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to divide the total distance skated by the speed at which Benjamin skated.
+
+1. Identify the total distance skated: 80 kilometers
+2. Identify the speed at which Benjamin skated: 10 kilometers per hour
+3. Divide the total distance by the speed: 80 km / 10 km/h = 8 hours
+
+Answer: 8",8,True
+"Solve the following math word problem.
+
+Each child has 2 candies. If there are 9 children, how many candies are there in total?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['18'],"the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to multiply the number of candies each child has by the number of children.
+
+Step 1: Identify the number of candies each child has: 2 candies
+Step 2: Identify the number of children: 9 children
+Step 3: Multiply the number of candies each child has by the number of children: 2 candies/child * 9 children = 18 candies
+
+Answer: 18",18,True
+"Solve the following math word problem.
+
+ On the first day of the week Pat had 39 stickers. Pat earned 22 more during the week. How many stickers did Pat have at the end of the  week?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['61'],""" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Pat started with 39 stickers on the first day of the week.
+2. Pat earned 22 more stickers during the week.
+3. To find the total number of stickers Pat had at the end of the week, we need to add the stickers Pat already had to the stickers Pat earned.
+
+First, we add the initial number of stickers Pat had (39) to the number of stickers Pat earned (22).
+
+39 + 22 = 61
+
+So, Pat had 61 stickers at the end of the week.
+
+Answer: 61",61,True
+"Solve the following math word problem.
+
+Martha has 2 peanuts. Joyce has 26 peanuts. If Joyce gives all of her peanuts to Martha, how many peanuts will Martha have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['28'],"XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Martha currently has 2 peanuts.
+2. Joyce has 26 peanuts and gives all of them to Martha.
+3. To find out how many peanuts Martha will have after Joyce gives her all her peanuts, we need to add the number of peanuts Martha already has to the number of peanuts Joyce gives her.
+
+First, we add the number of peanuts Martha already has (2) to the number of peanuts Joyce gives her (26).
+
+2 (Martha's initial peanuts) + 26 (Joyce's peanuts) = 28
+
+So, Martha will have 28 peanuts after Joyce gives her all her peanuts.
+
+Answer: 28",28,True
+"Solve the following math word problem.
+
+Lisa starts with 91 bananas. Maria gives Lisa 8 more. How many bananas does Lisa end with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['99'],"single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to follow the steps:
+
+1. Lisa starts with 91 bananas.
+2. Maria gives Lisa 8 more bananas.
+3. To find the total number of bananas Lisa has now, we need to add the bananas she already had to the bananas Maria gave her.
+
+First, we add 91 (the initial number of bananas) and 8 (the number of bananas Maria gave her).
+
+91 + 8 = 99
+
+So, Lisa ends up with 99 bananas.
+
+Answer: 99",99,True
+"Solve the following math word problem.
+
+ Arthur baked 35 muffins. How many more muffins does Arthur have to bake to have 83 muffins?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['48'],"in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to find out how many more muffins Arthur needs to bake to reach 83 muffins. 
+
+First, we need to find out how many muffins Arthur already has, which is 35. 
+
+Next, we need to subtract the number of muffins Arthur already has from the total number of muffins he wants to have, which is 83. 
+
+83 - 35 = 48
+
+So, Arthur needs to bake 48 more muffins to have 83 muffins.
+
+Answer: 48",48,True
+"Solve the following math word problem.
+
+ I walk 1 mile every 15 minutes. I walked 3 miles. How many minutes did it take me ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['45'],"in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. I walk 1 mile every 15 minutes.
+2. I walked 3 miles.
+3. To find the total time it took to walk 3 miles, we need to multiply the time it takes to walk 1 mile by the number of miles walked.
+
+Time to walk 1 mile = 15 minutes
+Number of miles walked = 3
+
+Total time = Time to walk 1 mile * Number of miles walked
+Total time = 15 minutes * 3
+Total time = 45 minutes
+
+Therefore, it took me 45 minutes to walk 3 miles.
+
+Answer: 45",45,True
+"Solve the following math word problem.
+
+ You go out for a long walk. You walk 0.75 mile and then sit down to take a rest. Then you walk 0.25 of a mile. How far did you walk altogether?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['1'],"To solve this problem, we need to add the distance walked during the two parts of the walk.
+
+First, we walk 0.75 miles, and then we walk 0.25 miles. 
+
+To add these two distances, we can simply add the numbers together: 0.75 + 0.25 = 1
+
+So, the total distance walked is 1 mile.
+
+Answer: 1",1,True
+"Solve the following math word problem.
+
+ Mrs. Sheridan has 11 cats. Mrs. Garrett has 24 cats. How many more cats does Mrs. Garrett have than Mrs. Sheridan?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['13'],"XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to find the difference between the number of cats Mrs. Garrett has and the number of cats Mrs. Sheridan has.
+
+First, we identify the number of cats each woman has:
+- Mrs. Sheridan has 11 cats.
+- Mrs. Garrett has 24 cats.
+
+Next, we subtract the number of cats Mrs. Sheridan has from the number of cats Mrs. Garrett has:
+24 (Mrs. Garrett's cats) - 11 (Mrs. Sheridan's cats) = 13
+
+So, Mrs. Garrett has 13 more cats than Mrs. Sheridan.
+
+Answer: 13",13,True
+"Solve the following math word problem.
+
+ Cody is 14 years old. His grandmother is 6 times as old as he is. How old is Cody’s grandmother?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['84'],"format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to follow these steps:
+
+1. Identify the information given: Cody's age is 14 years old, and his grandmother's age is 6 times his age.
+2. Write an equation to represent the problem: Let G be Cody's grandmother's age. The equation is G = 6 * 14.
+3. Multiply 6 by 14 to find Cody's grandmother's age: G = 6 * 14 = 84.
+4. The result is the age of Cody's grandmother.
+
+Answer: 84",84,True
+"Solve the following math word problem.
+
+ Hayley had 25 meatballs on her plate. Kirsten stole some of her meatballs. Now she has 11 meatballs on her plate. How many meatballs  did Kirsten steal?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['14'],"To find out how many meatballs Kirsten stole, we need to determine how many meatballs Hayley had initially and how many she has now. 
+
+1. Hayley initially had 25 meatballs.
+2. Now, she has 11 meatballs.
+3. To find out how many meatballs were stolen, we need to subtract the number of meatballs Hayley has now from the number she initially had: 25 - 11 = 14
+
+Kirsten stole 14 meatballs.
+
+Answer: 14",14,True
+"Solve the following math word problem.
+
+Amy starts with 7 peanuts. Gerald gives Amy 55 more. How many peanuts does Amy end with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['62'],"as a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to follow the steps below:
+
+1. Amy starts with 7 peanuts.
+2. Gerald gives Amy 55 more peanuts.
+3. To find the total number of peanuts Amy has now, we need to add the initial number of peanuts (7) to the number of peanuts Gerald gave her (55).
+
+First, we add 7 and 55:
+7 + 55 = 62
+
+So, Amy ends up with 62 peanuts.
+
+Answer: 62",62,True
+"Solve the following math word problem.
+
+Ernest has 45 bananas that must be put away in boxes. Julie comes to help and brings 3 cookies to share with Ernest. If there are 5 boxes, how many bananas must go in each box?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"To solve this problem, we need to divide the total number of bananas by the number of boxes. 
+
+First, we need to identify the total number of bananas and the number of boxes. 
+Total bananas = 45
+Number of boxes = 5
+
+Next, we divide the total number of bananas by the number of boxes to find out how many bananas each box will hold.
+Bananas per box = Total bananas / Number of boxes
+Bananas per box = 45 / 5
+Bananas per box = 9
+
+The cookies that Julie brought are not relevant to the problem, as they are not bananas and do not affect the number of bananas that need to be put in each box.
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+ There are 397 butterflies. Each butterfly has 12 black dots and 17 yellow dots. How many black dots are there in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['4764'],"format ""Answer: XXX"" with no extra formatting.assistant
+
+To find the total number of black dots, we need to multiply the number of butterflies by the number of black dots on each butterfly.
+
+Number of butterflies: 397
+Number of black dots per butterfly: 12
+
+Multiply the number of butterflies by the number of black dots per butterfly:
+397 * 12 = 4754
+
+There are 4754 black dots in all.
+
+Answer: 4754",4754,False
+"Solve the following math word problem.
+
+Brenda has 34 apples. She gets 37 more from Willie. How many apples does Brenda have in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['71'],"number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to add the number of apples Brenda already has to the number of apples she gets from Willie.
+
+Step 1: Identify the initial number of apples Brenda has: 34
+Step 2: Identify the number of apples Brenda gets from Willie: 37
+Step 3: Add the initial number of apples to the number of apples Brenda gets from Willie: 34 + 37 = 71
+
+Answer: 71",71,True
+"Solve the following math word problem.
+
+If Joan bicycled 25 miles at 5 miles per hour, how long was Joan travelling?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"answer as a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to use the formula: Time = Distance / Speed.
+
+First, we identify the given values:
+- Distance = 25 miles
+- Speed = 5 miles per hour
+
+Now, we plug these values into the formula:
+Time = Distance / Speed
+Time = 25 miles / 5 miles per hour
+
+To divide a distance by a speed, we need to find out how many hours it takes to cover that distance at that speed. We can do this by dividing the distance by the speed:
+Time = 25 miles / 5 miles per hour = 5 hours
+
+So, Joan was traveling for 5 hours.
+
+Answer: 5",5,True
+"Solve the following math word problem.
+
+ Ethan has 31 presents. Alissa has 22 more than Ethan. How many presents does Alissa have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['53'],"a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to find out how many presents Alissa has. We know that Alissa has 22 more presents than Ethan, and Ethan has 31 presents.
+
+Step 1: Identify the number of presents Ethan has: Ethan has 31 presents.
+Step 2: Identify the number of presents Alissa has more than Ethan: Alissa has 22 more presents than Ethan.
+Step 3: Add the number of presents Ethan has to the number of presents Alissa has more than Ethan: 31 (Ethan's presents) + 22 (more presents than Ethan) = 53
+
+Answer: 53",53,True
+"Solve the following math word problem.
+
+Brenda starts with 7 Skittles. She buys 8 more. How many Skittles does Brenda end with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['15'],"the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Brenda starts with 7 Skittles.
+2. She buys 8 more Skittles.
+3. To find the total number of Skittles Brenda has now, we need to add the number of Skittles she started with (7) to the number of Skittles she bought (8).
+4. 7 + 8 = 15
+
+So, Brenda ends with 15 Skittles.
+
+Answer: 15",15,True
+"Solve the following math word problem.
+
+Ronald went to the store 2 times last month. He buys 10 bananas each time he goes to the store. How many bananas did Ronald buy last month?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['20'],"with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Ronald went to the store 2 times last month.
+2. Each time he went to the store, he bought 10 bananas.
+3. To find the total number of bananas Ronald bought, we need to multiply the number of times he went to the store by the number of bananas he bought each time.
+
+Number of times Ronald went to the store: 2
+Number of bananas bought each time: 10
+
+Total bananas bought = Number of times x Number of bananas per trip
+Total bananas bought = 2 x 10
+Total bananas bought = 20
+
+Answer: 20",20,True
+"Solve the following math word problem.
+
+ Each bag contains 23 pounds of oranges. How many pounds of oranges are in 45 bags?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['1035'],"Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to multiply the number of pounds of oranges in one bag by the number of bags.
+
+1. Identify the number of pounds of oranges in one bag: 23 pounds
+2. Identify the number of bags: 45 bags
+3. Multiply the number of pounds in one bag by the number of bags: 23 pounds/bag * 45 bags = 1035 pounds
+
+Answer: 1035",1035,True
+"Solve the following math word problem.
+
+ I read 21 pages of my English book yesterday. Today, I read 17 pages. What is the total number of pages did I read?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['38'],"assistant
+
+To solve this problem, we need to add the number of pages read yesterday and the number of pages read today.
+
+Step 1: Identify the number of pages read yesterday: 21 pages
+Step 2: Identify the number of pages read today: 17 pages
+Step 3: Add the number of pages read yesterday and today: 21 + 17 = 38
+
+Answer: 38",38,True
+"Solve the following math word problem.
+
+Mildred collects 77 oranges. Mildred's father gives Mildred 2 more. How many oranges does Mildred have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['79'],"formatting.assistant
+
+To solve this problem, we need to add the number of oranges Mildred initially has to the number of oranges her father gives her.
+
+Step 1: Mildred initially has 77 oranges.
+Step 2: Mildred's father gives her 2 more oranges.
+Step 3: To find the total number of oranges, we add 77 and 2 together.
+
+77 + 2 = 79
+
+Answer: 79",79,True
+"Solve the following math word problem.
+
+Virginia has 16 eggs and 8 Skittles. If she shares the eggs among 4 friends, how many eggs does each friend get?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['4'],"assistant
+
+To solve this problem, we need to divide the total number of eggs by the number of friends. 
+
+First, we identify the total number of eggs: 16
+Next, we identify the number of friends: 4
+Now, we divide the total number of eggs by the number of friends: 16 ÷ 4 = 4
+
+So, each friend gets 4 eggs.
+
+Answer: 4",4,True
+"Solve the following math word problem.
+
+ Jazmin had 1209 dolls and Geraldine had 2186 dolls. If they put their dolls together, how many would they have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['3395'],"assistant
+
+To solve this problem, we need to add the number of dolls Jazmin and Geraldine have together.
+
+Step 1: Identify the number of dolls Jazmin has: 1209
+Step 2: Identify the number of dolls Geraldine has: 2186
+Step 3: Add the number of dolls Jazmin and Geraldine have together: 1209 + 2186 = 3395
+
+Answer: 3395",3395,True
+"Solve the following math word problem.
+
+ There were 10 students riding on the school bus. At the first stop, 3 students got off of the bus. How many students are left on the bus?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['7'],"To solve this problem, let's break it down step by step:
+
+1. Start with the initial number of students on the bus: 10 students.
+2. At the first stop, 3 students got off the bus. To find out how many students are left, we need to subtract the number of students who got off from the initial number of students.
+3. Subtract 3 from 10: 10 - 3 = 7
+
+So, there are 7 students left on the bus.
+
+Answer: 7",7,True
+"Solve the following math word problem.
+
+There are 9 students in the class and 81 tickets. If the tickets are divided equally among the students, how many does each student get?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"assistant
+
+To solve this problem, we need to divide the total number of tickets (81) by the number of students (9).
+
+Step 1: Identify the total number of tickets and the number of students.
+Total tickets: 81
+Number of students: 9
+
+Step 2: Divide the total number of tickets by the number of students.
+81 ÷ 9 = 9
+
+Step 3: Determine the number of tickets each student gets.
+Each student gets 9 tickets.
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+ Ellen went to a garage sale to buy chairs. Each chair cost 15 dollars.  How much money did Ellen spend for the 12 chairs she bought?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['180'],"To solve this problem, we need to multiply the cost of one chair by the number of chairs Ellen bought.
+
+Step 1: Identify the cost of one chair: 15 dollars
+Step 2: Identify the number of chairs Ellen bought: 12
+Step 3: Multiply the cost of one chair by the number of chairs: 15 * 12 = 180
+
+Answer: 180",180,True
+"Solve the following math word problem.
+
+Paula has 6 boxes of peanuts. Each box holds 4 peanuts. How many peanuts does Paula have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['24'],"""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to multiply the number of boxes by the number of peanuts in each box.
+
+Step 1: Identify the number of boxes Paula has: 6 boxes
+Step 2: Identify the number of peanuts in each box: 4 peanuts
+Step 3: Multiply the number of boxes by the number of peanuts in each box: 6 boxes * 4 peanuts/box = 24 peanuts
+
+Answer: 24",24,True
+"Solve the following math word problem.
+
+Donna weighs 69 pounds. Willie weighs 51 pounds. How much heavier is Donna than Willie?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['18'],"the format ""Answer: XXX"" with no extra formatting.assistant
+
+To find out how much heavier Donna is than Willie, we need to subtract Willie's weight from Donna's weight.
+
+First, we'll write down the weights: Donna's weight = 69 pounds, Willie's weight = 51 pounds.
+
+Next, we'll subtract Willie's weight from Donna's weight: 69 - 51 = 18
+
+So, Donna is 18 pounds heavier than Willie.
+
+Answer: 18",18,True
+"Solve the following math word problem.
+
+Dorothy has 72 cards. She gives 5 to Harold. How many cards will Dorothy have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['67'],"format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to subtract the number of cards Dorothy gave to Harold from the total number of cards she had.
+
+Step 1: Identify the initial number of cards Dorothy had: 72
+Step 2: Identify the number of cards Dorothy gave to Harold: 5
+Step 3: Subtract the number of cards given to Harold from the initial number of cards: 72 - 5 = 67
+
+Answer: 67",67,True
+"Solve the following math word problem.
+
+ Our watermelons have 100 seeds each. If we have 4 watermelons, how many seeds should there be when all seeds are taken out of the  watermelons?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['400'],"To solve this problem, we need to multiply the number of seeds in one watermelon by the number of watermelons.
+
+1. Identify the number of seeds in one watermelon: 100 seeds
+2. Identify the number of watermelons: 4
+3. Multiply the number of seeds in one watermelon by the number of watermelons: 100 seeds/watermelon * 4 watermelons = 400 seeds
+4. The total number of seeds is 400.
+
+Answer: 400",400,True
+"Solve the following math word problem.
+
+It took Katherine 3 hours to run to Louis's house at 8 miles per hour. How far is it between Katherine's house and Louis's house?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['24'],".assistant
+
+To solve this problem, we need to use the formula for distance, which is:
+
+Distance = Speed x Time
+
+Given that Katherine ran at 8 miles per hour and it took her 3 hours, we can plug in the values as follows:
+
+Distance = 8 miles/hour x 3 hours
+
+First, multiply the speed and time:
+8 miles/hour x 3 hours = 24 miles
+
+So, the distance between Katherine's house and Louis's house is 24 miles.
+
+Answer: 24",24,True
+"Solve the following math word problem.
+
+ Mrs. Franklin had 58 Valentines. Mrs. Franklin gave some to her students. Now she has 16. How many Valentines did Mrs. Franklin give  to her students?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['42'],"To solve this problem, let's break it down step by step:
+
+1. Mrs. Franklin started with 58 Valentines.
+2. She gave some to her students, which means she lost some Valentines.
+3. Now, she has 16 Valentines left.
+4. To find out how many Valentines she gave to her students, we need to subtract the number of Valentines she has left from the original number of Valentines she had.
+
+Let's do the subtraction:
+
+58 (original Valentines) - 16 (Valentines left) = 42
+
+So, Mrs. Franklin gave 42 Valentines to her students.
+
+Answer: 42",42,True
+"Solve the following math word problem.
+
+If Benjamin strolled 14 miles at 2 miles per hour, how long was Benjamin travelling?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['7'],"in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to use the formula: Time = Distance / Speed.
+
+First, we identify the given values:
+- Distance = 14 miles
+- Speed = 2 miles per hour
+
+Now, we plug these values into the formula:
+Time = Distance / Speed
+Time = 14 miles / 2 miles per hour
+
+To find the time, we divide 14 by 2:
+Time = 7 hours
+
+So, Benjamin was traveling for 7 hours.
+
+Answer: 7",7,True
+"Solve the following math word problem.
+
+Each bottle cap costs $2.00. How much do 6 bottle caps cost?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['12'],"single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to multiply the cost of one bottle cap by the number of bottle caps.
+
+Step 1: Identify the cost of one bottle cap: $2.00
+Step 2: Identify the number of bottle caps: 6
+Step 3: Multiply the cost of one bottle cap by the number of bottle caps: $2.00 * 6 = $12.00
+
+Answer: 12",12,True
+"Solve the following math word problem.
+
+ Josh had 142 pencils. He gave 31 pencils to Dorothy. How many pencils does Josh have left?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['111'],"single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to subtract the number of pencils Josh gave to Dorothy from the total number of pencils Josh had initially.
+
+Step 1: Identify the initial number of pencils Josh had: 142
+Step 2: Identify the number of pencils Josh gave to Dorothy: 31
+Step 3: Subtract the number of pencils given to Dorothy from the initial number of pencils: 142 - 31 = 111
+
+Answer: 111",111,True
+"Solve the following math word problem.
+
+Each ticket costs $9.00. How much do 4 tickets cost?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['36'],"provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to multiply the cost of one ticket by the number of tickets.
+
+Step 1: Identify the cost of one ticket: $9.00
+Step 2: Identify the number of tickets: 4
+Step 3: Multiply the cost of one ticket by the number of tickets: $9.00 * 4 = $36.00
+
+Answer: 36",36,True
+"Solve the following math word problem.
+
+ Omar and Karen made egg rolls to share at the school potluck. Omar rolled 219 egg rolls. Karen rolled 229 egg rolls. What is the total number  of egg rolls Omar and Karen rolled?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['448'],"To find the total number of egg rolls, we need to add the number of egg rolls rolled by Omar and Karen.
+
+First, we will add the number of egg rolls rolled by Omar: 219.
+Then, we will add the number of egg rolls rolled by Karen: 229.
+
+To add these two numbers, we can use the following steps:
+
+1. Start with the number of egg rolls rolled by Omar: 219.
+2. Add the number of egg rolls rolled by Karen: 219 + 229 = 448.
+
+The total number of egg rolls rolled by Omar and Karen is 448.
+
+Answer: 448",448,True
+"Solve the following math word problem.
+
+ Each CD rack holds 8 CDs. A shelf can hold 4 racks. How many total CDs can fit on the shelf?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['32'],"format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Each CD rack holds 8 CDs.
+2. A shelf can hold 4 racks.
+3. To find the total number of CDs that can fit on the shelf, we need to multiply the number of CDs per rack by the number of racks per shelf.
+
+Number of CDs per rack: 8
+Number of racks per shelf: 4
+
+Multiply the number of CDs per rack by the number of racks per shelf: 8 * 4 = 32
+
+So, the total number of CDs that can fit on the shelf is 32.
+
+Answer: 32",32,True
+"Solve the following math word problem.
+
+Pamela has 50 skittles. She gives 7 to Karen. How many skittles will Pamela have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['43'],"format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to subtract the number of skittles Pamela gave away from the total number of skittles she had.
+
+Step 1: Identify the initial number of skittles Pamela had: 50
+Step 2: Identify the number of skittles Pamela gave away: 7
+Step 3: Subtract the number of skittles given away from the initial number: 50 - 7 = 43
+
+Answer: 43",43,True
+"Solve the following math word problem.
+
+Charles has 4 apples. Jessica gives Charles 39 more. How many apples does Charles have in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['43'],"single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to add the number of apples Charles initially has to the number of apples Jessica gives him.
+
+Step 1: Identify the initial number of apples Charles has: 4
+Step 2: Identify the number of apples Jessica gives Charles: 39
+Step 3: Add the initial number of apples to the number of apples Jessica gives Charles: 4 + 39 = 43
+
+Answer: 43",43,True
+"Solve the following math word problem.
+
+Jessica weighs 49 pounds. Thomas weighs 44 pounds. How much heavier is Jessica than Thomas?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"as a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To find out how much heavier Jessica is than Thomas, we need to subtract Thomas's weight from Jessica's weight.
+
+First, we identify the weights: Jessica's weight is 49 pounds, and Thomas's weight is 44 pounds.
+
+Next, we subtract Thomas's weight from Jessica's weight: 49 - 44 = 5
+
+So, Jessica is 5 pounds heavier than Thomas.
+
+Answer: 5",5,True
+"Solve the following math word problem.
+
+Shawn has 13 blocks. Mildred has with 2 blocks. Mildred finds another 84. How many blocks does Mildred end with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['86'],""" with no extra formatting.assistant
+
+To solve this problem, we need to follow the steps below:
+
+1. Mildred initially has 2 blocks.
+2. Mildred finds another 84 blocks, so we need to add 84 to the initial number of blocks she has.
+3. To find the total number of blocks Mildred has, we add 2 (initial blocks) and 84 (new blocks).
+
+First, add 2 and 84: 2 + 84 = 86
+
+So, Mildred ends with 86 blocks.
+
+Answer: 86",86,True
+"Solve the following math word problem.
+
+ 30 dogs are barking. 10 more dogs start to bark. How many dogs are barking?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['40'],"""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. We start with 30 dogs barking.
+2. 10 more dogs start to bark, which means we need to add 10 to the initial number of dogs barking.
+3. To find the total number of dogs barking, we add 10 to 30: 30 + 10 = 40
+
+Answer: 40",40,True
+"Solve the following math word problem.
+
+It took Amanda 3 hours to stroll to Kimberly's house at 2 miles per hour. How far is it between Amanda's house and Kimberly's house?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['6'],"assistant
+
+To solve this problem, we need to use the formula for distance, which is:
+
+Distance = Speed x Time
+
+Given that Amanda strolled at 2 miles per hour and it took her 3 hours, we can plug in the values as follows:
+
+Distance = 2 miles/hour x 3 hours
+
+First, multiply the speed and time:
+2 miles/hour x 3 hours = 6 miles
+
+So, the distance between Amanda's house and Kimberly's house is 6 miles.
+
+Answer: 6",6,True
+"Solve the following math word problem.
+
+There are 3 eggs in each box. How many eggs are in 2 boxes?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['6'],"number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. We know that there are 3 eggs in each box.
+2. We are asked to find the total number of eggs in 2 boxes.
+3. To find the total number of eggs, we need to multiply the number of eggs in one box by the number of boxes.
+4. Multiply 3 eggs per box by 2 boxes: 3 x 2 = 6
+
+Answer: 6",6,True
+"Solve the following math word problem.
+
+If Norma wandered for 5 hours at 3 miles per hour. How far did Norma go?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['15'],"""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to use the formula for distance, which is:
+
+Distance = Speed x Time
+
+Given that Norma wandered for 5 hours at 3 miles per hour, we can plug in the values as follows:
+
+Speed (s) = 3 miles per hour
+Time (t) = 5 hours
+
+Distance = s x t
+Distance = 3 x 5
+Distance = 15 miles
+
+So, Norma wandered 15 miles.
+
+Answer: 15",15,True
+"Solve the following math word problem.
+
+Joseph has 67 candies. Kathy gives Joseph 38 more. How many candies does Joseph have in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['105'],"""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to add the number of candies Joseph initially has to the number of candies Kathy gives him.
+
+Step 1: Identify the initial number of candies Joseph has: 67
+Step 2: Identify the number of candies Kathy gives Joseph: 38
+Step 3: Add the initial number of candies to the number of candies Kathy gives Joseph: 67 + 38 = 105
+
+Answer: 105",105,True
+"Solve the following math word problem.
+
+ Isha’s pencil is 12 cubes long. If she gets another pencil that is 12 cubes long, how many cubes long are both pencils?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['24'],"formatting.assistant
+
+To solve this problem, we need to add the lengths of both pencils.
+
+1. Isha's first pencil is 12 cubes long.
+2. She gets another pencil that is also 12 cubes long.
+3. To find the total length of both pencils, we need to add the lengths of both pencils: 12 + 12 = 24
+
+So, the total length of both pencils is 24 cubes.
+
+Answer: 24",24,True
+"Solve the following math word problem.
+
+ Megan had 49 markers. Robert gave her 39 more markers. How many markers does Megan have altogether?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['88'],"""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to add the number of markers Megan initially had to the number of markers Robert gave her.
+
+Step 1: Megan initially had 49 markers.
+Step 2: Robert gave her 39 more markers.
+Step 3: To find the total number of markers, we add 49 and 39 together: 49 + 39 = 88
+
+Answer: 88",88,True
+"Solve the following math word problem.
+
+Diane has 37 crayons. She gets 5 more from Frances. Later, Diane buys 16 cards at the store. How many crayons does Diane have in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['42'],"To solve this problem, let's break it down step by step:
+
+1. Diane starts with 37 crayons.
+2. She gets 5 more crayons from Frances, so we need to add 5 to 37: 37 + 5 = 42.
+3. Diane buys 16 more crayons at the store, so we need to add 16 to 42: 42 + 16 = 58.
+
+So, Diane now has 58 crayons in total.
+
+Answer: 58",58,False
+"Solve the following math word problem.
+
+Larry starts with 91 cards. 17 are eaten by a hippopotamus. How many cards does Larry end with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['74'],"""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to subtract the number of cards eaten by the hippopotamus from the total number of cards Larry starts with.
+
+Step 1: Identify the initial number of cards Larry has: 91
+Step 2: Identify the number of cards eaten by the hippopotamus: 17
+Step 3: Subtract the number of cards eaten from the initial number of cards: 91 - 17 = 74
+
+Answer: 74",74,True
+"Solve the following math word problem.
+
+ 256 students are going to the zoo. They have to be divided into groups so that each teacher has one group. There are 8 teachers. How many  students will be in each group?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['32'],"To solve this problem, we need to divide the total number of students by the number of teachers. This is because each teacher will have one group of students.
+
+First, we have the total number of students: 256
+Next, we have the number of teachers: 8
+
+To find out how many students will be in each group, we divide the total number of students by the number of teachers:
+
+256 ÷ 8 = 32
+
+So, each group will have 32 students.
+
+Answer: 32",32,True
+"Solve the following math word problem.
+
+ Paul had 28 strawberries in his basket. He picked 35 more strawberries. How many strawberries did he have then?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['63'],"format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to add the number of strawberries Paul initially had to the number of strawberries he picked.
+
+Step 1: Identify the initial number of strawberries Paul had: 28
+Step 2: Identify the number of strawberries Paul picked: 35
+Step 3: Add the initial number of strawberries to the number of strawberries picked: 28 + 35 = 63
+
+Answer: 63",63,True
+"Solve the following math word problem.
+
+There are 77 apples in a box. Louise has 9 apples in a bag. Scott takes 75 apples out of the box. How many apples are left in the box?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['2'],"assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Start with the total number of apples in the box: 77 apples.
+2. Scott takes 75 apples out of the box. To find out how many apples are left, we need to subtract the number of apples Scott took from the total number of apples in the box.
+3. Subtract 75 from 77: 77 - 75 = 2
+
+So, there are 2 apples left in the box.
+
+Answer: 2",2,True
+"Solve the following math word problem.
+
+ There are 84 leaves. There are 139 ladybugs on each leaf. How many ladybugs are there in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['11676'],"""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to multiply the number of leaves by the number of ladybugs on each leaf.
+
+First, we have the number of leaves: 84
+Next, we have the number of ladybugs on each leaf: 139
+
+To find the total number of ladybugs, we multiply the number of leaves by the number of ladybugs on each leaf:
+84 * 139 = 11676
+
+So, there are 11676 ladybugs in all.
+
+Answer: 11676",11676,True
+"Solve the following math word problem.
+
+If there are 76 erasers in a box and Patrick puts 9 more erasers inside, how many erasers are in the box?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['85'],""" with no extra formatting.assistant
+
+To solve this problem, we need to add the initial number of erasers in the box to the number of erasers Patrick adds.
+
+Step 1: Identify the initial number of erasers in the box: 76
+Step 2: Identify the number of erasers Patrick adds: 9
+Step 3: Add the initial number of erasers to the number of erasers Patrick adds: 76 + 9 = 85
+
+Answer: 85",85,True
+"Solve the following math word problem.
+
+William starts with 15 tickets. He buys 3 more. How many tickets does William end with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['18'],"number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. William starts with 15 tickets.
+2. He buys 3 more tickets.
+3. To find out how many tickets William has now, we need to add the number of tickets he started with (15) to the number of tickets he bought (3).
+4. 15 + 3 = 18
+
+So, William ends up with 18 tickets.
+
+Answer: 18",18,True
+"Solve the following math word problem.
+
+Janet has 57 apples. She finds another 95. How many apples does Janet have in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['152'],"in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to add the number of apples Janet initially has to the number of apples she finds.
+
+Step 1: Identify the initial number of apples Janet has: 57
+Step 2: Identify the number of apples Janet finds: 95
+Step 3: Add the initial number of apples to the number of apples Janet finds: 57 + 95 = 152
+
+Answer: 152",152,True
+"Solve the following math word problem.
+
+ Robin had 18 pieces of gum. Her brother gave her some more pieces. Now Robin has 44 pieces in all. How many pieces of gum did Robin's  brother give her?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['26'],"assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Robin initially had 18 pieces of gum.
+2. Her brother gave her some more pieces, and now she has 44 pieces in total.
+3. To find out how many pieces her brother gave her, we need to subtract the initial number of pieces Robin had from the total number of pieces she has now.
+
+Let's calculate the difference:
+
+44 (total pieces now) - 18 (initial pieces) = 26
+
+So, Robin's brother gave her 26 pieces of gum.
+
+Answer: 26",26,True
+"Solve the following math word problem.
+
+ You have collected 7 crickets. How many more crickets do you need to collect to have 11 crickets?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['4'],"the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to find out how many more crickets we need to collect to reach 11 crickets.
+
+First, we know that we already have 7 crickets.
+
+Next, we want to find out how many crickets we need to collect to reach 11 crickets. To do this, we subtract the number of crickets we already have from the total number of crickets we want to have.
+
+11 (total crickets wanted) - 7 (crickets already collected) = 4
+
+So, we need 4 more crickets to reach 11 crickets.
+
+Answer: 4",4,True
+"Solve the following math word problem.
+
+ The clown blew up 47 balloons. Then he blew up 13 more balloons. How many balloons does the clown have now?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['60'],"format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to add the number of balloons the clown initially blew up to the number of balloons he blew up afterwards.
+
+Step 1: The clown initially blew up 47 balloons.
+Step 2: He then blew up 13 more balloons.
+Step 3: To find the total number of balloons, we need to add 47 and 13 together.
+
+47 + 13 = 60
+
+Answer: 60",60,True
+"Solve the following math word problem.
+
+ Mrs. Snyder made 86 heart cookies. She made 36 red cookies and the rest are pink. How many pink cookies did she make?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['50'],": XXX"" with no extra formatting.assistant
+
+To find the number of pink cookies, we need to subtract the number of red cookies from the total number of cookies.
+
+First, we know that Mrs. Snyder made 86 cookies in total.
+We also know that she made 36 red cookies.
+
+To find the number of pink cookies, we subtract the number of red cookies from the total number of cookies:
+86 (total cookies) - 36 (red cookies) = 50
+
+So, Mrs. Snyder made 50 pink cookies.
+
+Answer: 50",50,True
+"Solve the following math word problem.
+
+If Charles strolled 6 miles at 3 miles per hour, how long was Charles travelling?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['2'],"as a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to use the formula: Time = Distance / Speed.
+
+First, we identify the given values:
+- Distance = 6 miles
+- Speed = 3 miles per hour
+
+Now, we plug these values into the formula:
+Time = Distance / Speed
+Time = 6 miles / 3 miles per hour
+
+To divide a distance by a speed, we need to find out how many hours it takes to cover that distance at that speed. We can do this by dividing the distance by the speed:
+Time = 6 miles / 3 miles per hour = 2 hours
+
+Therefore, Charles was traveling for 2 hours.
+
+Answer: 2",2,True
+"Solve the following math word problem.
+
+ Mrs. Hilt wants to make a border around her garden. She needs 125 rocks to complete the border. She has 64 rocks. How many more rocks  does she need to complete the border?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['61'],"To solve this problem, we need to find out how many more rocks Mrs. Hilt needs to complete the border. 
+
+First, we need to determine how many rocks she still needs. We can do this by subtracting the number of rocks she already has from the total number of rocks needed.
+
+Number of rocks needed: 125
+Number of rocks she has: 64
+
+Subtract the number of rocks she has from the number of rocks needed:
+125 - 64 = 61
+
+So, Mrs. Hilt needs 61 more rocks to complete the border.
+
+Answer: 61",61,True
+"Solve the following math word problem.
+
+Scott has 4 tickets. Ernest has with 9 tickets. Ernest finds another 72. How many tickets does Ernest end with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['81'],"""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Ernest initially has 9 tickets.
+2. Ernest finds another 72 tickets.
+3. To find the total number of tickets Ernest has now, we need to add the initial number of tickets to the number of tickets he found.
+
+First, we add the initial number of tickets: 9 + 72 = 81
+
+So, Ernest now has 81 tickets.
+
+Answer: 81",81,True
+"Solve the following math word problem.
+
+There are 2 students in the class and 18 pencils. If the pencils are divided equally among the students, how many does each student get?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to divide the total number of pencils by the number of students.
+
+Step 1: Identify the total number of pencils: 18
+Step 2: Identify the number of students: 2
+Step 3: Divide the total number of pencils by the number of students: 18 ÷ 2 = 9
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+ Mrs. Hilt bought a yoyo for 24 cents and a whistle for 14 cents. How much did she spend in all for the two toys?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['38'],""" with no extra formatting.assistant
+
+To solve this problem, we need to add the cost of the yoyo and the whistle together.
+
+Step 1: Identify the cost of the yoyo: 24 cents
+Step 2: Identify the cost of the whistle: 14 cents
+Step 3: Add the cost of the yoyo and the whistle together: 24 cents + 14 cents = 38 cents
+
+Answer: 38",38,True
+"Solve the following math word problem.
+
+Ernest starts with 17 crayons. Jennifer takes 6 away. How many crayons does Ernest end with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['11'],"number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to follow the steps:
+
+1. Ernest starts with 17 crayons.
+2. Jennifer takes 6 crayons away from Ernest.
+3. To find out how many crayons Ernest ends with, we need to subtract the number of crayons Jennifer took (6) from the initial number of crayons Ernest had (17).
+
+Subtracting 6 from 17 gives us:
+17 - 6 = 11
+
+So, Ernest ends with 11 crayons.
+
+Answer: 11",11,True
+"Solve the following math word problem.
+
+Evelyn starts with 18 bottle caps. She finds another 63. How many bottle caps does Evelyn end with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['81'],"in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to add the number of bottle caps Evelyn starts with to the number of bottle caps she finds.
+
+Step 1: Identify the initial number of bottle caps Evelyn has: 18
+Step 2: Identify the number of bottle caps Evelyn finds: 63
+Step 3: Add the initial number of bottle caps to the number of bottle caps she finds: 18 + 63 = 81
+
+Answer: 81",81,True
+"Solve the following math word problem.
+
+Roger has 95 candies. He gives 3 to Stephanie. How many candies will Roger have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['92'],"answer as a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to subtract the number of candies Roger gave to Stephanie from the total number of candies he had.
+
+Step 1: Identify the initial number of candies Roger had: 95
+Step 2: Identify the number of candies Roger gave to Stephanie: 3
+Step 3: Subtract the number of candies given to Stephanie from the initial number of candies: 95 - 3 = 92
+
+Answer: 92",92,True
+"Solve the following math word problem.
+
+ A DVD book holds 126 DVDs. There are 81 DVDs already in the book. How many more DVDs can be put in the book?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['45'],"Answer: XXX"" with no extra formatting.assistant
+
+To find out how many more DVDs can be put in the book, we need to subtract the number of DVDs already in the book from the total capacity of the book.
+
+1. Identify the total capacity of the DVD book: 126 DVDs
+2. Identify the number of DVDs already in the book: 81 DVDs
+3. Subtract the number of DVDs already in the book from the total capacity: 126 - 81 = 45
+
+So, 45 more DVDs can be put in the book.
+
+Answer: 45",45,True
+"Solve the following math word problem.
+
+ Michael has some fish in his fish tank. Ben gave him 18 more fish. Now he has 49. How many fish did he have to begin with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['31'],"with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Michael has some fish in his tank initially, and we need to find out how many.
+2. Ben gave him 18 more fish, so we need to add 18 to the initial number of fish.
+3. After Ben gave him the fish, Michael now has 49 fish.
+4. To find the initial number of fish, we need to subtract the number of fish Ben gave him (18) from the total number of fish now (49).
+
+Let's do the math:
+
+Initial number of fish + 18 = 49
+Initial number of fish = 49 - 18
+Initial number of fish = 31
+
+So, Michael had 31 fish initially.
+
+Answer: 31",31,True
+"Solve the following math word problem.
+
+ Mrs. Hilt saw 3 bugs eat 2 flowers each. How many flowers total did the bugs eat?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['6'],"single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to break it down step by step.
+
+1. First, we know that there are 3 bugs.
+2. Each bug ate 2 flowers.
+3. To find the total number of flowers eaten, we need to multiply the number of bugs by the number of flowers each bug ate.
+
+So, we multiply 3 (number of bugs) by 2 (number of flowers each bug ate): 3 * 2 = 6
+
+Therefore, the total number of flowers eaten by the bugs is 6.
+
+Answer: 6",6,True
+"Solve the following math word problem.
+
+ At Mrs. Hilt's house, there was 29 inches of snow, and Brecknock Elementary School received 17 inches of snow. How much more snow  did Mrs. Hilt's house have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['12'],"To find out how much more snow Mrs. Hilt's house had, we need to compare the amount of snow at her house to the amount of snow at Brecknock Elementary School.
+
+First, we need to identify the amounts of snow at both locations:
+- Mrs. Hilt's house: 29 inches
+- Brecknock Elementary School: 17 inches
+
+Next, we need to find the difference between the two amounts. To do this, we subtract the amount of snow at the school from the amount of snow at Mrs. Hilt's house:
+29 (Mrs. Hilt's house) - 17 (Brecknock Elementary School) = 12
+
+So, Mrs. Hilt's house had 12 more inches of snow than Brecknock Elementary School.
+
+Answer: 12",12,True
+"Solve the following math word problem.
+
+Emily sprinted to Timothy's house. It is 10 miles from Emily's house to Timothy's house. It took Emily 2 hours to get there. How fast did Emily go?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"formatting.assistant
+
+To solve this problem, we need to find the speed at which Emily traveled. Speed is calculated by dividing the distance traveled by the time it took to travel that distance.
+
+1. Identify the distance traveled: Emily traveled 10 miles.
+2. Identify the time it took to travel: Emily took 2 hours.
+3. Calculate the speed: Speed = Distance / Time
+   Speed = 10 miles / 2 hours
+   Speed = 5 miles per hour
+
+So, Emily traveled at a speed of 5 miles per hour.
+
+Answer: 5",5,True
+"Solve the following math word problem.
+
+ Mary’s car gets 20 miles per gallon of gas. How far can she drive on 14 gallons of gas?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['280'],"a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to divide the total amount of gas by the miles per gallon to find the total distance Mary can drive.
+
+Step 1: Identify the total amount of gas Mary has: 14 gallons
+Step 2: Identify the miles per gallon: 20 miles/gallon
+Step 3: Divide the total amount of gas by the miles per gallon: 14 gallons / 20 miles/gallon = 0.7
+
+To find the total distance, multiply the miles per gallon by the total amount of gas: 20 miles/gallon * 14 gallons = 280 miles
+
+Answer: 280",280,True
+"Solve the following math word problem.
+
+There are 4 crayons in each box. How many crayons are in 3 boxes?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['12'],"the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to multiply the number of crayons in one box by the number of boxes.
+
+Step 1: Identify the number of crayons in one box: 4 crayons
+Step 2: Identify the number of boxes: 3 boxes
+Step 3: Multiply the number of crayons in one box by the number of boxes: 4 crayons/box * 3 boxes = 12 crayons
+
+Answer: 12",12,True
+"Solve the following math word problem.
+
+Each child has 3 oranges. If there are 4 children, how many oranges are there in total?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['12'],"answer as a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to follow these steps:
+
+1. Identify the number of oranges each child has: 3 oranges per child.
+2. Identify the number of children: 4 children.
+3. Multiply the number of oranges per child by the number of children to find the total number of oranges: 3 oranges/child * 4 children = 12 oranges.
+
+Answer: 12",12,True
+"Solve the following math word problem.
+
+ Brett drove 55 miles every hour. How many miles would he drive in 8 hours?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['440'],"provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to multiply the speed (miles per hour) by the time (hours).
+
+Step 1: Identify the speed and time.
+Speed = 55 miles per hour
+Time = 8 hours
+
+Step 2: Multiply the speed by the time.
+Distance = Speed x Time
+Distance = 55 miles/hour x 8 hours
+Distance = 55 x 8
+
+Step 3: Calculate the product.
+55 x 8 = 440
+
+Step 4: The result is the total distance driven by Brett.
+Total distance = 440 miles
+
+Answer: 440",440,True
+"Solve the following math word problem.
+
+Emily collects 63 cards. Emily's father gives Emily 7 more. Bruce has 13 apples. How many cards does Emily have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['70'],"the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to follow the steps:
+
+1. Emily starts with 63 cards.
+2. Emily's father gives her 7 more cards, so we need to add 7 to 63.
+3. We don't have any information about Bruce's apples, so we can ignore that part of the problem.
+
+To add 7 to 63, we can use the following steps:
+
+63 + 7 = 70
+
+So, Emily now has 70 cards.
+
+Answer: 70",70,True
+"Solve the following math word problem.
+
+ 219 people are going to the zoo, and there are 3 buses to take people. How many will go in each bus if the same number go in each one and  all of the people go to the zoo?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['73'],"To solve this problem, we need to divide the total number of people by the number of buses. 
+
+Step 1: Identify the total number of people and the number of buses.
+Total people: 219
+Number of buses: 3
+
+Step 2: Divide the total number of people by the number of buses.
+To find out how many people will go in each bus, we need to divide 219 by 3.
+
+219 ÷ 3 = 73
+
+So, 73 people will go in each bus.
+
+Answer: 73",73,True
+"Solve the following math word problem.
+
+ Rosa had 67 flowers. Andre gave her some more flowers. Now, Rosa has 90 flowers. How many flowers did Andre give to  Rosa?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['23'],"Answer: XXX"" with no extra formatting.assistant
+
+To find out how many flowers Andre gave to Rosa, we need to determine the difference between the number of flowers Rosa had after receiving the flowers from Andre and the number of flowers she had before.
+
+First, let's identify the numbers given in the problem:
+- Rosa initially had 67 flowers.
+- After receiving flowers from Andre, Rosa had 90 flowers.
+
+To find the number of flowers Andre gave to Rosa, we need to subtract the initial number of flowers from the final number of flowers:
+90 (final flowers) - 67 (initial flowers) = 23
+
+So, Andre gave Rosa 23 flowers.
+
+Answer: 23",23,True
+"Solve the following math word problem.
+
+Larry has 67 cards. Dennis takes 9 away. How many cards will Larry have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['58'],""" with no extra formatting.assistant
+
+To solve this problem, we need to subtract the number of cards Dennis took from Larry's original number of cards.
+
+1. Start with Larry's original number of cards: 67
+2. Identify the number of cards Dennis took: 9
+3. Subtract the number of cards Dennis took from Larry's original number of cards: 67 - 9 = 58
+
+Answer: 58",58,True
+"Solve the following math word problem.
+
+There are 36 bananas in Diane's banana collection. If the bananas are organized into 6 groups, how big is each group?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['6'],"assistant
+
+To solve this problem, we need to divide the total number of bananas by the number of groups.
+
+First, we identify the total number of bananas: 36
+Next, we identify the number of groups: 6
+
+To find the size of each group, we divide the total number of bananas by the number of groups: 36 ÷ 6 = 6
+
+So, each group has 6 bananas.
+
+Answer: 6",6,True
+"Solve the following math word problem.
+
+Carlos starts with 39 bananas. 3 are eaten by a hippopotamus. How many bananas does Carlos end with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['36'],"assistant
+
+To solve this problem, we need to subtract the number of bananas eaten by the hippopotamus from the total number of bananas Carlos started with.
+
+Step 1: Identify the initial number of bananas Carlos has: 39
+Step 2: Identify the number of bananas eaten by the hippopotamus: 3
+Step 3: Subtract the number of bananas eaten from the initial number of bananas: 39 - 3 = 36
+
+Answer: 36",36,True
+"Solve the following math word problem.
+
+If Heather bicycled 40 kilometers at 8 kilometers per hour, how long was Heather bicycling?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"extra formatting.assistant
+
+To solve this problem, we need to use the formula: Time = Distance / Speed.
+
+First, we identify the given values:
+- Distance = 40 kilometers
+- Speed = 8 kilometers per hour
+
+Now, we plug these values into the formula:
+Time = Distance / Speed
+Time = 40 km / 8 km/h
+
+To solve for time, we divide 40 by 8:
+Time = 5 hours
+
+So, Heather was bicycling for 5 hours.
+
+Answer: 5",5,True
+"Solve the following math word problem.
+
+ Kelly has 121 Nintendo games. How many does she need to give away so that she will have 22 games left?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['99'],"assistant
+
+To solve this problem, we need to find out how many games Kelly needs to give away to have 22 games left. 
+
+First, we start with the total number of games Kelly has: 121.
+
+We want to find out how many games she needs to give away, so we'll call this number ""x"".
+
+We know that after giving away x games, Kelly will have 22 games left. This means that the total number of games she has minus the number of games she gives away equals 22.
+
+We can write this as an equation: 121 - x = 22
+
+To solve for x, we need to isolate x. We can do this by subtracting 121 from both sides of the equation, which gives us: -x = 22 - 121
+
+Simplifying the right side of the equation, we get: -x = -99
+
+To solve for x, we need to multiply both sides of the equation by -1, which gives us: x = 99
+
+So, Kelly needs to give away 99 games to have 22 games left.
+
+Answer: 99",99,True
+"Solve the following math word problem.
+
+ Molly had 14 candles on her birthday cake. She grew older and got 6 more on her birthday cake. How old is Molly now?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['20'],"To solve this problem, let's break it down step by step:
+
+1. Molly initially had 14 candles on her birthday cake.
+2. She got 6 more candles on her birthday cake.
+3. To find out how many candles she has now, we need to add the initial number of candles to the number of candles she got.
+4. So, we add 14 (initial candles) + 6 (additional candles) = 20 candles.
+
+Answer: 20",20,True
+"Solve the following math word problem.
+
+Craig starts with 5 Skittles. 2 are eaten by a hippopotamus. How many Skittles does Craig end with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['3'],"To solve this problem, let's break it down step by step:
+
+1. Craig starts with 5 Skittles.
+2. 2 Skittles are eaten by a hippopotamus.
+3. To find out how many Skittles Craig has left, we need to subtract the number of Skittles eaten from the initial number of Skittles.
+
+Subtracting 2 from 5 gives us: 5 - 2 = 3
+
+So, Craig ends up with 3 Skittles.
+
+Answer: 3",3,True
+"Solve the following math word problem.
+
+Jeffrey wants to split a collection of bottle caps into groups of 2. Jeffrey has 12 bottle caps. How many groups will be created?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['6'],"To solve this problem, we need to divide the total number of bottle caps by the number of bottle caps in each group.
+
+1. Identify the total number of bottle caps: 12
+2. Identify the number of bottle caps in each group: 2
+3. Divide the total number of bottle caps by the number of bottle caps in each group: 12 ÷ 2 = 6
+
+Since we can't create a group with a fraction of a bottle cap, we will have a whole number of groups. 
+
+Answer: 6",6,True
+"Solve the following math word problem.
+
+Melissa has 88 bananas. She shares 4 with Joshua. How many bananas will Melissa have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['84'],"extra formatting.assistant
+
+To solve this problem, we need to subtract the number of bananas Melissa shared with Joshua from the total number of bananas she had.
+
+Step 1: Identify the initial number of bananas Melissa had: 88
+Step 2: Identify the number of bananas Melissa shared with Joshua: 4
+Step 3: Subtract the number of bananas shared from the initial number of bananas: 88 - 4 = 84
+
+Answer: 84",84,True
+"Solve the following math word problem.
+
+Clarence has 99 tickets. He gives 7 to Eugene. How many tickets will Clarence have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['92'],"extra formatting.assistant
+
+To solve this problem, we need to subtract the number of tickets Clarence gave away from the total number of tickets he had.
+
+Step 1: Identify the initial number of tickets Clarence had: 99
+Step 2: Identify the number of tickets Clarence gave away: 7
+Step 3: Subtract the number of tickets given away from the initial number of tickets: 99 - 7 = 92
+
+Answer: 92",92,True
+"Solve the following math word problem.
+
+ There are 544 pots. Each pot has 32 flowers in it. How many flowers are there in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['17408'],".assistant
+
+To solve this problem, we need to multiply the number of pots by the number of flowers in each pot.
+
+Step 1: Identify the number of pots and the number of flowers in each pot.
+Number of pots: 544
+Number of flowers in each pot: 32
+
+Step 2: Multiply the number of pots by the number of flowers in each pot.
+Total flowers = Number of pots * Number of flowers in each pot
+Total flowers = 544 * 32
+
+Step 3: Calculate the total number of flowers.
+Total flowers = 544 * 32
+Total flowers = 17,408
+
+Answer: 17408",17408,True
+"Solve the following math word problem.
+
+Eric wants to split a collection of peanuts into groups of 8. Eric has 64 peanuts. How many groups will be created?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['8'],"To solve this problem, we need to divide the total number of peanuts by the number of peanuts in each group.
+
+1. Identify the total number of peanuts: 64
+2. Identify the number of peanuts in each group: 8
+3. Divide the total number of peanuts by the number of peanuts in each group: 64 ÷ 8 = 8
+
+The result is 8, which means that Eric will create 8 groups of peanuts.
+
+Answer: 8",8,True
+"Solve the following math word problem.
+
+ Your class is having a pizza party. You buy 5 pizzas. Each pizza has 4 slices. How many slices is that altogether?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['20'],"To solve this problem, we need to multiply the number of pizzas by the number of slices per pizza.
+
+Step 1: Identify the number of pizzas: 5
+Step 2: Identify the number of slices per pizza: 4
+Step 3: Multiply the number of pizzas by the number of slices per pizza: 5 x 4 = 20
+
+Answer: 20",20,True
+"Solve the following math word problem.
+
+ Ellen had 2080 Legos, but she lost 17 Legos. How many Legos does she have now?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['2063'],"assistant
+
+To solve this problem, we need to subtract the number of Legos Ellen lost from the total number of Legos she had.
+
+Step 1: Identify the total number of Legos Ellen had initially: 2080
+Step 2: Identify the number of Legos Ellen lost: 17
+Step 3: Subtract the number of Legos lost from the total number of Legos: 2080 - 17 = 2063
+
+Answer: 2063",2063,True
+"Solve the following math word problem.
+
+ It takes 4 apples to make 1 pie. How many apples does it take to make 504 pies?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['2016'],".assistant
+
+To solve this problem, we need to multiply the number of apples it takes to make one pie by the number of pies we want to make.
+
+First, we know it takes 4 apples to make 1 pie. 
+To make 504 pies, we need to multiply 4 apples by 504 pies.
+
+4 apples/pie * 504 pies = 2024 apples
+
+So, it takes 2024 apples to make 504 pies.
+
+Answer: 2024",2024,False
+"Solve the following math word problem.
+
+If there are 7 bottle caps in a box and Linda puts 7 more bottle caps inside, how many bottle caps are in the box?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['14'],"To solve this problem, let's break it down step by step:
+
+1. Start with the initial number of bottle caps in the box: 7
+2. Linda adds 7 more bottle caps to the box.
+3. To find the total number of bottle caps, we need to add the initial number of bottle caps to the number of bottle caps Linda added: 7 (initial) + 7 (added) = 14
+
+Answer: 14",14,True
+"Solve the following math word problem.
+
+Jose strolled to Jane's house. It is 24 miles from Jose's house to Jane's house. It took Jose 12 hours to get there. How fast did Jose go?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['2'],"assistant
+
+To solve this problem, we need to find the speed at which Jose traveled. Speed is calculated by dividing the distance traveled by the time it took to travel that distance.
+
+First, we identify the distance and time:
+- Distance: 24 miles
+- Time: 12 hours
+
+Next, we divide the distance by the time to find the speed:
+Speed = Distance / Time
+Speed = 24 miles / 12 hours
+Speed = 2 miles per hour
+
+So, Jose traveled at a speed of 2 miles per hour.
+
+Answer: 2",2,True
+"Solve the following math word problem.
+
+There are 4 marbles. 7 marbles more are added. How many are there total?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['11'],"single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to follow these steps:
+
+1. Start with the initial number of marbles: 4
+2. Add the additional marbles: 7
+3. Calculate the total number of marbles: 4 + 7 = 11
+
+So, the total number of marbles is 11.
+
+Answer: 11",11,True
+"Solve the following math word problem.
+
+ Mrs. Hilt impressed 2436 fans at the basketball game on Friday. If the fans were seated in equal groups on 3 sets of bleachers, how many  fans were on each set?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['812'],"To find out how many fans were on each set of bleachers, we need to divide the total number of fans by the number of sets of bleachers.
+
+Total number of fans: 2436
+Number of sets of bleachers: 3
+
+Divide the total number of fans by the number of sets of bleachers:
+2436 ÷ 3 = 812
+
+So, there were 812 fans on each set of bleachers.
+
+Answer: 812",812,True
+"Solve the following math word problem.
+
+Bonnie has 10 tickets. If she shares them among 2 friends, how many tickets does each friend get?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to divide the total number of tickets Bonnie has by the number of friends she is sharing them with.
+
+1. Bonnie has 10 tickets.
+2. She is sharing them with 2 friends.
+3. To find out how many tickets each friend gets, we need to divide 10 by 2.
+
+10 ÷ 2 = 5
+
+So, each friend gets 5 tickets.
+
+Answer: 5",5,True
+"Solve the following math word problem.
+
+ I have 80 cents to buy candy. If each gumdrop costs 4 cents, how many gumdrops can I buy?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['20'],"""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to divide the total amount of money we have by the cost of each gumdrop.
+
+First, we know that we have 80 cents, and each gumdrop costs 4 cents. 
+
+To find out how many gumdrops we can buy, we will divide 80 cents by 4 cents.
+
+80 cents ÷ 4 cents = 20
+
+So, we can buy 20 gumdrops with 80 cents.
+
+Answer: 20",20,True
+"Solve the following math word problem.
+
+ Adolfo made a tower with 35 blocks. He added some more blocks and now he has 65 blocks. How many did he have to  add?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['30'],"extra formatting.assistant
+
+To find out how many blocks Adolfo had to add, we need to subtract the initial number of blocks from the final number of blocks.
+
+Initial number of blocks: 35
+Final number of blocks: 65
+
+Subtract the initial number of blocks from the final number of blocks:
+65 - 35 = 30
+
+Adolfo had to add 30 blocks.
+
+Answer: 30",30,True
+"Solve the following math word problem.
+
+ 3 owls were sitting on the fence. 2 more owls joined them. How many owls are on the fence now?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],": XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Start with the initial number of owls on the fence: 3 owls.
+2. Identify the number of owls that joined them: 2 owls.
+3. Add the number of new owls to the initial number of owls: 3 + 2 = 5
+
+Now, let's add the new owls to the initial number of owls to find the total number of owls on the fence.
+
+Answer: 5",5,True
+"Solve the following math word problem.
+
+It took Amanda 2 hours to stroll to Kimberly's house at 4 miles per hour. How far is it between Amanda's house and Kimberly's house?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['8'],"no extra formatting.assistant
+
+To solve this problem, we need to use the formula for distance, which is:
+
+Distance = Speed x Time
+
+Given that Amanda walked at 4 miles per hour and it took her 2 hours, we can plug in the values as follows:
+
+Distance = 4 miles/hour x 2 hours
+
+First, multiply the speed and time:
+4 miles/hour x 2 hours = 8 miles
+
+So, the distance between Amanda's house and Kimberly's house is 8 miles.
+
+Answer: 8",8,True
+"Solve the following math word problem.
+
+ We ordered 21 pizzas. Each pizza has 8 slices. How many slices of pizza are there altogether?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['168'],"final answer as a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to multiply the number of pizzas by the number of slices per pizza.
+
+Step 1: Identify the number of pizzas: 21
+Step 2: Identify the number of slices per pizza: 8
+Step 3: Multiply the number of pizzas by the number of slices per pizza: 21 * 8 = 168
+
+Answer: 168",168,True
+"Solve the following math word problem.
+
+There are 55 oranges in a box. Deborah has 11 oranges in a bag. Susan takes 35 oranges out of the box. How many oranges are left in the box?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['20'],"no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Start with the total number of oranges in the box: 55
+2. Deborah has 11 oranges in a bag, but this information is not relevant to the current situation, so we'll ignore it for now.
+3. Susan takes 35 oranges out of the box.
+4. To find out how many oranges are left in the box, we need to subtract the number of oranges Susan took from the total number of oranges in the box: 55 - 35 = 20
+
+Answer: 20",20,True
+"Solve the following math word problem.
+
+Helen starts with 82 cards. Gary takes 9 away. How many cards does Helen end with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['73'],"final answer as a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to follow the steps:
+
+1. Helen starts with 82 cards.
+2. Gary takes 9 cards away from Helen.
+3. To find out how many cards Helen has left, we need to subtract 9 from 82.
+
+Subtracting 9 from 82 gives us:
+82 - 9 = 73
+
+So, Helen ends with 73 cards.
+
+Answer: 73",73,True
+"Solve the following math word problem.
+
+ Mrs. Sheridan has 17 cats. Mr. Sheridan gave her 14 more cats. How many cats does Mrs. Sheridan have altogether?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['31'],"in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to add the number of cats Mrs. Sheridan initially had to the number of cats Mr. Sheridan gave her.
+
+Step 1: Identify the initial number of cats Mrs. Sheridan had: 17
+Step 2: Identify the number of cats Mr. Sheridan gave her: 14
+Step 3: Add the initial number of cats to the number of cats Mr. Sheridan gave her: 17 + 14 = 31
+
+Answer: 31",31,True
+"Solve the following math word problem.
+
+ 18 children were riding on the bus. At the bus stop, some more children got on the bus. Then there were 25 children altogether on the bus. How  many children got on the bus at the bus stop?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['7'],"To solve this problem, let's break it down step by step:
+
+1. We know that initially, there were 18 children on the bus.
+2. After some more children got on the bus, the total number of children became 25.
+3. To find out how many children got on the bus, we need to subtract the initial number of children from the final number of children.
+
+Let's calculate the difference:
+
+25 (final number of children) - 18 (initial number of children) = 7
+
+So, 7 children got on the bus at the bus stop.
+
+Answer: 7",7,True
+"Solve the following math word problem.
+
+ Tyler had 15 dogs. Each dog had 5 puppies. How many puppies does Tyler now have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['75'],"the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step-by-step:
+
+1. Tyler initially had 15 dogs.
+2. Each dog had 5 puppies, so we need to multiply the number of dogs by the number of puppies each dog had: 15 dogs * 5 puppies/dog = 75 puppies.
+3. Since each puppy is a new addition to the total number of puppies, we don't need to subtract anything, as the initial number of puppies is 0.
+4. Therefore, the total number of puppies Tyler now has is 75.
+
+Answer: 75",75,True
+"Solve the following math word problem.
+
+ Carla has some marbles. She bought 489 marbles. Now she has 2778 marbles all together. How many did she start with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['2289'],"""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to find out how many marbles Carla had initially. Let's break it down step by step:
+
+1. Carla had some marbles initially, which we'll call x.
+2. She bought 489 marbles.
+3. After buying 489 marbles, she now has a total of 2778 marbles.
+
+We can set up an equation to represent this situation:
+
+x + 489 = 2778
+
+To find the initial number of marbles Carla had, we need to isolate x. We can do this by subtracting 489 from both sides of the equation:
+
+x = 2778 - 489
+
+x = 2289
+
+So, Carla had 2289 marbles initially.
+
+Answer: 2289",2289,True
+"Solve the following math word problem.
+
+If Rose strolled for 4 hours at 2 miles per hour. How far did Rose go?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['8'],"the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to multiply the time Rose spent walking by her speed.
+
+1. Identify the time Rose spent walking: 4 hours
+2. Identify Rose's speed: 2 miles per hour
+3. Multiply the time by the speed: 4 hours * 2 miles/hour = 8 miles
+
+Answer: 8",8,True
+"Solve the following math word problem.
+
+ Paul had 42 strawberries in his basket. He picked 78 more strawberries. How many strawberries did he have then?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['120'],""" with no extra formatting.assistant
+
+To solve this problem, we need to add the number of strawberries Paul initially had to the number of strawberries he picked.
+
+Step 1: Identify the initial number of strawberries Paul had: 42
+Step 2: Identify the number of strawberries Paul picked: 78
+Step 3: Add the initial number of strawberries to the number of strawberries picked: 42 + 78 = 120
+
+Answer: 120",120,True
+"Solve the following math word problem.
+
+Edward starts with 92 eggs. He gives 40 to Phillip. How many eggs does Edward end with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['52'],": XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to subtract the number of eggs Edward gave away from the total number of eggs he started with.
+
+Step 1: Identify the initial number of eggs Edward had: 92
+Step 2: Identify the number of eggs Edward gave away: 40
+Step 3: Subtract the number of eggs given away from the initial number of eggs: 92 - 40 = 52
+
+Answer: 52",52,True
+"Solve the following math word problem.
+
+Teresa starts with 52 bananas. She gets 2 more from Rachel. How many bananas does Teresa end with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['54'],""" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Teresa starts with 52 bananas.
+2. She gets 2 more bananas from Rachel.
+3. To find out how many bananas Teresa ends up with, we need to add the bananas she already has to the bananas she received from Rachel.
+
+First, we add the number of bananas Teresa starts with (52) to the number of bananas she received (2).
+
+52 + 2 = 54
+
+So, Teresa ends up with 54 bananas.
+
+Answer: 54",54,True
+"Solve the following math word problem.
+
+ A garden has 52 rows and 15 columns of bean plans. How many plants are there in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['780'],": XXX"" with no extra formatting.assistant
+
+To find the total number of plants in the garden, we need to multiply the number of rows by the number of columns.
+
+First, we identify the number of rows: 52
+Next, we identify the number of columns: 15
+
+Now, we multiply the number of rows by the number of columns: 52 * 15 = 780
+
+So, there are 780 plants in the garden.
+
+Answer: 780",780,True
+"Solve the following math word problem.
+
+ I have 648 pencils. If I put 4 pencils in each pencil box, how many pencil boxes will I fill?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['162'],"with no extra formatting.assistant
+
+To solve this problem, we need to divide the total number of pencils by the number of pencils that can fit in each box.
+
+1. Identify the total number of pencils: 648
+2. Identify the number of pencils that can fit in each box: 4
+3. Divide the total number of pencils by the number of pencils per box: 648 ÷ 4 = 162
+
+So, we will fill 162 pencil boxes.
+
+Answer: 162",162,True
+"Solve the following math word problem.
+
+ Albert’s cabbage patch has 12 rows of cabbage. In each row, there are 15 heads of cabbage. How many heads of cabbage does Albert have in  all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['180'],"To solve this problem, we need to multiply the number of rows of cabbage by the number of heads of cabbage in each row.
+
+Step 1: Identify the number of rows of cabbage: 12
+Step 2: Identify the number of heads of cabbage in each row: 15
+Step 3: Multiply the number of rows by the number of heads in each row: 12 * 15 = 180
+
+Answer: 180",180,True

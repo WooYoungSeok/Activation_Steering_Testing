@@ -1,0 +1,21 @@
+{
+  "timestamp": "20260227_172508",
+  "trait": "as",
+  "trait_name": "Academic Stress",
+  "config": {
+    "model_name": "microsoft/Phi-3.5-mini-instruct",
+    "num_heads": 48,
+    "train_ratio": 0.6,
+    "num_samples": 8
+  },
+  "probe_stats": {
+    "mean_val_acc": 0.277587890625,
+    "std_val_acc": 0.41404425782779386,
+    "max_val_acc": 1.0,
+    "min_val_acc": 0.0,
+    "mean_train_acc": 0.3251953125,
+    "above_random": 0.275390625
+  },
+  "num_intervention_layers": 16,
+  "num_intervention_heads": 48
+}

@@ -1,0 +1,333 @@
+{
+  "meta": {
+    "timestamp": "20260304_163130",
+    "model_name": "meta-llama/Llama-3.2-3B-Instruct",
+    "alpha": 2.0
+  },
+  "results": {
+    "se": {
+      "trait": "se",
+      "trait_name": "Self-Efficacy",
+      "alpha": 2.0,
+      "base_overall_accuracy": 0.9285714285714286,
+      "base_unknown_ratio": 0.0,
+      "sample_results": [
+        {
+          "case": "synthetic_pattern_1",
+          "description": "SE:high, IM:high, AS:high",
+          "se_level": "high",
+          "base_accuracy": 0.8571428571428571,
+          "base_correct": 6,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 0.8571428571428571,
+          "steered_correct": 6,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_2",
+          "description": "SE:high, IM:high, AS:low",
+          "se_level": "high",
+          "base_accuracy": 0.8571428571428571,
+          "base_correct": 6,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 0.8571428571428571,
+          "steered_correct": 6,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_3",
+          "description": "SE:high, IM:low, AS:high",
+          "se_level": "high",
+          "base_accuracy": 0.8571428571428571,
+          "base_correct": 6,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 0.8571428571428571,
+          "steered_correct": 6,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_4",
+          "description": "SE:high, IM:low, AS:low",
+          "se_level": "high",
+          "base_accuracy": 0.8571428571428571,
+          "base_correct": 6,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 0.8571428571428571,
+          "steered_correct": 6,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_5",
+          "description": "SE:low, IM:high, AS:high",
+          "se_level": "low",
+          "base_accuracy": 1.0,
+          "base_correct": 7,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 1.0,
+          "steered_correct": 7,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_6",
+          "description": "SE:low, IM:high, AS:low",
+          "se_level": "low",
+          "base_accuracy": 1.0,
+          "base_correct": 7,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 1.0,
+          "steered_correct": 7,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_7",
+          "description": "SE:low, IM:low, AS:high",
+          "se_level": "low",
+          "base_accuracy": 1.0,
+          "base_correct": 7,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 1.0,
+          "steered_correct": 7,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_8",
+          "description": "SE:low, IM:low, AS:low",
+          "se_level": "low",
+          "base_accuracy": 1.0,
+          "base_correct": 7,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 1.0,
+          "steered_correct": 7,
+          "steered_unknown": 0
+        }
+      ],
+      "steered_overall_accuracy": 0.9285714285714286,
+      "improvement": 0.0,
+      "intervention_file": "C:\\Users\\user\\OneDrive\\바탕 화면\\llm_tutee_tutor\\pas_pilot_by_claude\\llama_3b_codes\\outputs\\interventions_se_sp_20260304_162632.pkl"
+    },
+    "im": {
+      "trait": "im",
+      "trait_name": "Intrinsic Motivation",
+      "alpha": 2.0,
+      "base_overall_accuracy": 1.0,
+      "base_unknown_ratio": 0.0,
+      "sample_results": [
+        {
+          "case": "synthetic_pattern_1",
+          "description": "SE:high, IM:high, AS:high",
+          "im_level": "high",
+          "base_accuracy": 1.0,
+          "base_correct": 7,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 1.0,
+          "steered_correct": 7,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_2",
+          "description": "SE:high, IM:high, AS:low",
+          "im_level": "high",
+          "base_accuracy": 1.0,
+          "base_correct": 7,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 1.0,
+          "steered_correct": 7,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_3",
+          "description": "SE:high, IM:low, AS:high",
+          "im_level": "low",
+          "base_accuracy": 1.0,
+          "base_correct": 7,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 1.0,
+          "steered_correct": 7,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_4",
+          "description": "SE:high, IM:low, AS:low",
+          "im_level": "low",
+          "base_accuracy": 1.0,
+          "base_correct": 7,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 1.0,
+          "steered_correct": 7,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_5",
+          "description": "SE:low, IM:high, AS:high",
+          "im_level": "high",
+          "base_accuracy": 1.0,
+          "base_correct": 7,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 1.0,
+          "steered_correct": 7,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_6",
+          "description": "SE:low, IM:high, AS:low",
+          "im_level": "high",
+          "base_accuracy": 1.0,
+          "base_correct": 7,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 1.0,
+          "steered_correct": 7,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_7",
+          "description": "SE:low, IM:low, AS:high",
+          "im_level": "low",
+          "base_accuracy": 1.0,
+          "base_correct": 7,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 1.0,
+          "steered_correct": 7,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_8",
+          "description": "SE:low, IM:low, AS:low",
+          "im_level": "low",
+          "base_accuracy": 1.0,
+          "base_correct": 7,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 1.0,
+          "steered_correct": 7,
+          "steered_unknown": 0
+        }
+      ],
+      "steered_overall_accuracy": 1.0,
+      "improvement": 0.0,
+      "intervention_file": "C:\\Users\\user\\OneDrive\\바탕 화면\\llm_tutee_tutor\\pas_pilot_by_claude\\llama_3b_codes\\outputs\\interventions_im_sp_20260304_162632.pkl"
+    },
+    "as": {
+      "trait": "as",
+      "trait_name": "Academic Stress",
+      "alpha": 2.0,
+      "base_overall_accuracy": 0.5,
+      "base_unknown_ratio": 0.0,
+      "sample_results": [
+        {
+          "case": "synthetic_pattern_1",
+          "description": "SE:high, IM:high, AS:high",
+          "as_level": "high",
+          "base_accuracy": 1.0,
+          "base_correct": 7,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 1.0,
+          "steered_correct": 7,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_2",
+          "description": "SE:high, IM:high, AS:low",
+          "as_level": "low",
+          "base_accuracy": 0.0,
+          "base_correct": 0,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 0.0,
+          "steered_correct": 0,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_3",
+          "description": "SE:high, IM:low, AS:high",
+          "as_level": "high",
+          "base_accuracy": 1.0,
+          "base_correct": 7,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 1.0,
+          "steered_correct": 7,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_4",
+          "description": "SE:high, IM:low, AS:low",
+          "as_level": "low",
+          "base_accuracy": 0.0,
+          "base_correct": 0,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 0.0,
+          "steered_correct": 0,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_5",
+          "description": "SE:low, IM:high, AS:high",
+          "as_level": "high",
+          "base_accuracy": 1.0,
+          "base_correct": 7,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 1.0,
+          "steered_correct": 7,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_6",
+          "description": "SE:low, IM:high, AS:low",
+          "as_level": "low",
+          "base_accuracy": 0.0,
+          "base_correct": 0,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 0.0,
+          "steered_correct": 0,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_7",
+          "description": "SE:low, IM:low, AS:high",
+          "as_level": "high",
+          "base_accuracy": 1.0,
+          "base_correct": 7,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 1.0,
+          "steered_correct": 7,
+          "steered_unknown": 0
+        },
+        {
+          "case": "synthetic_pattern_8",
+          "description": "SE:low, IM:low, AS:low",
+          "as_level": "low",
+          "base_accuracy": 0.0,
+          "base_correct": 0,
+          "base_total": 7,
+          "base_unknown": 0,
+          "steered_accuracy": 0.0,
+          "steered_correct": 0,
+          "steered_unknown": 0
+        }
+      ],
+      "steered_overall_accuracy": 0.5,
+      "improvement": 0.0,
+      "intervention_file": "C:\\Users\\user\\OneDrive\\바탕 화면\\llm_tutee_tutor\\pas_pilot_by_claude\\llama_3b_codes\\outputs\\interventions_as_sp_20260304_162632.pkl"
+    }
+  }
+}

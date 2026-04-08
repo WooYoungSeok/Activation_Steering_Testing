@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"c:\\\\Users\\\\user\\\\OneDrive\\\\바탕 화면\\\\llm_tutee_tutor\\\\sae_steering\"\" 2>/dev/null || ls -la \"/c/Users/user/OneDrive/바탕 화면/llm_tutee_tutor/sae_steering/\" 2>/dev/null || find \"/c/Users/user/OneDrive\" -type d -name \"sae_steering \")",
+      "Bash(pip install pypdf -q)",
+      "Bash(python -c \"import pypdf; r=pypdf.PdfReader\\(''Exploring the Personality Traits of LLMs through Latent Features Steering.pdf''\\); print\\(f''{len\\(r.pages\\)} pages''\\); [print\\(f''=== Page {i+1} ===\\\\n{p.extract_text\\(\\)[:2000]}''\\) for i,p in enumerate\\(r.pages[:6]\\)]\")",
+      "Bash(conda run -n base python -c \"import pypdf\")",
+      "Bash(conda run -n llm python -c \"import pypdf; print\\(''ok''\\)\")",
+      "Bash(conda env list)",
+      "WebFetch(domain:decoderesearch.github.io)",
+      "WebFetch(domain:github.com)",
+      "Bash(conda run -n local_tutee pip install sae-lens)",
+      "Bash(\"c:/Users/user/OneDrive/바탕 화면/llm_tutee_tutor/local_tutee/Scripts/pip.exe\" install sae-lens)",
+      "Bash(\"c:/Users/user/OneDrive/바탕 화면/llm_tutee_tutor/local_tutee/Scripts/python.exe\" -c \"import sae_lens; import transformers; print\\(''sae_lens:'', sae_lens.__version__\\); print\\(''transformers:'', transformers.__version__\\)\")",
+      "Bash(\"c:/Users/user/OneDrive/바탕 화면/llm_tutee_tutor/local_tutee/Scripts/pip.exe\" install torch==2.5.1+cu121 torchvision==0.20.1+cu121 torchaudio==2.5.1+cu121 --index-url https://download.pytorch.org/whl/cu121 --force-reinstall)",
+      "Bash(\"c:/Users/user/OneDrive/바탕 화면/llm_tutee_tutor/local_tutee/Scripts/python.exe\" -c \"import sae_lens; print\\(''sae_lens OK:'', sae_lens.__version__\\)\")",
+      "Bash(\"c:/Users/user/OneDrive/바탕 화면/llm_tutee_tutor/local_tutee/Scripts/python.exe\" -c \"import transformers; import torch; print\\(''transformers:'', transformers.__version__\\); print\\(''torch:'', torch.__version__\\); print\\(''CUDA:'', torch.cuda.is_available\\(\\)\\)\")",
+      "Bash(\"c:/Users/user/OneDrive/바탕 화면/llm_tutee_tutor/local_tutee/Scripts/python.exe\" -c \":*)",
+      "Bash(python -c \":*)",
+      "WebFetch(domain:arxiv.org)",
+      "WebFetch(domain:www.neuronpedia.org)"
+    ]
+  }
+}

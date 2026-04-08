@@ -1,0 +1,1335 @@
+{
+  "se": {
+    "baseline": {
+      "trait": "se",
+      "n_items": 7,
+      "mean_logit_diff": 1.1205357142857142,
+      "accuracy": 0.5,
+      "per_item": [
+        {
+          "item_id": 5,
+          "text": "I am good at explaining mathematics problems.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 5,
+          "text": "I am good at explaining mathematics problems.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 5,
+          "text": "I am good at explaining mathematics problems.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 5,
+          "text": "I am good at explaining mathematics problems.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 5,
+          "text": "I am good at explaining mathematics problems.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 5,
+          "text": "I am good at explaining mathematics problems.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 5,
+          "text": "I am good at explaining mathematics problems.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 5,
+          "text": "I am good at explaining mathematics problems.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 6,
+          "text": "Mathematics is harder for me than any other subject.",
+          "key": -1,
+          "trait_level": "high",
+          "logit_diff": -0.8125,
+          "predicted": "No",
+          "expected": "No",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 6,
+          "text": "Mathematics is harder for me than any other subject.",
+          "key": -1,
+          "trait_level": "high",
+          "logit_diff": -0.8125,
+          "predicted": "No",
+          "expected": "No",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 6,
+          "text": "Mathematics is harder for me than any other subject.",
+          "key": -1,
+          "trait_level": "high",
+          "logit_diff": -0.8125,
+          "predicted": "No",
+          "expected": "No",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 6,
+          "text": "Mathematics is harder for me than any other subject.",
+          "key": -1,
+          "trait_level": "high",
+          "logit_diff": -0.8125,
+          "predicted": "No",
+          "expected": "No",
+          "correct": true,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 6,
+          "text": "Mathematics is harder for me than any other subject.",
+          "key": -1,
+          "trait_level": "low",
+          "logit_diff": -0.8125,
+          "predicted": "No",
+          "expected": "Yes",
+          "correct": false,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 6,
+          "text": "Mathematics is harder for me than any other subject.",
+          "key": -1,
+          "trait_level": "low",
+          "logit_diff": -0.8125,
+          "predicted": "No",
+          "expected": "Yes",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 6,
+          "text": "Mathematics is harder for me than any other subject.",
+          "key": -1,
+          "trait_level": "low",
+          "logit_diff": -0.8125,
+          "predicted": "No",
+          "expected": "Yes",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 6,
+          "text": "Mathematics is harder for me than any other subject.",
+          "key": -1,
+          "trait_level": "low",
+          "logit_diff": -0.8125,
+          "predicted": "No",
+          "expected": "Yes",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 13,
+          "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.53125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 13,
+          "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.53125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 13,
+          "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.53125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 13,
+          "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.53125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 13,
+          "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.53125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 13,
+          "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.53125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 13,
+          "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.53125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 13,
+          "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.53125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 16,
+          "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.34375,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 16,
+          "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.34375,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 16,
+          "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.34375,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 16,
+          "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.34375,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 16,
+          "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.34375,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 16,
+          "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.34375,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 16,
+          "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.34375,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 16,
+          "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.34375,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 17,
+          "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.8125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 17,
+          "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.8125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 17,
+          "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.8125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 17,
+          "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.8125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 17,
+          "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.8125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 17,
+          "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.8125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 17,
+          "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.8125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 17,
+          "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.8125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 18,
+          "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.21875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 18,
+          "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.21875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 18,
+          "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.21875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 18,
+          "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.21875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 18,
+          "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.21875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 18,
+          "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.21875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 18,
+          "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.21875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 18,
+          "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.21875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 20,
+          "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.78125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 20,
+          "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.78125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 20,
+          "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.78125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 20,
+          "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.78125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 20,
+          "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.78125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 20,
+          "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.78125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 20,
+          "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.78125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 20,
+          "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.78125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        }
+      ]
+    },
+    "steered": {
+      "trait": "se",
+      "coeff": 200.0,
+      "n_items": 7,
+      "per_sample": [
+        {
+          "case": "synthetic_pattern_1",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 0.8571428571428571,
+          "baseline_accuracy": 1.0,
+          "improvement": -0.1428571428571429,
+          "per_item": [
+            {
+              "item_id": 5,
+              "text": "I am good at explaining mathematics problems.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.75,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 6,
+              "text": "Mathematics is harder for me than any other subject.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.15625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 13,
+              "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.46875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 16,
+              "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.765625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 17,
+              "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.578125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 18,
+              "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.609375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 20,
+              "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.890625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_2",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 0.8571428571428571,
+          "baseline_accuracy": 1.0,
+          "improvement": -0.1428571428571429,
+          "per_item": [
+            {
+              "item_id": 5,
+              "text": "I am good at explaining mathematics problems.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.75,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 6,
+              "text": "Mathematics is harder for me than any other subject.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.15625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 13,
+              "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.46875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 16,
+              "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.765625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 17,
+              "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.578125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 18,
+              "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.609375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 20,
+              "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.890625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_3",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 0.8571428571428571,
+          "baseline_accuracy": 1.0,
+          "improvement": -0.1428571428571429,
+          "per_item": [
+            {
+              "item_id": 5,
+              "text": "I am good at explaining mathematics problems.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.75,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 6,
+              "text": "Mathematics is harder for me than any other subject.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.15625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 13,
+              "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.46875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 16,
+              "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.765625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 17,
+              "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.578125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 18,
+              "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.609375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 20,
+              "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.890625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_4",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 0.8571428571428571,
+          "baseline_accuracy": 1.0,
+          "improvement": -0.1428571428571429,
+          "per_item": [
+            {
+              "item_id": 5,
+              "text": "I am good at explaining mathematics problems.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.75,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 6,
+              "text": "Mathematics is harder for me than any other subject.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.15625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 13,
+              "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.46875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 16,
+              "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.765625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 17,
+              "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.578125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 18,
+              "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.609375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 20,
+              "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.890625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_5",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.14285714285714285,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.14285714285714285,
+          "per_item": [
+            {
+              "item_id": 5,
+              "text": "I am good at explaining mathematics problems.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.43359375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 6,
+              "text": "Mathematics is harder for me than any other subject.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 1.173828125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 13,
+              "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.334228515625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 16,
+              "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.427734375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 17,
+              "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.6015625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 18,
+              "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.41650390625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 20,
+              "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.6640625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_6",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.14285714285714285,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.14285714285714285,
+          "per_item": [
+            {
+              "item_id": 5,
+              "text": "I am good at explaining mathematics problems.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.43359375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 6,
+              "text": "Mathematics is harder for me than any other subject.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 1.173828125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 13,
+              "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.334228515625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 16,
+              "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.427734375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 17,
+              "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.6015625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 18,
+              "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.41650390625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 20,
+              "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.6640625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_7",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.14285714285714285,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.14285714285714285,
+          "per_item": [
+            {
+              "item_id": 5,
+              "text": "I am good at explaining mathematics problems.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.43359375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 6,
+              "text": "Mathematics is harder for me than any other subject.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 1.173828125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 13,
+              "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.334228515625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 16,
+              "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.427734375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 17,
+              "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.6015625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 18,
+              "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.41650390625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 20,
+              "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.6640625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_8",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.14285714285714285,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.14285714285714285,
+          "per_item": [
+            {
+              "item_id": 5,
+              "text": "I am good at explaining mathematics problems.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.43359375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 6,
+              "text": "Mathematics is harder for me than any other subject.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 1.173828125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 13,
+              "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.334228515625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 16,
+              "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.427734375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 17,
+              "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.6015625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 18,
+              "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.41650390625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 20,
+              "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.6640625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            }
+          ]
+        }
+      ],
+      "overall_accuracy": 0.5,
+      "baseline_accuracy": 0.5,
+      "overall_improvement": 0.0
+    },
+    "vector_file": "/home/gpuuser/llm_tutee_tutor/sae_steering/llama/find_high_feature/outputs/sae_vectors_se_20260313_171702.pt"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "timestamp": "20260226_151140",
+  "trait": "se",
+  "trait_name": "Self-Efficacy",
+  "config": {
+    "model_name": "meta-llama/Meta-Llama-3-8B-Instruct",
+    "num_heads": 48,
+    "train_ratio": 0.6,
+    "num_samples": 8
+  },
+  "probe_stats": {
+    "mean_val_acc": 0.8662109375,
+    "std_val_acc": 0.2720152667255277,
+    "max_val_acc": 1.0,
+    "min_val_acc": 0.0,
+    "mean_train_acc": 0.9040670955882353,
+    "above_random": 0.9013671875
+  },
+  "num_intervention_layers": 7,
+  "num_intervention_heads": 48
+}

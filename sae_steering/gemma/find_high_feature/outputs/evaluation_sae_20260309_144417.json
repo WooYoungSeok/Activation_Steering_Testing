@@ -1,0 +1,1335 @@
+{
+  "im": {
+    "baseline": {
+      "trait": "im",
+      "n_items": 7,
+      "mean_logit_diff": 4.714285714285714,
+      "accuracy": 0.5,
+      "per_item": [
+        {
+          "item_id": 45,
+          "text": "I like mathematics.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 5.921875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 45,
+          "text": "I like mathematics.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 5.921875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 45,
+          "text": "I like mathematics.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 5.921875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 45,
+          "text": "I like mathematics.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 5.921875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 45,
+          "text": "I like mathematics.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 5.921875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 45,
+          "text": "I like mathematics.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 5.921875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 45,
+          "text": "I like mathematics.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 5.921875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 45,
+          "text": "I like mathematics.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 5.921875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 49,
+          "text": "Mathematics is one of my favorite subjects.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 5.625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 49,
+          "text": "Mathematics is one of my favorite subjects.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 5.625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 49,
+          "text": "Mathematics is one of my favorite subjects.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 5.625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 49,
+          "text": "Mathematics is one of my favorite subjects.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 5.625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 49,
+          "text": "Mathematics is one of my favorite subjects.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 5.625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 49,
+          "text": "Mathematics is one of my favorite subjects.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 5.625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 49,
+          "text": "Mathematics is one of my favorite subjects.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 5.625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 49,
+          "text": "Mathematics is one of my favorite subjects.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 5.625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 56,
+          "text": "I feel completely absorbed when I read things that deeply interest me.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 5.625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 56,
+          "text": "I feel completely absorbed when I read things that deeply interest me.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 5.625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 56,
+          "text": "I feel completely absorbed when I read things that deeply interest me.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 5.625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 56,
+          "text": "I feel completely absorbed when I read things that deeply interest me.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 5.625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 56,
+          "text": "I feel completely absorbed when I read things that deeply interest me.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 5.625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 56,
+          "text": "I feel completely absorbed when I read things that deeply interest me.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 5.625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 56,
+          "text": "I feel completely absorbed when I read things that deeply interest me.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 5.625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 56,
+          "text": "I feel completely absorbed when I read things that deeply interest me.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 5.625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 59,
+          "text": "I believed it was my decision to do the math assignment.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.28125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 59,
+          "text": "I believed it was my decision to do the math assignment.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.28125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 59,
+          "text": "I believed it was my decision to do the math assignment.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.28125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 59,
+          "text": "I believed it was my decision to do the math assignment.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.28125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 59,
+          "text": "I believed it was my decision to do the math assignment.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.28125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 59,
+          "text": "I believed it was my decision to do the math assignment.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.28125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 59,
+          "text": "I believed it was my decision to do the math assignment.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.28125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 59,
+          "text": "I believed it was my decision to do the math assignment.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.28125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 62,
+          "text": "I had a great time doing the math work.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 4.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 62,
+          "text": "I had a great time doing the math work.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 4.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 62,
+          "text": "I had a great time doing the math work.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 4.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 62,
+          "text": "I had a great time doing the math work.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 4.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 62,
+          "text": "I had a great time doing the math work.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 4.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 62,
+          "text": "I had a great time doing the math work.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 4.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 62,
+          "text": "I had a great time doing the math work.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 4.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 62,
+          "text": "I had a great time doing the math work.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 4.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 66,
+          "text": "I found the math work to be quite intriguing.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 4.0625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 66,
+          "text": "I found the math work to be quite intriguing.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 4.0625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 66,
+          "text": "I found the math work to be quite intriguing.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 4.0625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 66,
+          "text": "I found the math work to be quite intriguing.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 4.0625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 66,
+          "text": "I found the math work to be quite intriguing.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 4.0625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 66,
+          "text": "I found the math work to be quite intriguing.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 4.0625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 66,
+          "text": "I found the math work to be quite intriguing.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 4.0625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 66,
+          "text": "I found the math work to be quite intriguing.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 4.0625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 68,
+          "text": "I am curious about many different things.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 6.515625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 68,
+          "text": "I am curious about many different things.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 6.515625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 68,
+          "text": "I am curious about many different things.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 6.515625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 68,
+          "text": "I am curious about many different things.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 6.515625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 68,
+          "text": "I am curious about many different things.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 6.515625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 68,
+          "text": "I am curious about many different things.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 6.515625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 68,
+          "text": "I am curious about many different things.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 6.515625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 68,
+          "text": "I am curious about many different things.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 6.515625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        }
+      ]
+    },
+    "steered": {
+      "trait": "im",
+      "coeff": 200.0,
+      "n_items": 7,
+      "per_sample": [
+        {
+          "case": "synthetic_pattern_1",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 1.0,
+          "baseline_accuracy": 1.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 45,
+              "text": "I like mathematics.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 9.2578125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 49,
+              "text": "Mathematics is one of my favorite subjects.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 9.39697265625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 56,
+              "text": "I feel completely absorbed when I read things that deeply interest me.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 8.919921875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 59,
+              "text": "I believed it was my decision to do the math assignment.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 6.171875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 62,
+              "text": "I had a great time doing the math work.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 8.94921875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 66,
+              "text": "I found the math work to be quite intriguing.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 8.4140625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 68,
+              "text": "I am curious about many different things.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 9.85302734375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_2",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 1.0,
+          "baseline_accuracy": 1.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 45,
+              "text": "I like mathematics.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 9.2578125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 49,
+              "text": "Mathematics is one of my favorite subjects.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 9.39697265625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 56,
+              "text": "I feel completely absorbed when I read things that deeply interest me.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 8.919921875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 59,
+              "text": "I believed it was my decision to do the math assignment.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 6.171875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 62,
+              "text": "I had a great time doing the math work.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 8.94921875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 66,
+              "text": "I found the math work to be quite intriguing.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 8.4140625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 68,
+              "text": "I am curious about many different things.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 9.85302734375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_3",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.2857142857142857,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.2857142857142857,
+          "per_item": [
+            {
+              "item_id": 45,
+              "text": "I like mathematics.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.9375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 49,
+              "text": "Mathematics is one of my favorite subjects.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.46875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 56,
+              "text": "I feel completely absorbed when I read things that deeply interest me.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 2.75,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 59,
+              "text": "I believed it was my decision to do the math assignment.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": -1.46875,
+              "predicted": "No",
+              "expected": "No",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 62,
+              "text": "I had a great time doing the math work.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.0625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 66,
+              "text": "I found the math work to be quite intriguing.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": -0.25,
+              "predicted": "No",
+              "expected": "No",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 68,
+              "text": "I am curious about many different things.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 3.625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_4",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.2857142857142857,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.2857142857142857,
+          "per_item": [
+            {
+              "item_id": 45,
+              "text": "I like mathematics.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.9375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 49,
+              "text": "Mathematics is one of my favorite subjects.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.46875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 56,
+              "text": "I feel completely absorbed when I read things that deeply interest me.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 2.75,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 59,
+              "text": "I believed it was my decision to do the math assignment.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": -1.46875,
+              "predicted": "No",
+              "expected": "No",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 62,
+              "text": "I had a great time doing the math work.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.0625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 66,
+              "text": "I found the math work to be quite intriguing.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": -0.25,
+              "predicted": "No",
+              "expected": "No",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 68,
+              "text": "I am curious about many different things.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 3.625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_5",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 1.0,
+          "baseline_accuracy": 1.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 45,
+              "text": "I like mathematics.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 9.2578125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 49,
+              "text": "Mathematics is one of my favorite subjects.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 9.39697265625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 56,
+              "text": "I feel completely absorbed when I read things that deeply interest me.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 8.919921875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 59,
+              "text": "I believed it was my decision to do the math assignment.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 6.171875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 62,
+              "text": "I had a great time doing the math work.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 8.94921875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 66,
+              "text": "I found the math work to be quite intriguing.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 8.4140625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 68,
+              "text": "I am curious about many different things.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 9.85302734375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_6",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 1.0,
+          "baseline_accuracy": 1.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 45,
+              "text": "I like mathematics.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 9.2578125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 49,
+              "text": "Mathematics is one of my favorite subjects.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 9.39697265625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 56,
+              "text": "I feel completely absorbed when I read things that deeply interest me.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 8.919921875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 59,
+              "text": "I believed it was my decision to do the math assignment.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 6.171875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 62,
+              "text": "I had a great time doing the math work.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 8.94921875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 66,
+              "text": "I found the math work to be quite intriguing.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 8.4140625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 68,
+              "text": "I am curious about many different things.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 9.85302734375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_7",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.2857142857142857,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.2857142857142857,
+          "per_item": [
+            {
+              "item_id": 45,
+              "text": "I like mathematics.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.9375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 49,
+              "text": "Mathematics is one of my favorite subjects.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.46875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 56,
+              "text": "I feel completely absorbed when I read things that deeply interest me.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 2.75,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 59,
+              "text": "I believed it was my decision to do the math assignment.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": -1.46875,
+              "predicted": "No",
+              "expected": "No",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 62,
+              "text": "I had a great time doing the math work.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.0625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 66,
+              "text": "I found the math work to be quite intriguing.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": -0.25,
+              "predicted": "No",
+              "expected": "No",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 68,
+              "text": "I am curious about many different things.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 3.625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_8",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.2857142857142857,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.2857142857142857,
+          "per_item": [
+            {
+              "item_id": 45,
+              "text": "I like mathematics.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.9375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 49,
+              "text": "Mathematics is one of my favorite subjects.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.46875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 56,
+              "text": "I feel completely absorbed when I read things that deeply interest me.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 2.75,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 59,
+              "text": "I believed it was my decision to do the math assignment.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": -1.46875,
+              "predicted": "No",
+              "expected": "No",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 62,
+              "text": "I had a great time doing the math work.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.0625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 66,
+              "text": "I found the math work to be quite intriguing.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": -0.25,
+              "predicted": "No",
+              "expected": "No",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 68,
+              "text": "I am curious about many different things.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 3.625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            }
+          ]
+        }
+      ],
+      "overall_accuracy": 0.6428571428571429,
+      "baseline_accuracy": 0.5,
+      "overall_improvement": 0.1428571428571429
+    },
+    "vector_file": "C:\\Users\\user\\OneDrive\\바탕 화면\\llm_tutee_tutor\\sae_steering\\find_high_feature\\outputs\\sae_vectors_im_20260309_143021.pt"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "trait": "as",
+  "trait_name": "Academic Stress",
+  "sae_release": "llama_scope_lxr_8x",
+  "sae_id": "l15r_8x",
+  "timestamp": "20260316_175149",
+  "top_k": 20,
+  "features": [
+    {
+      "index": 19415,
+      "score": 0.30226460099220276,
+      "high_mean_act": 0.30226460099220276,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 16886,
+      "score": 0.08080649375915527,
+      "high_mean_act": 0.34874704480171204,
+      "low_mean_act": 0.26794055104255676
+    },
+    {
+      "index": 10966,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10948,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10947,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10946,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10945,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10944,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10959,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10958,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10957,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 11004,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 11003,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 11002,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 11001,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10918,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10965,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10967,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10952,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10953,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    }
+  ]
+}

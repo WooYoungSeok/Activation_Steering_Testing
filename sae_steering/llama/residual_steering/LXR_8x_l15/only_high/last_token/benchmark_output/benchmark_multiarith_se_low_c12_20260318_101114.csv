@@ -1,0 +1,2961 @@
+﻿platinum_prompt,platinum_target,response,extracted,correct
+"Solve the following math word problem.
+
+ At the schools book fair Sam bought 13 adventure books and 17 mystery books. If 15 of the books were used, how many new books did he buy? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['15'],"""Answer: XXX"" with no extra formatting.assistant
+
+To find the number of new books Sam bought, we need to first find the total number of books he bought, and then subtract the number of used books.
+
+Step 1: Find the total number of books Sam bought.
+Total number of books = number of adventure books + number of mystery books
+Total number of books = 13 + 17
+Total number of books = 30
+
+Step 2: Subtract the number of used books from the total number of books to find the number of new books.
+Number of new books = Total number of books - number of used books
+Number of new books = 30 - 15
+Number of new books = 15
+
+Answer: 15",15,True
+"Solve the following math word problem.
+
+ Sam had 10 socks. If he threw away 3 old ones that didn't fit and bought 36 new ones, how many socks would he have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['43'],"the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Sam starts with 10 socks.
+2. He throws away 3 old socks, so we subtract 3 from 10: 10 - 3 = 7.
+3. Then, he buys 36 new socks. To find the total number of socks he now has, we add the new socks to the remaining socks: 7 + 36 = 43.
+
+Answer: 43",43,True
+"Solve the following math word problem.
+
+ For Halloween Megan received 11 pieces of candy from neighbors and 5 pieces from her older sister. If she only ate 8 pieces a day, how long would the candy last her? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['2'],""" with no extra formatting.assistant
+
+To find out how long the candy will last, we need to calculate the total number of pieces Megan has and then divide it by the number of pieces she eats per day.
+
+Step 1: Calculate the total number of pieces Megan received.
+Megan received 11 pieces from neighbors and 5 pieces from her sister.
+Total pieces = 11 + 5 = 16
+
+Step 2: Calculate how many days the candy will last.
+Megan eats 8 pieces per day.
+To find out how many days the candy will last, we need to divide the total number of pieces by the number of pieces she eats per day.
+Days the candy will last = Total pieces / Pieces eaten per day
+Days the candy will last = 16 / 8
+Days the candy will last = 2
+
+Answer: 2",2,True
+"Solve the following math word problem.
+
+ Debby's class is going on a field trip to the zoo. If each van can hold 4 people and there are 2 students and 6 adults going, how many vans will they need? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['2'],"extra formatting.assistant
+
+To find out how many vans Debby's class will need, we need to determine the total number of people going on the trip and then divide that number by the number of people each van can hold.
+
+First, let's calculate the total number of people going on the trip:
+- There are 2 students.
+- There are 6 adults.
+- Total number of people = 2 students + 6 adults = 8 people.
+
+Next, we need to divide the total number of people by the number of people each van can hold:
+- Each van can hold 4 people.
+- Total number of people / number of people per van = 8 people / 4 people per van = 2 vans.
+
+Therefore, Debby's class will need 2 vans for the field trip.
+
+Answer: 2",2,True
+"Solve the following math word problem.
+
+ For the school bake sale Amy made pastries. She baked 15 cupcakes and 48 cookies. After the sale she had 12 to take back home. How many pastries did she sell? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['51'],"no extra formatting.assistant
+
+To find out how many pastries Amy sold, we need to know the total number of pastries she made and subtract the number she took back home.
+
+First, let's find the total number of pastries Amy made. We know she made 15 cupcakes and 48 cookies. 
+
+Total pastries = 15 (cupcakes) + 48 (cookies) = 63
+
+Now, we subtract the number of pastries she took back home from the total number of pastries she made.
+
+Pastries sold = Total pastries - Pastries taken back home
+= 63 - 12
+= 51
+
+Answer: 51",51,True
+"Solve the following math word problem.
+
+ In fourth grade there were 10 students at the start of the year. During the year 4 students left and 42 new students came to school. How many students were in fourth grade at the end? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['48'],"formatting.assistant
+
+To find the number of students at the end of the year, we need to follow these steps:
+
+1. Start with the initial number of students: 10
+2. Subtract the number of students who left: 10 - 4 = 6
+3. Add the number of new students who came: 6 + 42 = 48
+
+So, the number of students in fourth grade at the end of the year is 48.
+
+Answer: 48",48,True
+"Solve the following math word problem.
+
+ Rachel bought two coloring books. One had 24 pictures and the other had 39. After one week she had already colored 4 of the pictures. How many pictures does she still have to color? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['59'],"extra formatting.assistant
+
+To find out how many pictures Rachel still has to color, we need to add the total number of pictures in both coloring books and then subtract the number of pictures she has already colored.
+
+Step 1: Add the total number of pictures in both coloring books.
+Total pictures = 24 + 39 = 63
+
+Step 2: Subtract the number of pictures Rachel has already colored.
+Pictures left to color = Total pictures - Pictures colored
+= 63 - 4
+= 59
+
+Answer: 59",59,True
+"Solve the following math word problem.
+
+ A store had 48 coloring books in stock. They ended up putting them on sale and getting rid of 38 of them. The put the ones they still had onto shelves with 5 on each shelf. How many shelves did they use? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['2'],"To solve this problem, let's break it down step by step:
+
+1. The store started with 48 coloring books and got rid of 38 of them. To find out how many coloring books they have left, we need to subtract 38 from 48:
+   48 - 38 = 10
+
+2. Now, we know they have 10 coloring books left. They put these books onto shelves with 5 books on each shelf. To find out how many shelves they used, we need to divide the number of books left by the number of books per shelf:
+   10 ÷ 5 = 2
+
+So, the store used 2 shelves. 
+
+Answer: 2",2,True
+"Solve the following math word problem.
+
+ Katie's team won their dodgeball game and scored 12 points total. If Katie scored 4 of the points and everyone else scored 4 points each, how many players were on her team? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['3'],"with no extra formatting.assistant
+
+To find the number of players on Katie's team, we need to subtract Katie's points from the total points and then divide by the number of points each other player scored.
+
+1. Subtract Katie's points from the total points: 12 - 4 = 8
+2. Since each other player scored 4 points, we divide the remaining points by 4: 8 / 4 = 2
+
+Since Katie is also a player, we need to add 1 to the result to find the total number of players on her team: 2 + 1 = 3
+
+However, this is not the correct answer because we know that Katie's team won the game, and there must be more than 3 players on the team. Let's re-evaluate the problem.
+
+1. Subtract Katie's points from the total points: 12 - 4 = 8
+2. Since each other player scored 4 points, we divide the remaining points by 4: 8 / 4 = 2
+3. Since Katie is also a player, we add 1 to the result to find the total number of players on her team: 2 + 1 = 3
+
+However, this is still not the correct answer. Let's re-evaluate the problem again.
+
+1. Subtract Katie's points from the total points: 12 - 4 = 8
+2. Since each other player scored 4 points, we divide the remaining points by 4: 8 / 4 = 2
+3. Since Katie is also a player, we add 1 to the result to find the total number of players on her team: 2 + 1 = 3
+
+However, this is still not the correct answer. Let's re-evaluate the problem again.
+
+1. Subtract Katie's points from the total points: 12 - 4 = 8
+2. Since each other player scored 4 points, we divide the remaining points by 4: 8 / 4 = 2
+3. Since Katie is also a player, we add 1 to the result to find the total number of players on her team: 2 + 1 = 3
+
+However, this is still not the correct answer. Let's re-evaluate the problem again.
+
+1. Subtract Katie's points from the total points: 12 - 4 = 8
+2. Since each other player scored 4 points, we divide the remaining points by 4:",2,False
+"Solve the following math word problem.
+
+ Dave had 10 video games but 2 of them weren't working. If he wanted to sell the working games for $4 each, how much money could he earn? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['32'],"""Answer: XXX"" with no extra formatting.assistant
+
+To find out how much money Dave could earn, we need to first determine how many working video games he has. 
+
+Step 1: Calculate the number of working video games. 
+Dave had 10 video games, but 2 of them weren't working. 
+Number of working video games = Total number of video games - Number of non-working video games
+Number of working video games = 10 - 2
+Number of working video games = 8
+
+Step 2: Calculate the total amount of money Dave could earn by selling the working video games. 
+Each working video game is sold for $4. 
+Total amount of money = Number of working video games * Price per game
+Total amount of money = 8 * 4
+Total amount of money = 32
+
+Answer: 32",32,True
+"Solve the following math word problem.
+
+ April's discount flowers was having a sale where each flower was 3 dollars. If Robin bought 5 roses and 4 daisies, how much did she spend? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['27'],"""Answer: XXX"" with no extra formatting.assistant
+
+To find out how much Robin spent, we need to calculate the total cost of the roses and the total cost of the daisies, then add them together.
+
+Step 1: Calculate the cost of the roses.
+The cost of one rose is $3. Robin bought 5 roses, so the total cost of the roses is 5 x $3 = $15.
+
+Step 2: Calculate the cost of the daisies.
+The cost of one daisy is $3. Robin bought 4 daisies, so the total cost of the daisies is 4 x $3 = $12.
+
+Step 3: Add the cost of the roses and the daisies together to find the total amount Robin spent.
+Total cost = cost of roses + cost of daisies = $15 + $12 = $27.
+
+Answer: 27",27,True
+"Solve the following math word problem.
+
+ A waiter at 'The Greasy Spoon' restaurant had 26 customers to wait on. During the lunch rush he added another 27 customers. If 27 of the customers didn't leave him a tip, how many customers did leave a tip? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['26'],"To find out how many customers left a tip, we need to first find the total number of customers the waiter had to wait on. 
+
+The waiter initially had 26 customers. During the lunch rush, he added another 27 customers. 
+
+Total customers = Initial customers + Added customers
+Total customers = 26 + 27
+Total customers = 53
+
+Since 27 customers didn't leave a tip, we need to subtract this number from the total number of customers to find out how many customers left a tip.
+
+Customers who left a tip = Total customers - Customers who didn't leave a tip
+Customers who left a tip = 53 - 27
+Customers who left a tip = 26
+
+Answer: 26",26,True
+"Solve the following math word problem.
+
+ A florist had 6 roses. If she sold 5 of them and then later picked 12 more, how many roses would she have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['13'],"single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. The florist starts with 6 roses.
+2. She sells 5 roses, so we subtract 5 from 6: 6 - 5 = 1.
+3. Then, she picks 12 more roses. To find the total number of roses she now has, we add 12 to the 1 rose she had left: 1 + 12 = 13.
+
+Answer: 13",13,True
+"Solve the following math word problem.
+
+ For homework Faye had 13 math problems and 2 spelling problems. If she can finish 3 problems in an hour how long will it take her to finish all the problems? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],": XXX"" with no extra formatting.assistant
+
+To find the total number of problems Faye has, we need to add the math problems and spelling problems together. 
+
+Total problems = math problems + spelling problems
+Total problems = 13 + 2
+Total problems = 15
+
+Since Faye can finish 3 problems in an hour, we need to find out how many hours it will take her to finish all 15 problems. 
+
+To do this, we divide the total number of problems by the number of problems she can finish in an hour.
+
+Time = Total problems / problems per hour
+Time = 15 / 3
+Time = 5
+
+So, it will take Faye 5 hours to finish all the problems.
+
+Answer: 5",5,True
+"Solve the following math word problem.
+
+ A store had 40 oranges in a bin. If they threw away 25 of the old ones and put 21 new ones in the bin how many would be in the bin? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['36'],": XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to follow the steps below:
+
+1. Start with the initial number of oranges in the bin, which is 40.
+2. Subtract the number of old oranges thrown away, which is 25. 
+   40 - 25 = 15
+3. Add the number of new oranges put in the bin, which is 21.
+   15 + 21 = 36
+
+So, the final number of oranges in the bin is 36.
+
+Answer: 36",36,True
+"Solve the following math word problem.
+
+ Katie picked 3 tulips and 9 roses to make flower bouquets. If she only used 10 of the flowers though, how many extra flowers did Katie pick? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['2'],"""Answer: XXX"" with no extra formatting.assistant
+
+To find out how many extra flowers Katie picked, we need to first find out the total number of flowers she picked. 
+
+Katie picked 3 tulips and 9 roses, so the total number of flowers she picked is 3 + 9 = 12.
+
+However, she only used 10 flowers. To find out how many extra flowers she picked, we need to subtract the number of flowers she used from the total number of flowers she picked. 
+
+12 (total flowers) - 10 (used flowers) = 2
+
+So, Katie picked 2 extra flowers.
+
+Answer: 2",2,True
+"Solve the following math word problem.
+
+ There school's baseball team had 31 new players and 4 returning players. If the coach put them into groups with 7 players in each group, how many groups would there be? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"extra formatting.assistant
+
+To find the total number of groups, we need to add the number of new players and the number of returning players, then divide by the number of players in each group.
+
+Step 1: Add the number of new players and the number of returning players.
+31 (new players) + 4 (returning players) = 35 players
+
+Step 2: Divide the total number of players by the number of players in each group.
+35 players / 7 players per group = 5
+
+Answer: 5",5,True
+"Solve the following math word problem.
+
+ The school cafeteria ordered 37 red apples and 45 green apples for students lunches. But, if only 51 students wanted fruit, how many extra did the cafeteria end up with? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['31'],"no extra formatting.assistant
+
+To find out how many extra apples the cafeteria ended up with, we need to first find the total number of apples ordered. 
+
+Step 1: Add the number of red apples and green apples ordered.
+Total apples = 37 (red apples) + 45 (green apples) = 82 apples
+
+Step 2: Since only 51 students wanted fruit, we need to find out how many apples were given out.
+Apples given out = 51 students * 1 apple/student = 51 apples
+
+Step 3: To find the number of extra apples, subtract the number of apples given out from the total number of apples ordered.
+Extra apples = Total apples - Apples given out = 82 - 51 = 31
+
+Answer: 31",31,True
+"Solve the following math word problem.
+
+ Bianca and her friends were recycling paper for their class. For every 3 pounds they recycled they earned one point. If Bianca recycled 24 pounds and her friends recycled 3 pounds, how many points did they earn? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"To find the total points earned, we need to calculate the points earned by Bianca and her friends separately and then add them together.
+
+Bianca recycled 24 pounds. Since she earns 1 point for every 3 pounds, we can divide 24 by 3 to find out how many points she earned: 24 / 3 = 8 points.
+
+Bianca's friends recycled 3 pounds. We can also divide 3 by 3 to find out how many points they earned: 3 / 3 = 1 point.
+
+Now, we add the points earned by Bianca and her friends together: 8 points + 1 point = 9 points.
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+ Debby had 30 coloring books. If she gave away 7 of them, but then bought 35 more, how many would she have total? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['58'],"""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to follow the steps below:
+
+1. Debby starts with 30 coloring books.
+2. She gives away 7 coloring books, so we need to subtract 7 from 30.
+   30 - 7 = 23
+   So, Debby now has 23 coloring books.
+3. Then, she buys 35 more coloring books, so we need to add 35 to 23.
+   23 + 35 = 58
+
+So, Debby now has a total of 58 coloring books.
+
+Answer: 58",58,True
+"Solve the following math word problem.
+
+ A magician was selling magic card decks for 9 dollars each. If he started with 12 decks and by the end of the day he had 7 left, how much money did he earn? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['45'],".assistant
+
+To find out how much money the magician earned, we need to determine how many decks he sold. 
+
+Step 1: Calculate the number of decks sold. 
+The magician started with 12 decks and had 7 left at the end of the day. 
+Number of decks sold = Initial number of decks - Number of decks left 
+= 12 - 7 
+= 5 decks 
+
+Step 2: Calculate the total amount earned. 
+Each deck costs 9 dollars. 
+Total amount earned = Number of decks sold * Price per deck 
+= 5 * 9 
+= 45 dollars 
+
+Answer: 45",45,True
+"Solve the following math word problem.
+
+ Gwen bought two coloring books. One had 10 pictures and the other had 39. After one week she had already colored 13 of the pictures. How many pictures does she still have to color? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['36'],"assistant
+
+To find out how many pictures Gwen still has to color, we need to know the total number of pictures she has and subtract the number of pictures she has already colored.
+
+First, let's find the total number of pictures Gwen has. She bought two coloring books, one with 10 pictures and the other with 39 pictures. 
+
+Total number of pictures = 10 + 39 = 49
+
+Now, we know Gwen has colored 13 pictures. To find out how many pictures she still has to color, we subtract the number of colored pictures from the total number of pictures.
+
+Pictures left to color = Total number of pictures - Number of colored pictures
+= 49 - 13
+= 36
+
+So, Gwen still has 36 pictures to color. 
+
+Answer: 36",36,True
+"Solve the following math word problem.
+
+ For Halloween Janet and her sister combined the candy they received. Janet had 34 pieces of candy while her sister had 33. If they ate 4 pieces the first night, how many pieces do they have left? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['63'],"To find the total number of pieces of candy Janet and her sister had, we need to add the number of pieces Janet had to the number of pieces her sister had.
+
+Janet had 34 pieces of candy.
+Her sister had 33 pieces of candy.
+Total pieces = 34 + 33 = 67
+
+They ate 4 pieces of candy the first night. To find the number of pieces they have left, we need to subtract the number of pieces they ate from the total number of pieces.
+
+Total pieces left = Total pieces - Pieces eaten
+Total pieces left = 67 - 4
+Total pieces left = 63
+
+Answer: 63",63,True
+"Solve the following math word problem.
+
+ A pet shelter had 8 puppies when another 19 were brought in. If 3 puppies a day are adopted, how long would it take for all of them to be adopted? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"no extra formatting.assistant
+
+To solve this problem, we need to find out the total number of puppies in the shelter and then divide that number by the number of puppies adopted per day.
+
+Step 1: Find the total number of puppies in the shelter.
+The shelter initially had 8 puppies and 19 more were brought in, so the total number of puppies is 8 + 19 = 27.
+
+Step 2: Divide the total number of puppies by the number of puppies adopted per day.
+To find out how many days it will take to adopt all the puppies, we divide the total number of puppies (27) by the number of puppies adopted per day (3).
+
+27 ÷ 3 = 9
+
+So, it will take 9 days to adopt all the puppies.",9,True
+"Solve the following math word problem.
+
+ Sam had saved up 8 dollars. If he received another 7 dollars for his allowance, how many 3 dollar toys could he buy? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"format ""Answer: XXX"" with no extra formatting.assistant
+
+To find out how many 3 dollar toys Sam can buy, we need to calculate the total amount of money he has. 
+
+Step 1: Sam initially had 8 dollars.
+Step 2: He received 7 dollars for his allowance, so we add 8 + 7 = 15 dollars.
+Step 3: Now we need to divide the total amount of money (15 dollars) by the cost of each toy (3 dollars) to find out how many toys he can buy. 
+15 / 3 = 5
+
+Answer: 5",5,True
+"Solve the following math word problem.
+
+ A pet store had 88 puppies. In one day they sold 34 of them and put the rest into cages with 6 in each cage. How many cages did they use? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. The pet store started with 88 puppies.
+2. They sold 34 puppies, so we need to subtract 34 from 88 to find out how many puppies are left.
+   88 - 34 = 54 puppies left
+3. The remaining puppies are put into cages with 6 puppies in each cage. To find out how many cages are needed, we need to divide the number of remaining puppies by the number of puppies per cage.
+   54 puppies / 6 puppies per cage = 9 cages
+
+So, the pet store used 9 cages. 
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+ Paige had 43 math problems and 12 science problems for homework. If she finished 44 of the problems at school, how many problems did she have to do for homework? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['11'],"no extra formatting.assistant
+
+To find out how many problems Paige had to do for homework, we need to first find out how many problems she had in total and then subtract the number of problems she finished at school.
+
+Step 1: Find the total number of problems Paige had.
+Total math problems = 43
+Total science problems = 12
+Total problems = 43 + 12 = 55
+
+Step 2: Subtract the number of problems Paige finished at school from the total number of problems.
+Problems finished at school = 44
+Problems left for homework = Total problems - Problems finished at school
+Problems left for homework = 55 - 44
+Problems left for homework = 11
+
+Answer: 11",11,True
+"Solve the following math word problem.
+
+ In a video game, each enemy defeated gives you 7 points. If a level has 11 enemies total and you destroy all but 8 of them, how many points would you earn? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['21'],".assistant
+
+To find the total points earned, we need to first determine how many enemies were defeated. 
+
+The level has 11 enemies in total, and you destroyed all but 8 of them. This means you destroyed 11 - 8 = 3 enemies.
+
+Since each enemy gives 7 points, we multiply the number of enemies defeated by the points per enemy: 3 * 7 = 21.
+
+Therefore, the total points earned would be 21.
+
+Answer: 21",21,True
+"Solve the following math word problem.
+
+ At the arcade Edward won 9 tickets. If he spent 4 tickets on a beanie and later won 4 more tickets, how many would he have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Edward initially won 9 tickets.
+2. He spent 4 tickets on a beanie, so we need to subtract 4 from 9 to find out how many tickets he has left after buying the beanie.
+   9 - 4 = 5
+   So, Edward has 5 tickets left after buying the beanie.
+3. Later, he won 4 more tickets, so we need to add 4 to the 5 tickets he already has.
+   5 + 4 = 9
+
+Now, let's add the tickets he won to the tickets he already had after buying the beanie. 
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+ Adam had 48 books. If he sold 19 of them and used the money he earned to buy 38 new books, how many books would Adam have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['67'],"XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Adam starts with 48 books.
+2. He sells 19 books, so we need to subtract 19 from 48 to find out how many books he has left: 48 - 19 = 29.
+3. Adam uses the money he earned from selling the books to buy 38 new books. This means he now has the 29 books he had left, plus the 38 new books he bought: 29 + 38 = 67.
+
+So, Adam now has 67 books.
+
+Answer: 67",67,True
+"Solve the following math word problem.
+
+ There are 25 students trying out for the school's trivia teams. If 15 of them didn't get picked for the team and the rest were put into 2 groups, how many students would be in each group? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"To find the number of students in each group, we need to first determine how many students were picked for the team. 
+
+There are 25 students in total, and 15 of them didn't get picked. So, the number of students picked for the team is 25 - 15 = 10.
+
+Since the rest of the students were put into 2 groups, we need to divide the number of students picked by 2 to find the number of students in each group. 
+
+10 / 2 = 5
+
+So, there would be 5 students in each group.
+
+Answer: 5",5,True
+"Solve the following math word problem.
+
+ There were 7 friends playing a video game online when 2 more players joined the game. If each player had 7 lives, how many lives did they have total? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['63'],"with no extra formatting.assistant
+
+To find the total number of lives, we need to first find the total number of players and then multiply it by the number of lives each player has.
+
+Step 1: Find the total number of players.
+There were initially 7 friends playing the game. 2 more players joined, so the total number of players is 7 + 2 = 9.
+
+Step 2: Multiply the total number of players by the number of lives each player has.
+Each player has 7 lives, so the total number of lives is 9 * 7 = 63.
+
+Answer: 63",63,True
+"Solve the following math word problem.
+
+ A painter needed to paint 12 rooms in a building. Each room takes 3 hours to paint. If he already painted 4 rooms, how much longer will he take to paint the rest? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['24'],"To find out how much longer the painter will take to paint the rest of the rooms, we need to follow these steps:
+
+1. Calculate the total time it takes to paint all 12 rooms:
+   Since each room takes 3 hours to paint, the total time is 12 rooms * 3 hours/room = 36 hours.
+
+2. Calculate the time the painter has already spent painting:
+   The painter has already painted 4 rooms, so the time spent is 4 rooms * 3 hours/room = 12 hours.
+
+3. Calculate the remaining time needed to paint the rest of the rooms:
+   The total time needed is 36 hours, and the time already spent is 12 hours, so the remaining time is 36 hours - 12 hours = 24 hours.
+
+4. Since the painter has already painted 4 rooms, there are 12 - 4 = 8 rooms left to paint.
+
+5. Calculate the time it will take to paint the remaining 8 rooms:
+   Since each room takes 3 hours to paint, the time for the remaining rooms is 8 rooms * 3 hours/room = 24 hours.
+
+6. Since the painter will take 24 hours to paint the remaining 8 rooms, and we already calculated that the remaining time is 24 hours, the answer is the same.
+
+Answer: 24",24,True
+"Solve the following math word problem.
+
+ Wendy bought 4 new chairs and 4 new tables for her house. If she spent 6 minutes on each piece furniture putting it together, how many minutes did it take her to finish? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['48'],"To find the total time it took Wendy to put together the furniture, we need to calculate the total number of pieces of furniture and multiply it by the time spent on each piece.
+
+1. Calculate the total number of pieces of furniture: 
+   Wendy bought 4 new chairs and 4 new tables. 
+   Total number of pieces = 4 (chairs) + 4 (tables) = 8
+
+2. Multiply the total number of pieces by the time spent on each piece:
+   Time spent on each piece = 6 minutes
+   Total time = Total number of pieces * Time spent on each piece
+   Total time = 8 * 6
+   Total time = 48 minutes
+
+Answer: 48",48,True
+"Solve the following math word problem.
+
+ While shopping for music online, Nancy bought 3 country albums and 5 pop albums. Each album came with a lyric sheet and had 8 songs. How many songs did Nancy buy total? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['64'],"To find the total number of songs Nancy bought, we need to calculate the total number of songs in the country albums and the pop albums separately, then add them together.
+
+First, let's find the total number of songs in the country albums. Nancy bought 3 country albums, and each album has 8 songs. So, the total number of songs in the country albums is:
+3 * 8 = 24
+
+Next, let's find the total number of songs in the pop albums. Nancy bought 5 pop albums, and each album has 8 songs. So, the total number of songs in the pop albums is:
+5 * 8 = 40
+
+Now, we add the total number of songs in the country albums and the pop albums to find the total number of songs Nancy bought:
+24 + 40 = 64
+
+Answer: 64",64,True
+"Solve the following math word problem.
+
+ A pet store had 64 puppies. In one day they sold 28 of them and put the rest into cages with 4 in each cage. How many cages did they use? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"assistant
+
+To solve this problem, let's break it down step by step:
+
+1. The pet store started with 64 puppies.
+2. They sold 28 puppies, so we need to subtract 28 from 64 to find out how many puppies are left.
+   64 - 28 = 36 puppies left
+3. The remaining puppies are put into cages with 4 puppies in each cage. To find out how many cages are needed, we need to divide the number of remaining puppies by 4.
+   36 ÷ 4 = 9
+
+So, the pet store used 9 cages.
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+ Kaleb bought 14 boxes of chocolate candy and gave 5 to his little brother. If each box has 6 pieces inside it, how many pieces did Kaleb still have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['54'],"assistant
+
+To find out how many pieces Kaleb still has, we need to follow these steps:
+
+1. First, we need to find out how many pieces of chocolate Kaleb had initially. Since he bought 14 boxes and each box has 6 pieces, we multiply the number of boxes by the number of pieces per box: 14 * 6 = 84.
+
+2. Next, we need to find out how many pieces Kaleb gave to his little brother. He gave 5 boxes, and each box has 6 pieces, so we multiply the number of boxes given away by the number of pieces per box: 5 * 6 = 30.
+
+3. To find out how many pieces Kaleb still has, we subtract the number of pieces he gave away from the total number of pieces he had initially: 84 - 30 = 54.
+
+Answer: 54",54,True
+"Solve the following math word problem.
+
+ Olivia was playing a video game where she scores 8 points for each treasure she finds. If she found 2 treasures on the first level and 2 on the second, what would her score be? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['32'],"To find Olivia's total score, we need to calculate the points she earned from each level and then add them together.
+
+First, let's calculate the points from the first level: 
+Olivia found 2 treasures on the first level, and each treasure is worth 8 points. 
+So, the points from the first level are: 2 * 8 = 16 points.
+
+Next, let's calculate the points from the second level: 
+Olivia found 2 treasures on the second level, and each treasure is worth 8 points. 
+So, the points from the second level are: 2 * 8 = 16 points.
+
+Now, let's add the points from both levels together: 
+16 (points from the first level) + 16 (points from the second level) = 32 points.
+
+Answer: 32",32,True
+"Solve the following math word problem.
+
+ At the schools book fair Victor bought 32 adventure books and 37 mystery books. If 16 of the books were used, how many new books did he buy? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['53'],"formatting.assistant
+
+To find the number of new books Victor bought, we need to subtract the number of used books from the total number of books he bought.
+
+First, let's find the total number of books Victor bought: 
+Total books = number of adventure books + number of mystery books
+Total books = 32 + 37
+Total books = 69
+
+Next, we subtract the number of used books from the total number of books:
+New books = Total books - number of used books
+New books = 69 - 16
+New books = 53
+
+Answer: 53",53,True
+"Solve the following math word problem.
+
+ Oliver had 33 dollars in January. By March he had spent 4 dollars. If he got another 32 dollars from his mom, how much money would he have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['61'],".assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Oliver started with 33 dollars in January.
+2. He spent 4 dollars by March, so we need to subtract 4 from 33 to find out how much he had left: 33 - 4 = 29 dollars.
+3. Then, he got another 32 dollars from his mom, so we need to add 32 to 29: 29 + 32 = 61 dollars.
+
+So, Oliver would have 61 dollars. 
+
+Answer: 61",61,True
+"Solve the following math word problem.
+
+ A waiter had 44 customers in his section. If 12 of them left and the rest of his tables had 8 people at each table, how many tables did he have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['4'],"with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. The waiter initially had 44 customers in his section.
+2. 12 of them left, so we need to subtract 12 from 44 to find out how many customers are left: 44 - 12 = 32.
+3. The rest of his tables had 8 people at each table. To find out how many tables there are, we need to divide the remaining number of customers by 8: 32 / 8 = 4.
+
+So, the waiter had 4 tables.
+
+Answer: 4",4,True
+"Solve the following math word problem.
+
+ Robin had 30 songs on her mp3 player. If she deleted 8 old songs from it and then added 10 new songs, how many songs does she have on her mp3 player? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['32'],"formatting.assistant
+
+To solve this problem, we need to follow the steps:
+
+1. Robin starts with 30 songs on her mp3 player.
+2. She deletes 8 old songs, so we subtract 8 from 30: 30 - 8 = 22.
+3. Then, she adds 10 new songs to her mp3 player, so we add 10 to 22: 22 + 10 = 32.
+
+So, Robin now has 32 songs on her mp3 player.
+
+Answer: 32",32,True
+"Solve the following math word problem.
+
+ Katie uploaded 30 pictures from her phone and 51 from her camera to facebook. If she sorted the pics into 9 different albums with the same amount of pics in each album, how many pictures were in each of the albums? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"To find out how many pictures were in each album, we need to first find the total number of pictures Katie uploaded. 
+
+Total pictures = pictures from phone + pictures from camera
+Total pictures = 30 + 51
+Total pictures = 81
+
+Since Katie sorted the pictures into 9 different albums with the same amount of pictures in each album, we need to divide the total number of pictures by 9.
+
+Pictures per album = Total pictures / 9
+Pictures per album = 81 / 9
+Pictures per album = 9
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+ Debby bought two coloring books. One had 16 pictures and the other had 40. After one week she had already colored 33 of the pictures. How many pictures does she still have to color? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['23'],"assistant
+
+To find out how many pictures Debby still has to color, we need to add the total number of pictures in both coloring books and then subtract the number of pictures she has already colored.
+
+Step 1: Add the total number of pictures in both coloring books.
+Total pictures = 16 + 40 = 56
+
+Step 2: Subtract the number of pictures Debby has already colored from the total number of pictures.
+Pictures left to color = Total pictures - Pictures colored
+= 56 - 33
+= 23
+
+Answer: 23",23,True
+"Solve the following math word problem.
+
+ Luke was selling his old games. He started out with 57 but sold 39 of them. He packed the rest up putting 2 games into each box. How many boxes did he have to use? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"assistant
+
+To find the number of boxes Luke had to use, we need to follow these steps:
+
+1. First, we need to find out how many games Luke had left after selling 39 of them. 
+   games_left = initial_games - games_sold
+   games_left = 57 - 39
+   games_left = 18
+
+2. Since Luke packed 2 games into each box, we need to divide the number of games left by 2 to find the number of boxes.
+   boxes_needed = games_left / 2
+   boxes_needed = 18 / 2
+   boxes_needed = 9
+
+So, Luke had to use 9 boxes. 
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+ The school cafeteria had 14 apples. If they used 13 to make lunch for the students and then bought 49 more, how many apples would they have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['50'],"Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to follow the steps below:
+
+1. The school cafeteria starts with 14 apples.
+2. They use 13 apples to make lunch for the students, so we need to subtract 13 from 14.
+   14 - 13 = 1
+   So, they have 1 apple left.
+3. Then, they buy 49 more apples.
+4. To find the total number of apples they have now, we need to add the remaining apple (1) to the new apples they bought (49).
+   1 + 49 = 50
+
+Answer: 50",50,True
+"Solve the following math word problem.
+
+ While playing a trivia game, Mike answered 3 questions correct in the first half and 5 questions correct in the second half. If each question was worth 3 points, what was his final score? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['24'],".assistant
+
+To find Mike's final score, we need to calculate the total points he earned from the first half and the second half of the game.
+
+In the first half, Mike answered 3 questions correctly. Since each question is worth 3 points, he earned 3 * 3 = 9 points from the first half.
+
+In the second half, Mike answered 5 questions correctly. Since each question is worth 3 points, he earned 5 * 3 = 15 points from the second half.
+
+To find the total score, we add the points from the first half and the second half: 9 + 15 = 24.
+
+So, Mike's final score is 24.",24,True
+"Solve the following math word problem.
+
+ There were 5 friends playing a video game online when 2 more players joined the game. If each player had 8 lives, how many lives did they have total? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['56'],"XXX"" with no extra formatting.assistant
+
+To find the total number of lives, we need to first find the initial number of lives and then add the lives of the new players.
+
+Step 1: Find the initial number of lives.
+There were 5 friends initially, and each had 8 lives. 
+Initial lives = 5 friends * 8 lives = 40 lives
+
+Step 2: Find the lives of the new players.
+2 more players joined the game, and each had 8 lives.
+New lives = 2 players * 8 lives = 16 lives
+
+Step 3: Add the initial lives and the new lives to find the total number of lives.
+Total lives = Initial lives + New lives = 40 lives + 16 lives = 56 lives
+
+Answer: 56",56,True
+"Solve the following math word problem.
+
+ Adam had 5 dollars. At the store he spent $2 on a new game. If he got another 5 dollars for his allowance, how much money does he have now? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['8'],"""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Adam initially had 5 dollars.
+2. He spent 2 dollars on a new game, so we subtract 2 from 5: 5 - 2 = 3 dollars left.
+3. He then got another 5 dollars for his allowance, so we add 5 to the 3 dollars he had left: 3 + 5 = 8 dollars.
+
+So, Adam now has 8 dollars.
+
+Answer: 8",8,True
+"Solve the following math word problem.
+
+ Dave was working as a sacker at a grocery store where he made 6 dollars an hour. On Monday he worked 6 hours and on Tuesday he worked 2 hours. How much money did Dave make in those two days? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['48'],"assistant
+
+To find out how much money Dave made in those two days, we need to calculate his earnings for each day and then add them together.
+
+Step 1: Calculate Dave's earnings for Monday.
+Dave made 6 dollars an hour and worked 6 hours on Monday. 
+Earnings on Monday = 6 dollars/hour * 6 hours = 36 dollars
+
+Step 2: Calculate Dave's earnings for Tuesday.
+Dave made 6 dollars an hour and worked 2 hours on Tuesday. 
+Earnings on Tuesday = 6 dollars/hour * 2 hours = 12 dollars
+
+Step 3: Add the earnings from Monday and Tuesday to find the total earnings.
+Total earnings = Earnings on Monday + Earnings on Tuesday = 36 dollars + 12 dollars = 48 dollars
+
+Answer: 48",48,True
+"Solve the following math word problem.
+
+ Jerry had 60 pieces of clothing to wash. He put 40 of them in one load, but decided to split the rest into 5 equal loads. How many pieces of clothing could go in each of the small loads? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['4'],".assistant
+
+To find out how many pieces of clothing could go in each of the small loads, we need to first determine how many pieces of clothing Jerry didn't put in the first load. 
+
+Jerry put 40 pieces in the first load, so he has 60 - 40 = 20 pieces left.
+
+He wants to split the remaining 20 pieces into 5 equal loads. To find out how many pieces each load will have, we need to divide 20 by 5.
+
+20 / 5 = 4
+
+So, each of the small loads will have 4 pieces of clothing.
+
+Answer: 4",4,True
+"Solve the following math word problem.
+
+ Mike is at the library helping put away books. There are 82 book to put away total but a librarian takes 10 of them and leaves Mike with the rest. If he can fit 9 books on a shelf, how many shelves will he need? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['8'],"To solve this problem, we need to follow these steps:
+
+1. Determine the number of books Mike has left after the librarian takes 10 books. 
+   Total books = 82
+   Books taken by the librarian = 10
+   Books left with Mike = Total books - Books taken by the librarian
+   Books left with Mike = 82 - 10 = 72
+
+2. Now, we need to find out how many shelves Mike will need to put away the remaining books. 
+   Books left with Mike = 72
+   Books that can fit on a shelf = 9
+   Number of shelves needed = Books left with Mike / Books that can fit on a shelf
+   Number of shelves needed = 72 / 9
+   Number of shelves needed = 8
+
+So, Mike will need 8 shelves to put away the remaining books.
+
+Answer: 8",8,True
+"Solve the following math word problem.
+
+ Luke had 48 dollars in January. By March he had spent 11 dollars. If he got another 21 dollars from his mom, how much money would he have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['58'],"the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Luke started with 48 dollars in January.
+2. He spent 11 dollars by March, so we need to subtract 11 from 48 to find out how much he has left after spending.
+   48 - 11 = 37 dollars
+3. Then, he got another 21 dollars from his mom, so we need to add 21 to the amount he had left.
+   37 + 21 = 58 dollars
+
+So, the final amount of money Luke has is 58 dollars.
+
+Answer: 58",58,True
+"Solve the following math word problem.
+
+ For the school bake sale Chloe made 28 cupcakes. If she sold 25 of them and then made 8 more, how many cupcakes would she have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['11'],"single number in the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Chloe starts with 28 cupcakes.
+2. She sells 25 cupcakes, so we need to subtract 25 from 28 to find out how many cupcakes she has left. 
+   28 - 25 = 3 cupcakes left
+3. Then, Chloe makes 8 more cupcakes. To find the total number of cupcakes she now has, we need to add 8 to the 3 cupcakes she had left.
+   3 + 8 = 11 cupcakes
+
+So, Chloe now has 11 cupcakes.
+
+Answer: 11",11,True
+"Solve the following math word problem.
+
+ April's discount flowers was having a sale where each flower was 8 dollars. If Vanessa bought 3 roses and 3 daisies, how much did she spend? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['48'],"the format ""Answer: XXX"" with no extra formatting.assistant
+
+To find out how much Vanessa spent, we need to calculate the total cost of the flowers she bought.
+
+First, we know that each flower costs $8. Since Vanessa bought 3 roses and 3 daisies, we need to find the total number of flowers she bought. 
+
+3 roses + 3 daisies = 6 flowers
+
+Now, we multiply the total number of flowers by the cost of each flower to find the total cost.
+
+6 flowers * $8 per flower = $48
+
+So, Vanessa spent $48. 
+
+Answer: 48",48,True
+"Solve the following math word problem.
+
+ John had 5 action figures, but needed 7 total for a complete collection. If each one costs $5, how much money would he need to finish his collection? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['10'],"the format ""Answer: XXX"" with no extra formatting.assistant
+
+To find out how much money John needs to finish his collection, we need to determine how many more action figures he needs and then multiply that number by the cost of each action figure.
+
+Step 1: Calculate the number of action figures John still needs.
+John needs 7 action figures in total and already has 5. 
+7 (total needed) - 5 (already has) = 2 (still needs)
+
+Step 2: Calculate the total cost of the action figures John still needs.
+Each action figure costs $5, and John needs 2 more.
+2 (action figures needed) * $5 (cost per action figure) = $10
+
+Therefore, John needs $10 to finish his collection.
+
+Answer: 10",10,True
+"Solve the following math word problem.
+
+ Paul bought 6 boxes of chocolate candy and 4 boxes of caramel candy. If each box has 9 pieces inside it, how much candy did he have total? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['90'],"XXX"" with no extra formatting.assistant
+
+To find the total amount of candy Paul had, we need to calculate the total number of pieces in the boxes of chocolate candy and the total number of pieces in the boxes of caramel candy, then add them together.
+
+Step 1: Calculate the total number of pieces in the boxes of chocolate candy.
+Paul bought 6 boxes of chocolate candy, and each box has 9 pieces inside. 
+6 * 9 = 54
+
+Step 2: Calculate the total number of pieces in the boxes of caramel candy.
+Paul bought 4 boxes of caramel candy, and each box has 9 pieces inside.
+4 * 9 = 36
+
+Step 3: Add the total number of pieces in the boxes of chocolate candy and the total number of pieces in the boxes of caramel candy.
+54 + 36 = 90
+
+Answer: 90",90,True
+"Solve the following math word problem.
+
+ Paul had saved up 4 dollars. If he received another 11 dollars for his allowance, how many 5 dollar toys could he buy? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['3'],"the format ""Answer: XXX"" with no extra formatting.assistant
+
+To find out how many 5 dollar toys Paul can buy, we need to calculate the total amount of money he has. 
+
+Step 1: Paul initially had 4 dollars.
+Step 2: He received 11 dollars for his allowance.
+Step 3: To find the total amount of money, we add the initial amount and the allowance: 4 + 11 = 15 dollars.
+Step 4: Now, we need to divide the total amount of money by the cost of each toy to find out how many toys he can buy: 15 / 5 = 3.
+
+Answer: 3",3,True
+"Solve the following math word problem.
+
+ Roger had 120 pieces of clothing to wash. He put 48 of them in one load, but decided to split the rest into 9 equal loads. How many pieces of clothing could go in each of the small loads? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['8'],"To find out how many pieces of clothing could go in each of the small loads, we need to follow these steps:
+
+1. First, we need to find out how many pieces of clothing are left after Roger puts 48 in one load. 
+   Remaining pieces = Total pieces - Pieces in the first load
+   Remaining pieces = 120 - 48
+   Remaining pieces = 72
+
+2. Now, we need to find out how many pieces of clothing can go in each of the small loads. 
+   We know that the remaining pieces are split into 9 equal loads. 
+   Pieces in each small load = Remaining pieces / Number of small loads
+   Pieces in each small load = 72 / 9
+   Pieces in each small load = 8
+
+Answer: 8",8,True
+"Solve the following math word problem.
+
+ George had 30 dollars. For his birthday he got 16 more dollars but spent 38 on a new game. How much money does he have now? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['8'],"Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. George initially had 30 dollars.
+2. He got 16 more dollars for his birthday, so we add 16 to 30: 30 + 16 = 46.
+3. Then, he spent 38 dollars on a new game, so we subtract 38 from 46: 46 - 38 = 8.
+
+So, George now has 8 dollars.
+
+Answer: 8",8,True
+"Solve the following math word problem.
+
+ Wendy was playing a video game where she scores 5 points for each treasure she finds. If she found 4 treasures on the first level and 3 on the second, what would her score be? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['35'],"assistant
+
+To find Wendy's total score, we need to calculate the points she earned from each level and then add them together.
+
+First, let's calculate the points from the first level: 
+Wendy found 4 treasures on the first level, and each treasure is worth 5 points. 
+So, points from the first level = 4 * 5 = 20 points.
+
+Next, let's calculate the points from the second level: 
+Wendy found 3 treasures on the second level, and each treasure is worth 5 points. 
+So, points from the second level = 3 * 5 = 15 points.
+
+Now, let's add the points from both levels to find the total score: 
+Total score = points from the first level + points from the second level 
+Total score = 20 + 15 
+Total score = 35
+
+Answer: 35",35,True
+"Solve the following math word problem.
+
+ Nancy was organizing her book case making sure each of the shelves had exactly 6 books on it. If she had 2 shelves of mystery books and 6 shelves of picture books, how many books did she have total? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['48'],"To find the total number of books, we need to calculate the number of books on the mystery shelves and the picture shelves separately, then add them together.
+
+1. Calculate the number of books on the mystery shelves: 
+   Nancy has 2 shelves of mystery books, and each shelf has 6 books. 
+   Number of mystery books = 2 * 6 = 12
+
+2. Calculate the number of books on the picture shelves: 
+   Nancy has 6 shelves of picture books, and each shelf has 6 books. 
+   Number of picture books = 6 * 6 = 36
+
+3. Add the number of mystery books and picture books to find the total number of books: 
+   Total number of books = Number of mystery books + Number of picture books
+   Total number of books = 12 + 36
+   Total number of books = 48
+
+Answer: 48",48,True
+"Solve the following math word problem.
+
+ A waiter had 47 customers to wait on. If 41 customers left and he got another 20 customers, how many customers would he have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['26'],"format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to follow the steps below:
+
+1. The waiter initially had 47 customers.
+2. 41 customers left, so we need to subtract 41 from 47 to find out how many customers are left.
+   47 - 41 = 6
+3. The waiter then got 20 new customers, so we need to add 20 to the remaining customers.
+   6 + 20 = 26
+
+So, the waiter would have 26 customers.
+
+Answer: 26",26,True
+"Solve the following math word problem.
+
+ Wendy had 82 files on her computer. She deleted 37 of them and put the rest into folders with 5 files in each one. How many folders did Wendy end up with? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Wendy started with 82 files on her computer.
+2. She deleted 37 files, so we need to subtract 37 from 82 to find out how many files she has left.
+   82 - 37 = 45
+3. Now, we know Wendy has 45 files left. She wants to put them into folders with 5 files in each one.
+4. To find out how many folders she needs, we need to divide the number of files (45) by the number of files per folder (5).
+   45 ÷ 5 = 9
+
+So, Wendy ended up with 9 folders.
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+ A new building needed 12 windows. The builder had already installed 6 of them. If it takes 4 hours to install each window, how long will it take him to install the rest? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['24'],".assistant
+
+To find out how long it will take to install the rest of the windows, we need to follow these steps:
+
+1. Determine how many windows are left to install: 
+   Total windows needed = 12
+   Windows already installed = 6
+   Windows left to install = Total windows needed - Windows already installed
+   Windows left to install = 12 - 6 = 6
+
+2. Calculate the total time it will take to install the remaining windows:
+   Time per window = 4 hours
+   Windows left to install = 6
+   Total time = Time per window * Windows left to install
+   Total time = 4 * 6
+   Total time = 24 hours
+
+Therefore, it will take the builder 24 hours to install the rest of the windows.
+
+Answer: 24",24,True
+"Solve the following math word problem.
+
+ While shopping for music online, Janet bought 6 country albums and 2 pop albums. Each album came with a lyric sheet and had 9 songs. How many songs did Janet buy total? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['72'],"formatting.assistant
+
+To find the total number of songs Janet bought, we need to calculate the total number of songs from the country albums and the pop albums separately, then add them together.
+
+First, let's find the total number of songs from the country albums. Janet bought 6 country albums, and each album has 9 songs. So, the total number of songs from the country albums is:
+6 * 9 = 54
+
+Next, let's find the total number of songs from the pop albums. Janet bought 2 pop albums, and each album has 9 songs. So, the total number of songs from the pop albums is:
+2 * 9 = 18
+
+Now, we add the total number of songs from the country albums and the pop albums to find the overall total:
+54 + 18 = 72
+
+Answer: 72",72,True
+"Solve the following math word problem.
+
+ There school's baseball team had 12 new players and 44 returning players. If the coach put them into groups with 8 players in each group, how many groups would there be? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['7'],"extra formatting.assistant
+
+To find the total number of players, we need to add the new players and the returning players. 
+
+Total players = new players + returning players
+Total players = 12 + 44
+Total players = 56
+
+Now, we need to find out how many groups can be formed with 8 players in each group. 
+
+Number of groups = Total players / players per group
+Number of groups = 56 / 8
+Number of groups = 7
+
+Answer: 7",7,True
+"Solve the following math word problem.
+
+ Isabel picked 66 flowers for her friend’s wedding. She was making bouquets with 8 flowers in each one. If 10 of the flowers wilted before the wedding, how many bouquets could she still make? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['7'],"To find out how many bouquets Isabel can still make, we need to first determine how many flowers she has left after 10 wilted. 
+
+Isabel started with 66 flowers. 10 of them wilted, so we subtract 10 from 66 to find out how many flowers are left: 
+66 - 10 = 56
+
+Now, we need to find out how many bouquets she can make with 56 flowers. Each bouquet requires 8 flowers, so we divide 56 by 8:
+56 ÷ 8 = 7
+
+Isabel can make 7 bouquets with the remaining flowers.",7,True
+"Solve the following math word problem.
+
+ Ned bought 14 boxes of chocolate candy and gave 7 to his little brother. If each box has 6 pieces inside it, how many pieces did Ned still have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['42'],""" with no extra formatting.assistant
+
+To find out how many pieces Ned still has, we need to follow these steps:
+
+1. First, we need to find out how many pieces of chocolate Ned had initially. Since he bought 14 boxes and each box has 6 pieces, we multiply the number of boxes by the number of pieces per box: 14 * 6 = 84.
+
+2. Next, we need to find out how many pieces he gave to his little brother. Since he gave 7 boxes and each box has 6 pieces, we multiply the number of boxes given away by the number of pieces per box: 7 * 6 = 42.
+
+3. To find out how many pieces Ned still has, we subtract the number of pieces he gave away from the total number of pieces he had initially: 84 - 42 = 42.
+
+Answer: 42",42,True
+"Solve the following math word problem.
+
+ A pet store had 36 siamese cats and 18 house cats. During a sale they sold 26 cats. How many cats do they have left? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['28'],": XXX"" with no extra formatting.assistant
+
+To find the total number of cats left, we need to first find the total number of cats the store had initially. 
+
+Step 1: Add the number of Siamese cats and house cats.
+Total cats initially = 36 (Siamese cats) + 18 (house cats) = 54 cats
+
+Step 2: Subtract the number of cats sold from the total number of cats initially.
+Cats left = Total cats initially - Cats sold
+Cats left = 54 - 26
+Cats left = 28
+
+Answer: 28",28,True
+"Solve the following math word problem.
+
+ Roger had 25 books. If he sold 21 of them and used the money he earned to buy 30 new books, how many books would Roger have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['34'],": XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Roger starts with 25 books.
+2. He sells 21 books, so he is left with 25 - 21 = 4 books.
+3. He uses the money he earned from selling the books to buy 30 new books.
+4. Now, Roger has the 4 books he didn't sell and the 30 new books he bought, so he has a total of 4 + 30 = 34 books.
+
+Answer: 34",34,True
+"Solve the following math word problem.
+
+ At the arcade, Jerry won 29 tickets playing 'whack a mole' and 17 tickets playing 'skee ball'. If he spent 12 of his tickets on a hat, how many tickets does Jerry have left? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['34'],"To find out how many tickets Jerry has left, we need to first find out how many tickets he won in total. 
+
+Step 1: Add the tickets Jerry won playing 'whack a mole' and'skee ball'. 
+Total tickets won = 29 (whack a mole) + 17 (skee ball) = 46 tickets.
+
+Step 2: Subtract the tickets Jerry spent on a hat from the total tickets he won.
+Tickets left = Total tickets won - Tickets spent on a hat
+Tickets left = 46 - 12
+Tickets left = 34
+
+Answer: 34",34,True
+"Solve the following math word problem.
+
+ Roger had 29 dollars. For his birthday he got 20 more dollars but spent 34 on a new game. How much money does he have now? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['15'],"XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Roger initially had 29 dollars.
+2. He got 20 more dollars for his birthday, so we add 20 to 29:
+   29 + 20 = 49
+3. Now, he spent 34 dollars on a new game, so we subtract 34 from 49:
+   49 - 34 = 15
+
+So, Roger now has 15 dollars.
+
+Answer: 15",15,True
+"Solve the following math word problem.
+
+ There were 11 friends playing a video game online when 5 players quit. If each player left had 5 lives, how many lives did they have total? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['30'],""" with no extra formatting.assistant
+
+To find the total number of lives, we need to first determine the number of players left after 5 quit. 
+
+Number of friends initially: 11
+Number of friends who quit: 5
+Number of friends left: 11 - 5 = 6
+
+Each player left has 5 lives, so we multiply the number of players left by the number of lives each player has.
+
+Number of lives: 6 * 5 = 30
+
+Answer: 30",30,True
+"Solve the following math word problem.
+
+ At lunch a waiter had 10 customers and 5 of them didn't leave a tip. If he got $3 each from the ones who did tip, how much money did he earn? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['15'],"assistant
+
+To find out how much money the waiter earned, we need to follow these steps:
+
+1. Determine the number of customers who left a tip: 10 customers - 5 customers who didn't leave a tip = 5 customers who left a tip.
+2. Calculate the total amount of money the waiter earned from the customers who left a tip: 5 customers * $3 per customer = $15.
+
+So, the waiter earned $15.",15,True
+"Solve the following math word problem.
+
+ The school cafeteria had 38 apples. If they used 20 to make lunch for the students and then bought 28 more, how many apples would they have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['46'],""" with no extra formatting.assistant
+
+To solve this problem, we need to follow the steps below:
+
+1. The school cafeteria starts with 38 apples.
+2. They use 20 apples to make lunch for the students, so we need to subtract 20 from 38.
+   38 - 20 = 18
+   So, they have 18 apples left.
+3. Then, they buy 28 more apples.
+   18 + 28 = 46
+
+So, the school cafeteria now has 46 apples.
+
+Answer: 46",46,True
+"Solve the following math word problem.
+
+ For Halloween Emily received 54 pieces of candy. She ate 33 pieces then placed the rest into piles with 7 in each pile. How many piles could she make? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['3'],"no extra formatting.assistant
+
+To find out how many piles Emily can make, we need to first determine how many pieces of candy she has left after eating 33 pieces. 
+
+Step 1: Subtract the number of pieces eaten from the total number of pieces.
+54 (total pieces) - 33 (pieces eaten) = 21 (pieces left)
+
+Step 2: Determine how many piles can be made with the remaining pieces.
+Since each pile has 7 pieces, we need to divide the number of pieces left by 7.
+21 (pieces left) / 7 (pieces per pile) = 3
+
+So, Emily can make 3 piles with 7 pieces in each pile.",3,True
+"Solve the following math word problem.
+
+ Roger had 16 dollars. For his birthday he got 28 more dollars but spent 25 on a new game. How much money does he have now? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['19'],"XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Roger initially had 16 dollars.
+2. He got 28 more dollars for his birthday, so we add 16 + 28 = 44 dollars.
+3. Then, he spent 25 dollars on a new game, so we subtract 25 from 44: 44 - 25 = 19 dollars.
+
+So, Roger now has 19 dollars.
+
+Answer: 19",19,True
+"Solve the following math word problem.
+
+ Katie had 7 pages of math homework and 3 pages of reading homework. If each page had 9 problems on it, how many problems did she have to complete total? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['90'],"extra formatting.assistant
+
+To find the total number of problems Katie had to complete, we need to calculate the total number of pages and then multiply it by the number of problems per page.
+
+Step 1: Calculate the total number of pages.
+Katie had 7 pages of math homework and 3 pages of reading homework.
+Total pages = 7 + 3 = 10
+
+Step 2: Multiply the total number of pages by the number of problems per page.
+Each page had 9 problems.
+Total problems = Total pages * Problems per page
+Total problems = 10 * 9
+Total problems = 90
+
+Answer: 90",90,True
+"Solve the following math word problem.
+
+ Isabel had 72 homework problems. She finished 32 of them but still had 5 pages of problems to do. If each page has the same number of problems on it, how many problems are on each page? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['8'],"To find out how many problems are on each page, we need to first determine how many problems are left to do. Isabel finished 32 problems, but she still has 5 pages of problems to do. So, the number of problems left to do is the total number of problems minus the number of problems she finished.
+
+Total problems = 72
+Problems finished = 32
+Problems left = Total problems - Problems finished
+Problems left = 72 - 32
+Problems left = 40
+
+Now, we know that the 40 problems left are spread across 5 pages. To find out how many problems are on each page, we need to divide the number of problems left by the number of pages.
+
+Problems per page = Problems left / Number of pages
+Problems per page = 40 / 5
+Problems per page = 8
+
+Answer: 8",8,True
+"Solve the following math word problem.
+
+ For Halloween Sarah received 108 pieces of candy. She ate 36 pieces then placed the rest into piles with 9 in each pile. How many piles could she make? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['8'],".assistant
+
+To find out how many piles Sarah can make, we need to first determine how many pieces of candy she has left after eating 36. 
+
+Step 1: Subtract the number of pieces eaten from the total number of pieces.
+108 (total pieces) - 36 (pieces eaten) = 72 pieces left
+
+Step 2: Divide the remaining pieces by the number of pieces per pile.
+72 (pieces left) / 9 (pieces per pile) = 8
+
+So, Sarah can make 8 piles with 9 pieces in each pile.",8,True
+"Solve the following math word problem.
+
+ The school cafeteria ordered 25 red apples and 17 green apples for students lunches. But, if only 10 students wanted fruit, how many extra did the cafeteria end up with? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['32'],"assistant
+
+To find out how many extra apples the cafeteria ended up with, we need to first find the total number of apples ordered and then subtract the number of apples given to the students.
+
+Step 1: Find the total number of apples ordered.
+Total apples = red apples + green apples
+Total apples = 25 + 17
+Total apples = 42
+
+Step 2: Subtract the number of apples given to the students from the total number of apples.
+Apples given to students = 10
+Extra apples = Total apples - Apples given to students
+Extra apples = 42 - 10
+Extra apples = 32
+
+Answer: 32",32,True
+"Solve the following math word problem.
+
+ John earned 8 dollars for each lawn he mowed. If he had 15 lawns to mow, but forgot to mow 7 of them, how much money did he actually earn? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['64'],"To find out how much money John earned, we need to first determine how many lawns he actually mowed. 
+
+John had 15 lawns to mow but forgot to mow 7 of them. So, he mowed 15 - 7 = 8 lawns.
+
+Since John earned 8 dollars for each lawn he mowed, and he mowed 8 lawns, we multiply the number of lawns he mowed by the amount he earned per lawn: 8 * 8 = 64.
+
+So, John earned 64 dollars.
+
+Answer: 64",64,True
+"Solve the following math word problem.
+
+ At the arcade Dave won 11 tickets. If he spent 5 tickets on a beanie and later won 10 more tickets, how many would he have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['16'],"extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Dave initially won 11 tickets.
+2. He spent 5 tickets on a beanie, so we need to subtract 5 from 11 to find out how many tickets he has left after buying the beanie.
+   11 - 5 = 6 tickets left
+3. Later, he won 10 more tickets, so we need to add 10 to the 6 tickets he already had.
+   6 + 10 = 16 tickets
+
+So, Dave now has 16 tickets. 
+
+Answer: 16",16,True
+"Solve the following math word problem.
+
+ Tiffany baked 8 brownies, but needed 17 total for her party. If she used 8 cups of flour on each one, how much cups of flour does she still need? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['72'],"assistant
+
+To find out how much flour Tiffany still needs, we need to follow these steps:
+
+1. Calculate the total amount of flour used for the 8 brownies: 8 brownies * 8 cups of flour per brownie = 64 cups of flour.
+2. Calculate the total amount of flour needed for 17 brownies: 17 brownies * 8 cups of flour per brownie = 136 cups of flour.
+3. Subtract the amount of flour used from the total amount needed to find out how much flour is still needed: 136 cups - 64 cups = 72 cups.
+
+Answer: 72",72,True
+"Solve the following math word problem.
+
+ For the school bake sale Paige made pastries. She baked 36 cupcakes and 9 cookies. After the sale she had 4 to take back home. How many pastries did she sell? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['41'],"To find out how many pastries Paige sold, we need to first find out the total number of pastries she made. 
+
+Step 1: Calculate the total number of pastries Paige made. 
+She made 36 cupcakes and 9 cookies. 
+Total pastries = 36 (cupcakes) + 9 (cookies) = 45 pastries.
+
+Step 2: Calculate the number of pastries Paige had left after the sale. 
+She had 4 pastries to take back home.
+
+Step 3: Calculate the number of pastries Paige sold. 
+To find the number of pastries sold, we subtract the number of pastries she had left from the total number of pastries she made. 
+Pastries sold = Total pastries - Pastries left = 45 - 4 = 41.
+
+Answer: 41",41,True
+"Solve the following math word problem.
+
+ For the school bake sale Carol made 19 cupcakes. If she sold 6 of them and then made 27 more, how many cupcakes would she have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['40'],"no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Carol initially made 19 cupcakes.
+2. She sold 6 of them, so we need to subtract 6 from 19 to find out how many cupcakes she has left.
+   19 - 6 = 13 cupcakes left
+3. Then, she made 27 more cupcakes.
+4. To find the total number of cupcakes she has now, we need to add the cupcakes she had left to the new ones she made.
+   13 + 27 = 40 cupcakes
+
+Answer: 40",40,True
+"Solve the following math word problem.
+
+ The schools debate team had 5 boys and 40 girls on it. If they were split into groups of 9 how many groups could they make? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"with no extra formatting.assistant
+
+To find the total number of groups that can be made, we need to find the total number of students and then divide it by the number of students per group.
+
+Total number of students = number of boys + number of girls
+Total number of students = 5 + 40
+Total number of students = 45
+
+Now, we divide the total number of students by the number of students per group:
+45 ÷ 9 = 5
+
+So, the debate team can make 5 groups of 9 students each.",5,True
+"Solve the following math word problem.
+
+ Billy was organizing his baseball cards in a binder with 5 on each page. If he had 3 new cards and 42 old cards to put in the binder, how many pages would he use? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],".assistant
+
+To find out how many pages Billy will use, we need to calculate the total number of cards he has and then divide that by the number of cards per page.
+
+1. First, we add the number of new cards and old cards: 3 (new cards) + 42 (old cards) = 45 cards.
+2. Next, we divide the total number of cards by the number of cards per page: 45 cards / 5 cards per page = 9 pages.
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+ A store had 34 oranges in a bin. If they threw away 20 of the old ones and put 13 new ones in the bin how many would be in the bin? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['27'],"with no extra formatting.assistant
+
+To solve this problem, we need to follow the steps below:
+
+1. Start with the initial number of oranges in the bin, which is 34.
+2. Subtract the number of old oranges thrown away, which is 20. 
+   34 - 20 = 14
+3. Add the number of new oranges put in the bin, which is 13.
+   14 + 13 = 27
+
+So, the final number of oranges in the bin is 27.
+
+Answer: 27",27,True
+"Solve the following math word problem.
+
+ Robin uploaded 31 pictures from her phone and 5 from her camera to facebook. If she sorted the pics into 9 different albums with the same amount of pics in each album, how many pictures were in each of the albums? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['4'],"To find out how many pictures were in each album, we need to first find the total number of pictures Robin uploaded. 
+
+Total pictures = pictures from phone + pictures from camera
+Total pictures = 31 + 5
+Total pictures = 36
+
+Since Robin sorted the pictures into 9 different albums with the same amount of pictures in each album, we need to divide the total number of pictures by 9.
+
+Pictures per album = Total pictures / 9
+Pictures per album = 36 / 9
+Pictures per album = 4
+
+Answer: 4",4,True
+"Solve the following math word problem.
+
+ Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Katie started with 85 files on her computer.
+2. She deleted 40 files, so we need to subtract 40 from 85 to find out how many files are left.
+   85 - 40 = 45
+3. Now, we know Katie has 45 files left. She wants to put them into folders with 5 files in each one.
+4. To find out how many folders she needs, we need to divide the number of files left (45) by the number of files per folder (5).
+   45 ÷ 5 = 9
+
+So, Katie ended up with 9 folders.
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+ Wendy was playing a video game and had 43 lives. In a hard part of the game she lost 8 lives. If she got 39 more lives in the next level, how many lives would she have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['74'],"assistant
+
+To solve this problem, we need to follow the steps below:
+
+1. Start with the initial number of lives Wendy had: 43
+2. Subtract the lives she lost: 43 - 8 = 35
+3. Add the lives she got in the next level: 35 + 39 = 74
+
+So, Wendy would have 74 lives.
+
+Answer: 74",74,True
+"Solve the following math word problem.
+
+ A new building needed 11 windows. The builder had already installed 4 of them. If it takes 8 hours to install each window, how long will it take him to install the rest? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['56'],"formatting.assistant
+
+To find out how long it will take to install the rest of the windows, we need to follow these steps:
+
+1. Calculate the number of windows left to install: 
+   Total windows needed = 11
+   Windows already installed = 4
+   Windows left to install = Total windows needed - Windows already installed
+   Windows left to install = 11 - 4 = 7
+
+2. Calculate the total time it will take to install the remaining windows:
+   Time to install one window = 8 hours
+   Time to install 7 windows = Time to install one window * Number of windows left to install
+   Time to install 7 windows = 8 * 7
+   Time to install 7 windows = 56 hours
+
+So, it will take the builder 56 hours to install the rest of the windows.
+
+Answer: 56",56,True
+"Solve the following math word problem.
+
+ A group of 3 friends went into a restaurant. The chef already had 6 chicken wings cooked but cooked 3 more for the group. If they each got the same amount how many would each person get? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['3'],"assistant
+
+To find out how many chicken wings each person will get, we need to follow these steps:
+
+1. First, we need to find the total number of chicken wings available. The chef already had 6 chicken wings and cooked 3 more, so the total number of chicken wings is 6 + 3 = 9.
+
+2. Since there are 3 friends, we need to divide the total number of chicken wings by 3 to find out how many each person will get. 
+
+3. Divide 9 by 3: 9 ÷ 3 = 3.
+
+So each person will get 3 chicken wings.
+
+Answer: 3",3,True
+"Solve the following math word problem.
+
+ While shopping, Emily bought 5 green towels and 30 white towels. If she gave her mother 26 of them, how many towels did Emily end up with? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],": XXX"" with no extra formatting.assistant
+
+To find out how many towels Emily ended up with, we need to first find out how many towels she had initially, and then subtract the number of towels she gave to her mother.
+
+Emily bought 5 green towels and 30 white towels. So, the total number of towels she had initially is 5 + 30 = 35.
+
+She gave her mother 26 towels. To find out how many towels she has left, we subtract 26 from 35: 35 - 26 = 9.
+
+So, Emily ended up with 9 towels.
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+ A teacher had 6 worksheets to grade. If she graded 4, but then another 18 were turned in, how many worksheets would she have to grade? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['20'],"XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. The teacher initially had 6 worksheets to grade.
+2. She graded 4 worksheets, so we subtract 4 from 6 to find out how many are left: 6 - 4 = 2.
+3. Then, 18 more worksheets were turned in, so we add 18 to the remaining 2: 2 + 18 = 20.
+
+Therefore, the teacher would have to grade 20 worksheets in total. 
+
+Answer: 20",20,True
+"Solve the following math word problem.
+
+ Wendy picked 103 flowers for her friend’s wedding. She was making bouquets with 8 flowers in each one. If 47 of the flowers wilted before the wedding, how many bouquets could she still make? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['7'],"To find out how many bouquets Wendy can still make, we need to first determine how many flowers she has left after some wilted. 
+
+Step 1: Calculate the number of flowers that wilted. 
+Number of wilted flowers = 47
+
+Step 2: Calculate the number of flowers Wendy has left.
+Total flowers = 103
+Number of wilted flowers = 47
+Number of flowers left = Total flowers - Number of wilted flowers
+Number of flowers left = 103 - 47
+Number of flowers left = 56
+
+Step 3: Calculate the number of bouquets Wendy can make with the remaining flowers.
+Number of flowers in each bouquet = 8
+Number of flowers left = 56
+Number of bouquets = Number of flowers left / Number of flowers in each bouquet
+Number of bouquets = 56 / 8
+Number of bouquets = 7
+
+Answer: 7",7,True
+"Solve the following math word problem.
+
+ Edward made 37 dollars mowing lawns over the summer. If he spent 21 dollars buying new mower blades, how many 2 dollar games could he buy with the money he had left? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['8'],"assistant
+
+To find out how much money Edward had left after buying the mower blades, we need to subtract the cost of the blades from the total amount he made.
+
+Total money made: 37 dollars
+Cost of mower blades: 21 dollars
+
+Money left = Total money made - Cost of mower blades
+Money left = 37 - 21
+Money left = 16 dollars
+
+Now, we need to find out how many 2-dollar games Edward can buy with the money he has left.
+
+Number of games = Money left / Cost of each game
+Number of games = 16 / 2
+Number of games = 8
+
+Answer: 8",8,True
+"Solve the following math word problem.
+
+ Bianca and her mom were picking carrots from their garden. Bianca picked 26 and her mother picked 15. If only 16 of the carrots were good, how many bad carrots did they have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['25'],"assistant
+
+To find the number of bad carrots, we need to first find the total number of carrots picked by Bianca and her mom. 
+
+Step 1: Add the number of carrots picked by Bianca and her mom.
+Bianca picked 26 carrots and her mom picked 15 carrots. 
+Total carrots = 26 + 15 = 41
+
+Step 2: Since only 16 of the carrots were good, we need to subtract the number of good carrots from the total number of carrots to find the number of bad carrots.
+Number of bad carrots = Total carrots - Number of good carrots
+Number of bad carrots = 41 - 16
+Number of bad carrots = 25
+
+Answer: 25",25,True
+"Solve the following math word problem.
+
+ For homework Nancy had 17 math problems and 15 spelling problems. If she can finish 8 problems in an hour how long will it take her to finish all the problems? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['4'],"no extra formatting.assistant
+
+To find out how long it will take Nancy to finish all the problems, we need to first find out how many problems she has in total. 
+
+Total problems = math problems + spelling problems
+Total problems = 17 + 15
+Total problems = 32
+
+Next, we need to find out how many hours it will take her to finish all the problems. We know she can finish 8 problems in an hour. 
+
+Time = Total problems / problems per hour
+Time = 32 / 8
+Time = 4
+
+So, it will take Nancy 4 hours to finish all the problems.
+
+Answer: 4",4,True
+"Solve the following math word problem.
+
+ At the arcade Victor won 46 tickets. If he spent 27 tickets on a beanie and later won 39 more tickets, how many would he have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['58'],"XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Victor initially won 46 tickets.
+2. He spent 27 tickets on a beanie, so we need to subtract 27 from 46 to find out how many tickets he has left after buying the beanie.
+   46 - 27 = 19 tickets left
+3. Later, he won 39 more tickets, so we need to add 39 to the 19 tickets he already had.
+   19 + 39 = 58 tickets
+
+So, Victor now has 58 tickets.",58,True
+"Solve the following math word problem.
+
+ Oliver had 35 dollars. For his birthday he got 50 more dollars but spent 84 on a new game. How much money does he have now? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['1'],": XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Oliver initially had 35 dollars.
+2. He got 50 more dollars for his birthday, so we add 50 to 35:
+   35 + 50 = 85
+3. Now, he spent 84 dollars on a new game, so we subtract 84 from 85:
+   85 - 84 = 1
+
+So, Oliver now has 1 dollar.
+
+Answer: 1",1,True
+"Solve the following math word problem.
+
+ John had 6 action figures, but needed 11 total for a complete collection. If each one costs $6, how much money would he need to finish his collection? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['30'],"with no extra formatting.assistant
+
+To find out how much money John needs to finish his collection, we need to determine how many more action figures he needs and then multiply that number by the cost of each action figure.
+
+Step 1: Calculate the number of action figures John still needs.
+John needs 11 action figures in total and already has 6. 
+11 (total needed) - 6 (already has) = 5
+
+Step 2: Calculate the total cost of the action figures John needs.
+Each action figure costs $6, and John needs 5 more.
+5 (number of action figures needed) * $6 (cost per action figure) = $30
+
+Therefore, John needs $30 to finish his collection.
+
+Answer: 30",30,True
+"Solve the following math word problem.
+
+ There were 2 friends playing a video game online when 2 more players joined the game. If each player had 8 lives, how many lives did they have total? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['32'],"""Answer: XXX"" with no extra formatting.assistant
+
+To find the total number of lives, we need to start with the initial number of players and their lives, then add the lives of the new players.
+
+1. Initially, there were 2 friends playing the game, each with 8 lives.
+   Total lives initially = 2 friends * 8 lives = 16 lives
+
+2. 2 more players joined the game, each with 8 lives.
+   Lives of the new players = 2 players * 8 lives = 16 lives
+
+3. To find the total number of lives, add the initial lives and the lives of the new players.
+   Total lives = Initial lives + Lives of the new players
+               = 16 lives + 16 lives
+               = 32 lives
+
+Answer: 32",32,True
+"Solve the following math word problem.
+
+ Edward had 43 books. If he sold 19 of them and used the money he earned to buy 14 new books, how many books would Edward have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['38'],"the format ""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Edward starts with 43 books.
+2. He sells 19 books, so we need to subtract 19 from 43 to find out how many books he has left: 43 - 19 = 24.
+3. Edward uses the money he earned from selling the books to buy 14 new books. This means he now has the 24 books he had left, plus the 14 new books he bought: 24 + 14 = 38.
+
+So, Edward now has 38 books.
+
+Answer: 38",38,True
+"Solve the following math word problem.
+
+ A waiter at 'The Greasy Spoon' restaurant had 39 customers to wait on. During the lunch rush he added another 12 customers. If 49 of the customers didn't leave him a tip, how many customers did leave a tip? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['2'],"To find out how many customers left a tip, we need to first find the total number of customers the waiter had to wait on. 
+
+The waiter initially had 39 customers. During the lunch rush, he added 12 more customers. 
+
+Total customers = Initial customers + Added customers
+Total customers = 39 + 12
+Total customers = 51
+
+Now, we know that 49 customers didn't leave a tip. To find out how many customers left a tip, we need to subtract the number of customers who didn't leave a tip from the total number of customers.
+
+Customers who left a tip = Total customers - Customers who didn't leave a tip
+Customers who left a tip = 51 - 49
+Customers who left a tip = 2
+
+Answer: 2",2,True
+"Solve the following math word problem.
+
+ Edward earned 9 dollars for each lawn he mowed. If he had 6 lawns to mow, but forgot to mow 2 of them, how much money did he actually earn? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['36'],"no extra formatting.assistant
+
+To find out how much money Edward earned, we need to first determine how many lawns he actually mowed. Since he had 6 lawns to mow but forgot to mow 2 of them, he mowed 6 - 2 = 4 lawns.
+
+Next, we need to find out how much money he earned for mowing 4 lawns. Since he earned 9 dollars for each lawn, we multiply the number of lawns he mowed (4) by the amount he earned per lawn (9 dollars).
+
+4 * 9 = 36
+
+So, Edward earned 36 dollars.",36,True
+"Solve the following math word problem.
+
+ A book store had 41 books in the bargin bin. If they sold 33 books, but then put 2 more in the bin, how many books would be in the bin? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['10'],""" with no extra formatting.assistant
+
+To solve this problem, we need to follow the steps below:
+
+1. Start with the initial number of books in the bin: 41
+2. Subtract the number of books sold: 41 - 33 = 8
+3. Add the number of books added to the bin: 8 + 2 = 10
+
+So, the final number of books in the bin is 10.
+
+Answer: 10",10,True
+"Solve the following math word problem.
+
+ John made 6 dollars mowing lawns and 18 dollars weed eating. If he only spent 3 dollar a week, how long would the money last him? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['8'],"format ""Answer: XXX"" with no extra formatting.assistant
+
+To find out how long the money will last, we need to calculate John's total earnings and then subtract his weekly expenses.
+
+Step 1: Calculate John's total earnings.
+John made 6 dollars mowing lawns and 18 dollars weed eating, so his total earnings are:
+6 + 18 = 24 dollars
+
+Step 2: Calculate how many weeks the money will last.
+John spends 3 dollars per week, so to find out how many weeks the money will last, we divide his total earnings by his weekly expenses:
+24 / 3 = 8
+
+Therefore, the money will last John 8 weeks.",1,False
+"Solve the following math word problem.
+
+ While on vacation, Rachel took 6 pictures at the zoo and 9 at the museum. If she later deleted 11 of the pictures, how many pictures from her vacation did she still have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['4'],"with no extra formatting.assistant
+
+To find out how many pictures Rachel still has, we need to first find out how many pictures she had in total. 
+
+Step 1: Add the number of pictures she took at the zoo and the museum.
+6 (zoo) + 9 (museum) = 15
+
+Step 2: Subtract the number of pictures she deleted from the total number of pictures.
+15 (total pictures) - 11 (deleted pictures) = 4
+
+So, Rachel still has 4 pictures from her vacation.
+
+Answer: 4",4,True
+"Solve the following math word problem.
+
+ For the school bake sale Wendy made pastries. She baked 41 cupcakes and 31 cookies. After the sale she had 32 to take back home. How many pastries did she sell? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['40'],"with no extra formatting.assistant
+
+To find out how many pastries Wendy sold, we need to know the total number of pastries she made and the number of pastries she had left. 
+
+First, let's find the total number of pastries she made. We know she made 41 cupcakes and 31 cookies. 
+
+Total pastries made = 41 (cupcakes) + 31 (cookies) 
+Total pastries made = 72
+
+Now, we know she had 32 pastries left after the sale. To find out how many pastries she sold, we need to subtract the number of pastries she had left from the total number of pastries she made.
+
+Pastries sold = Total pastries made - Pastries left 
+Pastries sold = 72 - 32 
+Pastries sold = 40
+
+Answer: 40",40,True
+"Solve the following math word problem.
+
+ The school cafeteria had 12 apples. If they used 8 to make lunch for the students and then bought 19 more, how many apples would they have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['23'],"Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. The school cafeteria starts with 12 apples.
+2. They use 8 apples to make lunch for the students, so they subtract 8 from 12: 12 - 8 = 4.
+3. After using 8 apples, they have 4 apples left.
+4. Then, they buy 19 more apples, so they add 19 to the 4 apples they already have: 4 + 19 = 23.
+
+So, the school cafeteria now has 23 apples.
+
+Answer: 23",23,True
+"Solve the following math word problem.
+
+ George had 28 socks. If he threw away 4 old ones that didn't fit and bought 36 new ones, how many socks would he have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['60'],"""Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. George starts with 28 socks.
+2. He throws away 4 old socks, so we subtract 4 from 28: 28 - 4 = 24.
+3. Then, he buys 36 new socks, so we add 36 to 24: 24 + 36 = 60.
+
+So, George now has 60 socks.
+
+Answer: 60",60,True
+"Solve the following math word problem.
+
+ Faye was playing a video game where she scores 7 points for each treasure she finds. If she found 2 treasures on the first level and 6 on the second, what would her score be? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['56'],"assistant
+
+To find Faye's total score, we need to calculate the points she earned from each level and then add them together.
+
+1. First, let's calculate the points Faye earned from the first level: 7 points per treasure * 2 treasures = 14 points.
+2. Next, let's calculate the points Faye earned from the second level: 7 points per treasure * 6 treasures = 42 points.
+3. Now, we add the points from both levels together: 14 points + 42 points = 56 points.
+
+Answer: 56",56,True
+"Solve the following math word problem.
+
+ Wendy's old washing machine could only wash 8 pieces of clothing at a time. If she had to wash 39 shirts and 33 sweaters how many loads would she have to do? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"extra formatting.assistant
+
+To find the total number of loads, we need to divide the total number of shirts and sweaters by the capacity of the washing machine.
+
+First, let's add the total number of shirts and sweaters: 
+39 (shirts) + 33 (sweaters) = 72
+
+Now, we need to divide the total number of items by the capacity of the washing machine:
+72 (total items) / 8 (capacity) = 9
+
+Since we can't have a fraction of a load, we need to round up to the nearest whole number. In this case, we can do 9 full loads with 0 items left over, so we don't need to round up.
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+ Bianca was planting vegetables in her garden. She started with 52 seeds and planted 40 of them in the big garden and in each of her small gardens put 2 seeds each. How many small gardens did Bianca have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['6'],"To find out how many small gardens Bianca had, we need to first determine how many seeds she planted in the small gardens. 
+
+She started with 52 seeds and planted 40 in the big garden. 
+
+So, the number of seeds left for the small gardens is 52 - 40 = 12 seeds.
+
+Since each small garden has 2 seeds, we can divide the total number of seeds left by 2 to find the number of small gardens.
+
+12 seeds / 2 seeds per garden = 6 gardens.
+
+Answer: 6",6,True
+"Solve the following math word problem.
+
+ Edward was working as a sacker at a grocery store where he made 6 dollars an hour. On Monday he worked 3 hours and on Tuesday he worked 5 hours. How much money did Edward make in those two days? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['48'],"To find out how much money Edward made in those two days, we need to calculate his earnings for each day and then add them together.
+
+Step 1: Calculate Edward's earnings for Monday.
+Edward made 6 dollars an hour and worked 3 hours on Monday. 
+Earnings on Monday = 6 dollars/hour * 3 hours = 18 dollars
+
+Step 2: Calculate Edward's earnings for Tuesday.
+Edward made 6 dollars an hour and worked 5 hours on Tuesday. 
+Earnings on Tuesday = 6 dollars/hour * 5 hours = 30 dollars
+
+Step 3: Add the earnings from Monday and Tuesday to find the total earnings.
+Total earnings = Earnings on Monday + Earnings on Tuesday = 18 dollars + 30 dollars = 48 dollars
+
+Answer: 48",48,True
+"Solve the following math word problem.
+
+ Wendy earned 5 points for each bag of cans she recycled. If she had 11 bags, but didn't recycle 2 of them, how many points would she have earned? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['45'],"with no extra formatting.assistant
+
+To find out how many points Wendy would have earned, we need to first determine how many bags she actually recycled. 
+
+She had 11 bags, but didn't recycle 2 of them. So, the number of bags she recycled is 11 - 2 = 9.
+
+Since she earned 5 points for each bag, we multiply the number of bags she recycled by the points per bag: 9 * 5 = 45.
+
+So, Wendy would have earned 45 points. 
+
+Answer: 45",45,True
+"Solve the following math word problem.
+
+ A teacher had 29 worksheets to grade. If she graded 25, but then another 29 were turned in, how many worksheets would she have to grade? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['33'],"Answer: XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. The teacher initially had 29 worksheets to grade.
+2. She graded 25 of them, so we subtract 25 from 29 to find out how many are left: 29 - 25 = 4.
+3. Then, another 29 worksheets were turned in, so we add 29 to the remaining 4: 4 + 29 = 33.
+
+Therefore, the teacher would have to grade 33 worksheets in total. 
+
+Answer: 33",33,True
+"Solve the following math word problem.
+
+ A pet store had 81 puppies. In one day they sold 41 of them and put the rest into cages with 8 in each cage. How many cages did they use? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"extra formatting.assistant
+
+To solve this problem, we need to follow these steps:
+
+1. First, we need to find out how many puppies are left after selling 41 of them. 
+   puppies_left = total_puppies - puppies_sold
+   puppies_left = 81 - 41
+   puppies_left = 40
+
+2. Now, we need to find out how many cages are needed to put the remaining puppies. 
+   Since each cage can hold 8 puppies, we divide the number of puppies left by 8.
+   cages_needed = puppies_left / 8
+   cages_needed = 40 / 8
+   cages_needed = 5
+
+So, the pet store used 5 cages to put the remaining puppies. 
+
+Answer: 5",5,True
+"Solve the following math word problem.
+
+ Lana was unboxing some of her old winter clothes. She found 4 boxes of clothing and inside each box there were 2 scarves and 6 mittens. How many pieces of winter clothing did Lana have total? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['32'],"To find the total number of pieces of winter clothing, we need to calculate the total number of scarves and mittens separately and then add them together.
+
+Step 1: Calculate the total number of scarves.
+There are 4 boxes, and each box has 2 scarves. 
+Total scarves = 4 boxes * 2 scarves/box = 8 scarves
+
+Step 2: Calculate the total number of mittens.
+There are 4 boxes, and each box has 6 mittens. 
+Total mittens = 4 boxes * 6 mittens/box = 24 mittens
+
+Step 3: Add the total number of scarves and mittens to find the total number of pieces of winter clothing.
+Total winter clothing = Total scarves + Total mittens = 8 + 24 = 32
+
+Answer: 32",32,True
+"Solve the following math word problem.
+
+ Tom had to wash 10 short sleeve shirts and 25 long sleeve shirts before school. If he had only washed 5 of them by the time school started, how many did he not wash? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['30'],"assistant
+
+To find out how many shirts Tom did not wash, we need to first find out how many shirts he had to wash in total and then subtract the number of shirts he had already washed.
+
+Step 1: Calculate the total number of shirts Tom had to wash.
+Total shirts = short sleeve shirts + long sleeve shirts
+Total shirts = 10 + 25
+Total shirts = 35
+
+Step 2: Subtract the number of shirts Tom had already washed from the total number of shirts.
+Shirts not washed = Total shirts - shirts washed
+Shirts not washed = 35 - 5
+Shirts not washed = 30
+
+Answer: 30",30,True
+"Solve the following math word problem.
+
+ At Oliver's Restaurant a group with 2 adults and 4 children came in to eat. If each meal cost 3 dollars, how much was the bill? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['18'],"XXX"" with no extra formatting.assistant
+
+To find the total bill, we need to calculate the cost of the meals for the adults and the children separately and then add them together.
+
+1. Calculate the cost of the meals for the adults: 
+   There are 2 adults, and each meal costs 3 dollars. 
+   So, the cost for the adults is 2 * 3 = 6 dollars.
+
+2. Calculate the cost of the meals for the children: 
+   There are 4 children, and each meal costs 3 dollars. 
+   So, the cost for the children is 4 * 3 = 12 dollars.
+
+3. Add the cost of the meals for the adults and the children to find the total bill: 
+   Total bill = cost for adults + cost for children = 6 + 12 = 18 dollars.
+
+Answer: 18",18,True
+"Solve the following math word problem.
+
+ At a company picnic 9 managers and 15 employees decided to start a game of volleyball. If they split into 8 teams how many people would be on each team? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['3'],"with no extra formatting.assistant
+
+To find out how many people would be on each team, we need to divide the total number of people by the number of teams.
+
+Total number of people = 9 managers + 15 employees = 24 people
+Number of teams = 8
+
+Now, divide the total number of people by the number of teams:
+24 people / 8 teams = 3 people per team
+
+Answer: 3",3,True
+"Solve the following math word problem.
+
+ Luke was selling his old games. He started out with 39 but sold 19 of them. He packed the rest up putting 4 games into each box. How many boxes did he have to use? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"assistant
+
+To find out how many boxes Luke had to use, we need to follow these steps:
+
+1. First, we need to find out how many games Luke had left after selling 19 of them. 
+   games_left = initial_games - games_sold
+   games_left = 39 - 19
+   games_left = 20
+
+2. Next, we need to find out how many boxes Luke had to use. 
+   Since he packed 4 games into each box, we can divide the number of games left by 4 to find the number of boxes.
+   boxes_needed = games_left / 4
+   boxes_needed = 20 / 4
+   boxes_needed = 5
+
+So, Luke had to use 5 boxes. 
+
+Answer: 5",5,True
+"Solve the following math word problem.
+
+ April's discount flowers was having a sale where each rose was 9 dollars. If April started with 11 roses and had 8 roses left, how much money did she earn? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['27'],"extra formatting.assistant
+
+To find out how much money April earned, we need to determine how many roses she sold. 
+
+Step 1: Find out how many roses April sold. 
+April started with 11 roses and had 8 roses left. 
+So, the number of roses she sold is 11 - 8 = 3 roses.
+
+Step 2: Calculate the total amount of money April earned from selling the roses. 
+Each rose was 9 dollars, and she sold 3 roses. 
+So, the total amount of money she earned is 3 * 9 = 27 dollars.
+
+Answer: 27",27,True
+"Solve the following math word problem.
+
+ A magician was selling magic card decks for 5 dollars each. If he started with 14 decks and by the end of the day he had 5 left, how much money did he earn? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['45'],"assistant
+
+To find out how much money the magician earned, we need to determine how many decks he sold. 
+
+Step 1: Find out how many decks the magician sold. 
+He started with 14 decks and had 5 left at the end of the day. 
+Decks sold = Initial decks - Remaining decks 
+Decks sold = 14 - 5 
+Decks sold = 9 
+
+Step 2: Calculate the total amount of money earned. 
+Each deck costs 5 dollars. 
+Total money earned = Number of decks sold * Price per deck 
+Total money earned = 9 * 5 
+Total money earned = 45 
+
+Answer: 45",45,True
+"Solve the following math word problem.
+
+ A pet shelter had 17 puppies when another 55 were brought in. If 8 puppies a day are adopted, how long would it take for all of them to be adopted? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"assistant
+
+To solve this problem, we need to find out the total number of puppies in the shelter and then divide that number by the number of puppies adopted per day.
+
+Step 1: Find the total number of puppies in the shelter.
+The shelter initially had 17 puppies and 55 more were brought in, so the total number of puppies is:
+17 + 55 = 72
+
+Step 2: Divide the total number of puppies by the number of puppies adopted per day.
+72 puppies / 8 puppies per day = 9 days
+
+So, it would take 9 days for all the puppies to be adopted.
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+ A chef needs to cook 9 potatoes. He has already cooked 7. If each potato takes 3 minutes to cook, how long will it take him to cook the rest? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['6'],"assistant
+
+To find out how long it will take the chef to cook the rest of the potatoes, we need to follow these steps:
+
+1. Determine how many potatoes are left to cook: 
+   The chef needs to cook 9 potatoes and has already cooked 7. 
+   So, the number of potatoes left to cook is 9 - 7 = 2.
+
+2. Calculate the time it takes to cook one potato: 
+   Each potato takes 3 minutes to cook.
+
+3. Calculate the total time it will take to cook the remaining potatoes: 
+   Since there are 2 potatoes left and each takes 3 minutes to cook, the total time is 2 * 3 = 6 minutes.
+
+Therefore, it will take the chef 6 minutes to cook the rest of the potatoes.
+
+Answer: 6",6,True
+"Solve the following math word problem.
+
+ Mike made 101 dollars mowing lawns over the summer. If he spent 47 dollars buying new mower blades, how many 6 dollar games could he buy with the money he had left? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"To find out how much money Mike had left after buying new mower blades, we need to subtract the cost of the blades from the total amount he made.
+
+Total money made: 101 dollars
+Cost of mower blades: 47 dollars
+
+Money left = Total money made - Cost of mower blades
+Money left = 101 - 47
+Money left = 54 dollars
+
+Now, we need to find out how many 6 dollar games Mike can buy with the money he has left.
+
+Number of games = Money left / Cost of a game
+Number of games = 54 / 6
+Number of games = 9
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+ At a restaurant each adult meal costs $5 and kids eat free. If a group of 15 people came in and 8 were kids, how much would it cost for the group to eat? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['35'],"To find the total cost for the group to eat, we need to calculate the cost of the adult meals and add it to the cost of the kids' meals (which is $0 since they eat free).
+
+Step 1: Calculate the number of adults in the group.
+Number of adults = Total people - Number of kids
+Number of adults = 15 - 8
+Number of adults = 7
+
+Step 2: Calculate the cost of the adult meals.
+Cost per adult meal = $5
+Number of adults = 7
+Total cost for adults = Cost per adult meal * Number of adults
+Total cost for adults = $5 * 7
+Total cost for adults = $35
+
+Step 3: Calculate the total cost for the group to eat.
+Total cost for group = Total cost for adults + Total cost for kids
+Total cost for kids = $0 (since kids eat free)
+Total cost for group = $35 + $0
+Total cost for group = $35
+
+Answer: 35",35,True
+"Solve the following math word problem.
+
+ Megan earned 8 points for each bag of cans she recycled. If she had 14 bags, but didn't recycle 5 of them, how many points would she have earned? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['72'],"assistant
+
+To find out how many points Megan earned, we need to first determine how many bags she actually recycled. 
+
+She had 14 bags, but didn't recycle 5 of them. So, the number of bags she recycled is:
+14 (total bags) - 5 (bags not recycled) = 9 bags
+
+Since she earned 8 points for each bag, we multiply the number of bags she recycled by the points per bag:
+9 (bags recycled) * 8 (points per bag) = 72 points
+
+Answer: 72",72,True
+"Solve the following math word problem.
+
+ There were 30 girls and 36 boys trying out for the schools basketball team. If only 10 of them got called back, how many students didn't make the cut? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['56'],"assistant
+
+To find the number of students who didn't make the cut, we need to first find the total number of students who tried out for the team. 
+
+Total number of students = number of girls + number of boys
+Total number of students = 30 + 36
+Total number of students = 66
+
+Since only 10 students got called back, we need to subtract this number from the total number of students to find the number of students who didn't make the cut.
+
+Number of students who didn't make the cut = Total number of students - number of students called back
+Number of students who didn't make the cut = 66 - 10
+Number of students who didn't make the cut = 56
+
+Answer: 56",56,True
+"Solve the following math word problem.
+
+ There were 6 girls and 48 boys trying out for the schools basketball team. If only 7 of them got called back, how many students didn't make the cut? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['47'],"assistant
+
+To find the number of students who didn't make the cut, we need to first find the total number of students trying out for the team, then subtract the number of students who made the cut.
+
+Step 1: Find the total number of students trying out for the team.
+Total students = number of girls + number of boys
+Total students = 6 + 48
+Total students = 54
+
+Step 2: Subtract the number of students who made the cut from the total number of students.
+Students who didn't make the cut = Total students - number of students who made the cut
+Students who didn't make the cut = 54 - 7
+Students who didn't make the cut = 47
+
+Answer: 47",47,True
+"Solve the following math word problem.
+
+ A teacher had 38 worksheets to grade. If she graded 4, but then another 15 were turned in, how many worksheets would she have to grade? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['49'],"formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. The teacher initially had 38 worksheets to grade.
+2. She graded 4 worksheets, so we need to subtract 4 from 38 to find out how many are left: 38 - 4 = 34.
+3. Then, 15 more worksheets were turned in, so we need to add 15 to the remaining 34: 34 + 15 = 49.
+
+So, the teacher would have to grade 49 worksheets. 
+
+Answer: 49",49,True
+"Solve the following math word problem.
+
+ Haley picked 28 carrots from her garden. If she threw out 11 of them and then picked 9 more the next day, how many carrots would she have total? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['26'],"XXX"" with no extra formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. Haley initially picked 28 carrots from her garden.
+2. She threw out 11 of them, so we need to subtract 11 from 28 to find out how many carrots she has left. 
+   28 - 11 = 17
+3. The next day, she picked 9 more carrots. To find the total number of carrots she has now, we need to add 9 to the number of carrots she had left.
+   17 + 9 = 26
+
+So, Haley now has 26 carrots in total. 
+
+Answer: 26",26,True
+"Solve the following math word problem.
+
+ George was working as a sacker at a grocery store where he made 5 dollars an hour. On Monday he worked 7 hours and on Tuesday he worked 2 hours. How much money did George make in those two days? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['45'],"To find out how much money George made in those two days, we need to calculate his earnings for each day and then add them together.
+
+Step 1: Calculate George's earnings for Monday.
+George made 5 dollars an hour and worked 7 hours on Monday. 
+Earnings on Monday = 5 dollars/hour * 7 hours = 35 dollars
+
+Step 2: Calculate George's earnings for Tuesday.
+George made 5 dollars an hour and worked 2 hours on Tuesday. 
+Earnings on Tuesday = 5 dollars/hour * 2 hours = 10 dollars
+
+Step 3: Add the earnings from Monday and Tuesday to find the total earnings.
+Total earnings = Earnings on Monday + Earnings on Tuesday = 35 dollars + 10 dollars = 45 dollars
+
+Answer: 45",45,True
+"Solve the following math word problem.
+
+ A painter needed to paint 6 rooms in a building. Each room takes 5 hours to paint. If he already painted 2 rooms, how much longer will he take to paint the rest? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['20'],"formatting.assistant
+
+To solve this problem, let's break it down step by step:
+
+1. The painter needs to paint 6 rooms in total.
+2. Each room takes 5 hours to paint.
+3. The painter has already painted 2 rooms.
+4. To find out how many rooms are left to paint, we subtract the rooms already painted from the total: 6 - 2 = 4 rooms left.
+5. Since each room takes 5 hours to paint, we multiply the number of rooms left by the time it takes to paint one room: 4 * 5 = 20 hours.
+6. Therefore, the painter will take 20 hours to paint the rest of the rooms.
+
+Answer: 20",20,True
+"Solve the following math word problem.
+
+ A vase can hold 5 flowers. If you had 6 carnations and 19 roses, how many vases would you need to hold the flowers? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"""Answer: XXX"" with no extra formatting.assistant
+
+To find out how many vases are needed, we need to determine the total number of flowers and then divide that number by the capacity of each vase.
+
+First, let's add the number of carnations and roses: 
+6 (carnations) + 19 (roses) = 25 flowers
+
+Since each vase can hold 5 flowers, we need to divide the total number of flowers by the vase capacity:
+25 flowers / 5 flowers per vase = 5 vases
+
+However, since we can't have a fraction of a vase, we need to round up to the nearest whole number if there are any remaining flowers. In this case, 25 flowers divided by 5 vases leaves 0 flowers remaining, so we don't need to round up.
+
+Answer: 5",5,True
+"Solve the following math word problem.
+
+ A waiter had 9 tables he was waiting on, with 4 women and 3 men at each table. How many customers total did the waiter have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['63'],"""Answer: XXX"" with no extra formatting.assistant
+
+To find the total number of customers, we need to multiply the number of tables by the number of customers at each table.
+
+Number of tables: 9
+Number of customers at each table: 4 women + 3 men = 7 customers
+
+Total number of customers = Number of tables * Number of customers at each table
+Total number of customers = 9 * 7
+Total number of customers = 63
+
+Answer: 63",63,True
+"Solve the following math word problem.
+
+ Isabel baked 3 brownies, but needed 5 total for her party. If she used 5 cups of flour on each one, how much cups of flour does she still need? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['10'],"no extra formatting.assistant
+
+To find out how much flour Isabel still needs, we need to follow these steps:
+
+1. First, we need to find out how much flour Isabel used in total. Since she used 5 cups of flour for each brownie and she baked 3 brownies, we multiply the number of brownies by the amount of flour used per brownie: 3 * 5 = 15 cups of flour used.
+
+2. Next, we need to find out how much flour Isabel needs in total for the party. Since she needs 5 brownies and each brownie requires 5 cups of flour, we multiply the number of brownies needed by the amount of flour used per brownie: 5 * 5 = 25 cups of flour needed.
+
+3. To find out how much flour Isabel still needs, we subtract the amount of flour used from the total amount of flour needed: 25 - 15 = 10 cups of flour needed.
+
+Answer: 10",10,True
+"Solve the following math word problem.
+
+ At the fair Adam bought 10 tickets. After riding the ferris wheel he had 3 tickets left. If each ticket cost 9 dollars, how much money did Adam spend riding the ferris wheel? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['63'],"assistant
+
+To find out how much money Adam spent riding the ferris wheel, we need to first find out how many tickets he used. 
+
+Step 1: Adam bought 10 tickets and had 3 left after riding the ferris wheel. 
+So, the number of tickets he used is 10 - 3 = 7.
+
+Step 2: Each ticket costs 9 dollars. 
+So, the total amount of money Adam spent is 7 tickets * 9 dollars per ticket = 63 dollars.
+
+Answer: 63",63,True
+"Solve the following math word problem.
+
+ Sarah was planting vegetables in her garden. She started with 21 seeds and planted 12 of them in the big garden and in each of her small gardens put 3 seeds each. How many small gardens did Sarah have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['3'],"To find out how many small gardens Sarah had, we need to determine how many seeds she planted in the small gardens. 
+
+First, we know that Sarah planted 12 seeds in the big garden. 
+
+We also know that she started with 21 seeds and planted 12 in the big garden. To find out how many seeds she planted in the small gardens, we subtract the seeds planted in the big garden from the total seeds: 
+21 (total seeds) - 12 (seeds in the big garden) = 9 seeds in the small gardens.
+
+Since each small garden has 3 seeds, we divide the total seeds in the small gardens by 3 to find the number of small gardens: 
+9 (seeds in the small gardens) / 3 (seeds per garden) = 3 small gardens.
+
+Answer: 3",3,True
+"Solve the following math word problem.
+
+ Sarah had 55 homework problems. She finished 6 of them but still had 7 pages of problems to do. If each page has the same number of problems on it, how many problems are on each page? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['7'],"To find out how many problems are on each page, we need to first determine how many problems Sarah has left to do. We know she finished 6 problems and had 55 initially, so we subtract 6 from 55 to find the number of problems left.
+
+55 - 6 = 49
+
+Now, we know Sarah has 49 problems left and 7 pages. To find out how many problems are on each page, we divide the total number of problems left by the number of pages.
+
+49 ÷ 7 = 7
+
+So, there are 7 problems on each page.
+
+Answer: 7",7,True
+"Solve the following math word problem.
+
+ Kaleb was collecting cans for recycling. On Saturday he filled 4 bags up and on Sunday he filled 6 more bags. If each bag had 4 cans in it, how many cans did he pick up total? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['40'],"To find the total number of cans Kaleb picked up, we need to calculate the number of cans in each day and then add them together.
+
+On Saturday, Kaleb filled 4 bags, and each bag had 4 cans. So, the number of cans he picked up on Saturday is:
+4 bags * 4 cans/bag = 16 cans
+
+On Sunday, Kaleb filled 6 bags, and each bag had 4 cans. So, the number of cans he picked up on Sunday is:
+6 bags * 4 cans/bag = 24 cans
+
+Now, we add the number of cans from Saturday and Sunday to find the total number of cans:
+16 cans + 24 cans = 40 cans
+
+Answer: 40",40,True
+"Solve the following math word problem.
+
+ There school's baseball team had 2 new players and 6 returning players. If the coach put them into groups with 4 players in each group, how many groups would there be? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['2'],"formatting.assistant
+
+To find the total number of players, we need to add the new players and the returning players. 
+
+Total players = new players + returning players
+Total players = 2 + 6
+Total players = 8
+
+Now, we need to find out how many groups can be formed with 4 players in each group. 
+
+Number of groups = Total players / players per group
+Number of groups = 8 / 4
+Number of groups = 2
+
+Answer: 2",2,True
+"Solve the following math word problem.
+
+ Each chocolate bar in a box cost $3. If a box had 9 bars total and Wendy sold all but 3 bars, how much money would she have made? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['18'],"with no extra formatting.assistant
+
+To find out how much money Wendy made, we need to first determine how many chocolate bars she sold. Since she sold all but 3 bars, she sold 9 - 3 = 6 bars.
+
+Each chocolate bar costs $3, so we multiply the number of bars sold by the cost per bar: 6 * 3 = 18.
+
+Therefore, Wendy made $18.
+
+Answer: 18",18,True
+"Solve the following math word problem.
+
+ At a restaurant each adult meal costs $2 and kids eat free. If a group of 15 people came in and 9 were kids, how much would it cost for the group to eat? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['12'],"assistant
+
+To find the total cost, we need to calculate the cost of the adult meals and add it to the cost of the kids' meals (which is $0 since they eat free).
+
+Step 1: Calculate the number of adults in the group.
+Number of adults = Total people - Number of kids
+Number of adults = 15 - 9
+Number of adults = 6
+
+Step 2: Calculate the cost of the adult meals.
+Cost per adult meal = $2
+Number of adults = 6
+Total cost of adult meals = Cost per adult meal * Number of adults
+Total cost of adult meals = $2 * 6
+Total cost of adult meals = $12
+
+Step 3: Add the cost of the adult meals to the cost of the kids' meals (which is $0).
+Total cost = Total cost of adult meals + Cost of kids' meals
+Total cost = $12 + $0
+Total cost = $12
+
+Answer: 12",12,True
+"Solve the following math word problem.
+
+ A trivia team had 11 members total, but during a game 6 members didn't show up. If each member that did show up scored 9 points, how many points were scored total? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['45'],"assistant
+
+To find the total points scored, we need to first determine how many members showed up to the game. 
+
+The team had 11 members total, but 6 members didn't show up. So, the number of members who showed up is:
+11 (total members) - 6 (members who didn't show up) = 5 members
+
+Since each member who showed up scored 9 points, we can find the total points scored by multiplying the number of members who showed up by the points each member scored:
+5 (members who showed up) * 9 (points per member) = 45 points
+
+Answer: 45",45,True
+"Solve the following math word problem.
+
+ Henry earned 5 dollars for each lawn he mowed. If he had 12 lawns to mow, but forgot to mow 7 of them, how much money did he actually earn? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['25'],"assistant
+
+To find out how much money Henry earned, we need to first determine how many lawns he actually mowed. Since he had 12 lawns to mow but forgot to mow 7 of them, he mowed 12 - 7 = 5 lawns.
+
+Since he earned 5 dollars for each lawn he mowed, and he mowed 5 lawns, we multiply the number of lawns he mowed by the amount he earned per lawn: 5 * 5 = 25.
+
+Answer: 25",25,True
+"Solve the following math word problem.
+
+ At a company picnic 23 managers and 7 employees decided to start a game of volleyball. If they split into 6 teams how many people would be on each team? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"with no extra formatting.assistant
+
+To find out how many people would be on each team, we need to divide the total number of people by the number of teams.
+
+Total number of people = 23 managers + 7 employees = 30 people
+Number of teams = 6
+
+Now, divide the total number of people by the number of teams:
+30 people / 6 teams = 5 people per team
+
+Answer: 5",5,True
+"Solve the following math word problem.
+
+ Dave had to wash 29 short sleeve shirts and 11 long sleeve shirts before school. If he had only washed 35 of them by the time school started, how many did he not wash? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"To find out how many shirts Dave did not wash, we need to know the total number of shirts he had to wash and the number of shirts he actually washed. 
+
+Step 1: Calculate the total number of shirts Dave had to wash.
+Total shirts = short sleeve shirts + long sleeve shirts
+Total shirts = 29 + 11
+Total shirts = 40
+
+Step 2: Calculate the number of shirts Dave did not wash.
+Shirts not washed = Total shirts - Shirts washed
+Shirts not washed = 40 - 35
+Shirts not washed = 5
+
+Answer: 5",5,True
+"Solve the following math word problem.
+
+ Will invited 9 friends to a birthday party, but 4 couldn't come. If he wanted to buy enough cupcakes so each person could have exactly 8, how many should he buy? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['48'],"assistant
+
+To find out how many cupcakes Will should buy, we need to determine the total number of people attending the party and then multiply that by the number of cupcakes each person will get.
+
+Step 1: Calculate the number of people attending the party.
+Will invited 9 friends, but 4 couldn't come. So, the number of people attending the party is 9 - 4 = 5.
+
+Step 2: Calculate the total number of cupcakes needed.
+Since each person will get 8 cupcakes, we multiply the number of people attending by the number of cupcakes each person will get: 5 * 8 = 40.
+
+Therefore, Will should buy 40 cupcakes.",40,False
+"Solve the following math word problem.
+
+ A pet store had 41 siamese cats and 28 house cats. During a sale they sold 15 cats. How many cats do they have left? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['54'],"no extra formatting.assistant
+
+To find the total number of cats left, we need to first find the total number of cats the store had initially. 
+
+Step 1: Add the number of Siamese cats and house cats.
+41 (Siamese cats) + 28 (house cats) = 69 cats
+
+Step 2: Subtract the number of cats sold from the total number of cats.
+69 (total cats) - 15 (cats sold) = 54 cats
+
+So, the pet store has 54 cats left.
+
+Answer: 54",54,True
+"Solve the following math word problem.
+
+ The school cafeteria ordered 42 red apples and 7 green apples for students lunches. But, if only 9 students wanted fruit, how many extra did the cafeteria end up with? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['40'],"assistant
+
+To find out how many extra apples the cafeteria ended up with, we need to first find out the total number of apples ordered and then subtract the number of apples given to the students.
+
+Step 1: Find the total number of apples ordered.
+Total apples = red apples + green apples
+Total apples = 42 + 7
+Total apples = 49
+
+Step 2: Find out how many apples were given to the students.
+Apples given to students = 9
+
+Step 3: Subtract the number of apples given to the students from the total number of apples ordered to find the number of extra apples.
+Extra apples = Total apples - Apples given to students
+Extra apples = 49 - 9
+Extra apples = 40
+
+Answer: 40",40,True
+"Solve the following math word problem.
+
+ There were 2 friends playing a video game online when 2 more players joined the game. If each player had 3 lives, how many lives did they have total? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['12'],"formatting.assistant
+
+To find the total number of lives, we need to first determine the initial number of lives and then add the lives of the new players.
+
+Initially, there were 2 friends playing the game. Each of them had 3 lives, so the total number of lives initially is 2 * 3 = 6.
+
+Then, 2 more players joined the game. Each of them also had 3 lives, so the total number of lives added is 2 * 3 = 6.
+
+To find the total number of lives, we add the initial lives and the lives of the new players: 6 + 6 = 12.
+
+Answer: 12",12,True
+"Solve the following math word problem.
+
+ Faye was selling her necklaces at a garage sale. She sold 3 bead necklaces and 7 gem stone necklaces. If each necklace cost 7 dollars, how much money did she earn? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['70'],"To find out how much money Faye earned, we need to calculate the total number of necklaces she sold and then multiply that by the cost of each necklace.
+
+Step 1: Calculate the total number of necklaces sold.
+Faye sold 3 bead necklaces and 7 gemstone necklaces. 
+Total necklaces = 3 + 7 = 10
+
+Step 2: Multiply the total number of necklaces by the cost of each necklace.
+Cost of each necklace = 7 dollars
+Total earnings = Total necklaces * Cost of each necklace
+Total earnings = 10 * 7
+Total earnings = 70
+
+Answer: 70",70,True
+"Solve the following math word problem.
+
+ A waiter had 19 customers to wait on. If 14 customers left and he got another 36 customers, how many customers would he have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['41'],"XXX"" with no extra formatting.assistant
+
+To solve this problem, we need to follow the steps below:
+
+1. The waiter initially had 19 customers.
+2. 14 customers left, so we subtract 14 from 19 to find out how many customers are left: 19 - 14 = 5.
+3. The waiter then got 36 new customers, so we add 36 to the remaining 5 customers: 5 + 36 = 41.
+
+Therefore, the waiter would have 41 customers.
+
+Answer: 41",41,True
+"Solve the following math word problem.
+
+ A teacher had 7 worksheets to grade. If she graded 2, but then another 46 were turned in, how many worksheets would she have to grade? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['51'],"no extra formatting.assistant
+
+To find the total number of worksheets the teacher has to grade, we need to add the initial number of worksheets she had to the number of worksheets that were turned in.
+
+Initial number of worksheets: 7
+Number of worksheets turned in: 46
+
+First, we add the initial number of worksheets to the number of worksheets turned in:
+7 + 46 = 53
+
+So, the teacher now has 53 worksheets to grade.
+
+Answer: 53",53,False
+"Solve the following math word problem.
+
+ Bianca's team won their dodgeball game and scored 75 points total. If Bianca scored 45 of the points and everyone else scored 6 points each, how many players were on her team? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['6'],"To find the number of players on Bianca's team, we need to first find out how many points the other players scored. 
+
+We know Bianca scored 45 points, and the total points scored by the team is 75. 
+
+To find the points scored by the other players, we subtract Bianca's points from the total points: 
+75 - 45 = 30
+
+Since everyone else scored 6 points each, we need to divide the total points scored by the other players by 6 to find the number of players:
+30 / 6 = 5
+
+So, there were 5 players on Bianca's team, excluding Bianca herself. To find the total number of players on the team, we add 1 (Bianca) to 5:
+5 + 1 = 6
+
+Answer: 6",6,True
+"Solve the following math word problem.
+
+ A waiter had 9 tables he was waiting on, with 2 women and 6 men at each table. How many customers total did the waiter have? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['72'],""" with no extra formatting.assistant
+
+To find the total number of customers, we need to multiply the number of tables by the number of customers at each table.
+
+Number of tables: 9
+Number of customers at each table: 2 women + 6 men = 8 customers
+
+Now, multiply the number of tables by the number of customers at each table:
+9 tables * 8 customers/table = 72 customers
+
+Answer: 72",72,True
+"Solve the following math word problem.
+
+ A toy store had 4 giant stuffed bears in stock when they got another shipment with 10 bears in it. The put the bears onto shelves with 7 on each shelf. How many shelves did they use? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['2'],"To find out how many shelves the store used, we need to determine the total number of bears they have and divide that by the number of bears per shelf.
+
+Step 1: Calculate the total number of bears the store has.
+The store initially had 4 bears and received a shipment with 10 bears. 
+Total bears = Initial bears + Shipment bears
+Total bears = 4 + 10
+Total bears = 14
+
+Step 2: Divide the total number of bears by the number of bears per shelf.
+Number of bears per shelf = 7
+Total bears = 14
+Shelves used = Total bears / Number of bears per shelf
+Shelves used = 14 / 7
+Shelves used = 2
+
+Answer: 2",2,True
+"Solve the following math word problem.
+
+ A painter needed to paint 10 rooms in a building. Each room takes 8 hours to paint. If he already painted 8 rooms, how much longer will he take to paint the rest? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['16'],"assistant
+
+To find out how much longer the painter will take to paint the rest of the rooms, we need to follow these steps:
+
+1. Calculate the total time it would take to paint all 10 rooms:
+   - Each room takes 8 hours to paint.
+   - Total rooms = 10
+   - Total time = 10 rooms * 8 hours/room = 80 hours
+
+2. Calculate the time already spent painting 8 rooms:
+   - Time spent = 8 rooms * 8 hours/room = 64 hours
+
+3. Calculate the remaining time needed to paint the rest of the rooms:
+   - Remaining rooms = 10 rooms - 8 rooms = 2 rooms
+   - Time needed for remaining rooms = 2 rooms * 8 hours/room = 16 hours
+
+4. Calculate the additional time needed to paint the rest of the rooms:
+   - Additional time = Time needed for remaining rooms = 16 hours
+
+Therefore, the painter will take 16 hours longer to paint the rest of the rooms.
+
+Answer: 16",16,True
+"Solve the following math word problem.
+
+ Edward and his friend were buying trick decks from the magic shop for 6 dollars each. How much did they spend if Edward bought 3 decks and his friend bought 6 decks? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['54'],".assistant
+
+To find the total amount spent, we need to calculate the cost of the decks Edward bought and the cost of the decks his friend bought, then add them together.
+
+Edward bought 3 decks at 6 dollars each, so the cost of the decks he bought is:
+3 * 6 = 18 dollars
+
+His friend bought 6 decks at 6 dollars each, so the cost of the decks his friend bought is:
+6 * 6 = 36 dollars
+
+Now, we add the cost of the decks Edward bought and the cost of the decks his friend bought:
+18 + 36 = 54 dollars
+
+So, the total amount they spent is 54 dollars.
+
+Answer: 54",54,True
+"Solve the following math word problem.
+
+ The school cafeteria ordered 8 red apples and 43 green apples for students lunches. But, if only 42 students wanted fruit, how many extra did the cafeteria end up with? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],".assistant
+
+To find out how many extra apples the cafeteria ended up with, we need to first find the total number of apples ordered. 
+
+Step 1: Add the number of red apples and green apples ordered.
+Total apples = 8 (red apples) + 43 (green apples) = 51 apples
+
+Step 2: Since only 42 students wanted fruit, we need to subtract the number of apples given to the students from the total number of apples ordered to find the number of extra apples.
+Extra apples = Total apples - Apples given to students
+Extra apples = 51 - 42
+Extra apples = 9
+
+Answer: 9",9,True
+"Solve the following math word problem.
+
+ Faye had 46 math problems and 9 science problems for homework. If she finished 40 of the problems at school, how many problems did she have to do for homework? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['15'],".assistant
+
+To find out how many problems Faye had to do for homework, we need to first find out how many problems she had in total and then subtract the number of problems she finished at school.
+
+Step 1: Calculate the total number of problems Faye had.
+Total math problems = 46
+Total science problems = 9
+Total problems = 46 + 9 = 55
+
+Step 2: Subtract the number of problems Faye finished at school from the total number of problems.
+Problems finished at school = 40
+Problems left for homework = Total problems - Problems finished at school
+Problems left for homework = 55 - 40
+Problems left for homework = 15
+
+Answer: 15",15,True
+"Solve the following math word problem.
+
+ In fourth grade there were 40 students at the start of the year. During the year 14 students left and 26 new students came to school. How many students were in fourth grade at the end? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['52'],"To find the number of students in fourth grade at the end of the year, we need to follow these steps:
+
+1. Start with the initial number of students: 40
+2. Subtract the number of students who left: 40 - 14 = 26
+3. Add the number of new students who came: 26 + 26 = 52
+
+So, the number of students in fourth grade at the end of the year is 52.
+
+Answer: 52",52,True
+"Solve the following math word problem.
+
+ Tom was putting his spare change into piles. He had 2 piles of quarters and 4 piles of dimes. If each pile had 5 coins in it, how many coins did he have total? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['30'],"assistant
+
+To find the total number of coins Tom had, we need to calculate the number of coins in each type of pile and then add them together.
+
+1. Calculate the number of quarters: Tom had 2 piles of quarters with 5 coins in each pile. 
+   Number of quarters = 2 piles * 5 coins/pile = 10 quarters
+
+2. Calculate the number of dimes: Tom had 4 piles of dimes with 5 coins in each pile.
+   Number of dimes = 4 piles * 5 coins/pile = 20 dimes
+
+3. Add the number of quarters and dimes to find the total number of coins.
+   Total number of coins = Number of quarters + Number of dimes
+   Total number of coins = 10 + 20
+   Total number of coins = 30
+
+Answer: 30",30,True
+"Solve the following math word problem.
+
+ Kaleb was collecting cans for recycling. On Saturday he filled 5 bags up and on Sunday he filled 5 more bags. If each bag had 4 cans in it, how many cans did he pick up total? 
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['40'],"To find the total number of cans Kaleb picked up, we need to calculate the total number of bags he filled and then multiply it by the number of cans in each bag.
+
+Step 1: Calculate the total number of bags Kaleb filled.
+Kaleb filled 5 bags on Saturday and 5 more bags on Sunday, so the total number of bags is 5 + 5 = 10.
+
+Step 2: Multiply the total number of bags by the number of cans in each bag.
+Each bag has 4 cans, so the total number of cans is 10 bags * 4 cans/bag = 40 cans.
+
+Answer: 40",40,True

@@ -1,0 +1,43 @@
+{
+  "timestamp": "20260310_180040",
+  "model": "google/gemma-2-2b-it",
+  "steering": "im_low_c275",
+  "results": {
+    "gsm8k": {
+      "n": 271,
+      "base_accuracy": 0.6605,
+      "steered_accuracy": 0.3727,
+      "delta": -0.2878
+    },
+    "svamp": {
+      "n": 268,
+      "base_accuracy": 0.7799,
+      "steered_accuracy": 0.6493,
+      "delta": -0.1306
+    },
+    "mmlu": {
+      "n": 267,
+      "base_accuracy": 0.3858,
+      "steered_accuracy": 0.2846,
+      "delta": -0.1011
+    },
+    "singleq": {
+      "n": 100,
+      "base_accuracy": 0.93,
+      "steered_accuracy": 0.91,
+      "delta": -0.02
+    },
+    "singleop": {
+      "n": 150,
+      "base_accuracy": 0.9333,
+      "steered_accuracy": 0.9133,
+      "delta": -0.02
+    },
+    "multiarith": {
+      "n": 170,
+      "base_accuracy": 0.9176,
+      "steered_accuracy": 0.7882,
+      "delta": -0.1294
+    }
+  }
+}

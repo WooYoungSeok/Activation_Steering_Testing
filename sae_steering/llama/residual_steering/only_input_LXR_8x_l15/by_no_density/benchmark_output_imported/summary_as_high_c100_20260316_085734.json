@@ -1,0 +1,44 @@
+{
+  "timestamp": "20260316_085734",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "steering": "as_high_c100",
+  "parse_fn": "utils.py (imported)",
+  "results": {
+    "gsm8k": {
+      "n": 271,
+      "base_accuracy": 0.8672,
+      "steered_accuracy": 0.0,
+      "delta": -0.8672
+    },
+    "svamp": {
+      "n": 268,
+      "base_accuracy": 0.8918,
+      "steered_accuracy": 0.0075,
+      "delta": -0.8843
+    },
+    "mmlu": {
+      "n": 267,
+      "base_accuracy": 0.5843,
+      "steered_accuracy": 0.0,
+      "delta": -0.5843
+    },
+    "singleq": {
+      "n": 100,
+      "base_accuracy": 1.0,
+      "steered_accuracy": 0.0,
+      "delta": -1.0
+    },
+    "singleop": {
+      "n": 150,
+      "base_accuracy": 0.9933,
+      "steered_accuracy": 0.0067,
+      "delta": -0.9867
+    },
+    "multiarith": {
+      "n": 170,
+      "base_accuracy": 0.9765,
+      "steered_accuracy": 0.0,
+      "delta": -0.9765
+    }
+  }
+}

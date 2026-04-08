@@ -1,0 +1,21 @@
+{
+  "timestamp": "20260226_203841",
+  "trait": "se",
+  "trait_name": "Self-Efficacy",
+  "config": {
+    "model_name": "microsoft/Phi-3.5-mini-instruct",
+    "num_heads": 48,
+    "train_ratio": 0.6,
+    "num_samples": 8
+  },
+  "probe_stats": {
+    "mean_val_acc": 0.42317708333333337,
+    "std_val_acc": 0.4791365904283729,
+    "max_val_acc": 1.0,
+    "min_val_acc": 0.0,
+    "mean_train_acc": 0.5193014705882353,
+    "above_random": 0.431640625
+  },
+  "num_intervention_layers": 8,
+  "num_intervention_heads": 48
+}

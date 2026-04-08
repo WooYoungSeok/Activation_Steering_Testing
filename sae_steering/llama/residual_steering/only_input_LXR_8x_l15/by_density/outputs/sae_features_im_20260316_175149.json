@@ -1,0 +1,130 @@
+{
+  "trait": "im",
+  "trait_name": "Intrinsic Motivation",
+  "sae_release": "llama_scope_lxr_8x",
+  "sae_id": "l15r_8x",
+  "timestamp": "20260316_175149",
+  "top_k": 20,
+  "features": [
+    {
+      "index": 3089,
+      "score": 0.540455162525177,
+      "high_mean_act": 0.540455162525177,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 23598,
+      "score": 0.36930736899375916,
+      "high_mean_act": 0.36930736899375916,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 15441,
+      "score": 0.28349578380584717,
+      "high_mean_act": 0.28349578380584717,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 9477,
+      "score": 0.27210256457328796,
+      "high_mean_act": 0.27210256457328796,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 11512,
+      "score": 0.26897284388542175,
+      "high_mean_act": 0.26897284388542175,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 12957,
+      "score": 0.2676903009414673,
+      "high_mean_act": 0.2676903009414673,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 24550,
+      "score": 0.26728978753089905,
+      "high_mean_act": 0.26728978753089905,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10980,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10979,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 11002,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10955,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10956,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10957,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10958,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10959,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10944,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10945,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10946,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10963,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    },
+    {
+      "index": 10962,
+      "score": 0.0,
+      "high_mean_act": 0.0,
+      "low_mean_act": 0.0
+    }
+  ]
+}

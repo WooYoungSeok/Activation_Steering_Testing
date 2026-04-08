@@ -1,0 +1,21 @@
+{
+  "timestamp": "20260223_205829",
+  "trait": "im",
+  "trait_name": "Intrinsic Motivation",
+  "config": {
+    "model_name": "meta-llama/Meta-Llama-3-8B-Instruct",
+    "num_heads": 48,
+    "train_ratio": 0.6,
+    "num_samples": 8
+  },
+  "probe_stats": {
+    "mean_val_acc": 0.8129069010416666,
+    "std_val_acc": 0.23824176565419505,
+    "max_val_acc": 1.0,
+    "min_val_acc": 0.08333333333333333,
+    "mean_train_acc": 0.8818359375,
+    "above_random": 0.900390625
+  },
+  "num_intervention_layers": 8,
+  "num_intervention_heads": 48
+}

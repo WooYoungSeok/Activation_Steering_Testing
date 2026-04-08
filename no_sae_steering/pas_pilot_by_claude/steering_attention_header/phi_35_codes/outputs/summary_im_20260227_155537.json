@@ -1,0 +1,21 @@
+{
+  "timestamp": "20260227_155537",
+  "trait": "im",
+  "trait_name": "Intrinsic Motivation",
+  "config": {
+    "model_name": "microsoft/Phi-3.5-mini-instruct",
+    "num_heads": 48,
+    "train_ratio": 0.6,
+    "num_samples": 8
+  },
+  "probe_stats": {
+    "mean_val_acc": 0.6246744791666666,
+    "std_val_acc": 0.39813939330524034,
+    "max_val_acc": 1.0,
+    "min_val_acc": 0.0,
+    "mean_train_acc": 0.696001838235294,
+    "above_random": 0.599609375
+  },
+  "num_intervention_layers": 5,
+  "num_intervention_heads": 48
+}

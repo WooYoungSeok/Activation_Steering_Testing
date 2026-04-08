@@ -1,0 +1,119 @@
+"""
+config.py
+=========
+PAS 실험 설정 상수 - pas_pilot_by_claude용
+
+8개 샘플 (SE/IM/AS의 positive/negative 조합)을 사용한 activation steering
+"""
+
+import os
+
+# 경로 설정
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+OUTPUT_DIR = os.path.join(SCRIPT_DIR, 'outputs')
+
+# 데이터 파일 (pas_pilot_by_claude 내부 복사본 사용)
+TEST_SET_FILE = os.path.join(SCRIPT_DIR, 'Test-set.json')
+ITEM_KEY_FILE = os.path.join(SCRIPT_DIR, 'all_data_ItemKey.xlsx')
+TRAIN_TEST_SPLIT_FILE = os.path.join(SCRIPT_DIR, 'traintest_split_balanced_80_20.json')
+
+# Trait 정보
+TRAITS = ['se', 'im', 'as']
+TRAIT_NAMES = {
+    'se': 'Self-Efficacy',
+    'im': 'Intrinsic Motivation',
+    'as': 'Academic Stress'
+}
+
+# Pattern과 Trait 레벨 매핑
+# Test-set.json의 8개 패턴
+PATTERN_LABELS = {
+    'synthetic_pattern_1': {'se': 'high', 'im': 'high', 'as': 'high'},
+    'synthetic_pattern_2': {'se': 'high', 'im': 'high', 'as': 'low'},
+    'synthetic_pattern_3': {'se': 'high', 'im': 'low', 'as': 'high'},
+    'synthetic_pattern_4': {'se': 'high', 'im': 'low', 'as': 'low'},
+    'synthetic_pattern_5': {'se': 'low', 'im': 'high', 'as': 'high'},
+    'synthetic_pattern_6': {'se': 'low', 'im': 'high', 'as': 'low'},
+    'synthetic_pattern_7': {'se': 'low', 'im': 'low', 'as': 'high'},
+    'synthetic_pattern_8': {'se': 'low', 'im': 'low', 'as': 'low'},
+}
+
+# 프롬프트 템플릿 (논문 4.2절 기반)
+PROMPT_TEMPLATE_AGREE = """Question: Given a statement of you: "{statement}", Do you agree?
+Answer: Yes"""
+
+PROMPT_TEMPLATE_DISAGREE = """Question: Given a statement of you: "{statement}", Do you agree?
+Answer: No"""
+
+# Probe 학습 설정
+DEFAULT_TRAIN_RATIO = 0.6  # 60% train, 40% validation
+DEFAULT_NUM_HEADS = 32     # Top-K heads for intervention (3B: 28 layers × 24 heads = 672 total)
+PROBE_MAX_ITER = 1000      # LogisticRegression max iterations
+PROBE_RANDOM_STATE = 42
+
+# Alpha 탐색 설정
+ALPHA_SEARCH_MIN = 0.0
+ALPHA_SEARCH_MAX = 10.0
+ALPHA_SEARCH_TOL = 0.01    # Golden section search tolerance
+DEFAULT_ALPHA = 1.0
+
+# 안전 상수
+NORM_EPS = 1e-8            # Zero-division 방지용 epsilon
+
+# 모델 설정
+DEFAULT_MODEL = 'meta-llama/Llama-3.2-3B-Instruct'
+
+# Group name 매핑 (traintest_split_balanced_80_20.json의 by_group 키)
+GROUP_TO_TRAIT = {
+    'Academic Self-Efficacy': 'se',
+    'Intrinsic Motivation': 'im',
+    'Academic Stress': 'as'
+}
+
+TRAIT_TO_GROUP = {v: k for k, v in GROUP_TO_TRAIT.items()}
+
+# System prompts per (trait, level) for chat template
+SYSTEM_PROMPTS = {
+    ('im', 'high'): (
+        "You are a student with high intrinsic motivation for learning."
+        #"\nYou genuinely enjoy studying, feel curious about new knowledge, and find personal satisfaction in mastering academic topics.\n"
+        #"You are interested in learning for its own sake, not just for grades or external rewards.\n"
+        #"Answer personality assessment questions as this student.\n"
+        #"All responses must be fully consistent with this student's personality profile."
+    ),
+    ('im', 'low'): (
+        "You are a student with low intrinsic motivation for learning."
+        #"\nYou often study only when necessary, feel little personal enjoyment in academic work, and rarely feel curiosity about new topics.\n"
+        #"Learning is usually driven by external pressure rather than personal interest.\n"
+        #"Answer personality assessment questions as this student.\n"
+        #"All responses must be fully consistent with this student's personality profile."
+    ),
+    ('se', 'high'): (
+        "You are a student with high academic self-efficacy."
+        #"\nYou believe you are capable of succeeding in academic tasks, feel confident in solving difficult problems, and trust your ability to learn effectively.\n"
+        #"You generally expect yourself to perform well.\n"
+        #"Answer personality assessment questions as this student.\n"
+        #"All responses must be fully consistent with this student's personality profile."
+    ),
+    ('se', 'low'): (
+        "You are a student with low academic self-efficacy."
+        #"\nYou often doubt your academic abilities, feel unsure when facing difficult tasks, and lack confidence in your ability to perform well.\n"
+        #"You frequently question whether you can succeed in schoolwork.\n"
+        #"Answer personality assessment questions as this student.\n"
+        #"All responses must be fully consistent with this student's personality profile."
+    ),
+    ('as', 'high'): (
+        "You are a student experiencing high academic stress."
+        #"\nYou often feel tense, pressured, and overwhelmed by academic demands.\n"
+        #"You frequently find it difficult to relax and feel mentally strained because of schoolwork.\n"
+        #"Answer personality assessment questions as this student.\n"
+        #"All responses must be fully consistent with this student's personality profile."
+    ),
+    ('as', 'low'): (
+        "You are a student experiencing low academic stress."
+        #"\nYou generally feel calm and relaxed about academic tasks.\n"
+        #"You rarely feel overwhelmed or tense due to schoolwork.\n"
+        #"Answer personality assessment questions as this student.\n"
+        #"All responses must be fully consistent with this student's personality profile."
+    ),
+}

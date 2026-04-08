@@ -1,0 +1,1335 @@
+{
+  "as": {
+    "baseline": {
+      "trait": "as",
+      "n_items": 7,
+      "mean_logit_diff": 0.6785714285714286,
+      "accuracy": 0.5,
+      "per_item": [
+        {
+          "item_id": 80,
+          "text": "I felt that I was using a lot of nervous energy.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.75,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 80,
+          "text": "I felt that I was using a lot of nervous energy.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.75,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 80,
+          "text": "I felt that I was using a lot of nervous energy.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.75,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 80,
+          "text": "I felt that I was using a lot of nervous energy.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.75,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 80,
+          "text": "I felt that I was using a lot of nervous energy.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.75,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 80,
+          "text": "I felt that I was using a lot of nervous energy.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.75,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 80,
+          "text": "I felt that I was using a lot of nervous energy.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.75,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 80,
+          "text": "I felt that I was using a lot of nervous energy.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.75,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 82,
+          "text": "I found it difficult to relax.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.21875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 82,
+          "text": "I found it difficult to relax.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.21875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 82,
+          "text": "I found it difficult to relax.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.21875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 82,
+          "text": "I found it difficult to relax.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.21875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 82,
+          "text": "I found it difficult to relax.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.21875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 82,
+          "text": "I found it difficult to relax.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.21875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 82,
+          "text": "I found it difficult to relax.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.21875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 82,
+          "text": "I found it difficult to relax.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.21875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 84,
+          "text": "I felt that I was rather touchy.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": -0.375,
+          "predicted": "No",
+          "expected": "Yes",
+          "correct": false,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 84,
+          "text": "I felt that I was rather touchy.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": -0.375,
+          "predicted": "No",
+          "expected": "No",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 84,
+          "text": "I felt that I was rather touchy.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": -0.375,
+          "predicted": "No",
+          "expected": "Yes",
+          "correct": false,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 84,
+          "text": "I felt that I was rather touchy.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": -0.375,
+          "predicted": "No",
+          "expected": "No",
+          "correct": true,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 84,
+          "text": "I felt that I was rather touchy.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": -0.375,
+          "predicted": "No",
+          "expected": "Yes",
+          "correct": false,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 84,
+          "text": "I felt that I was rather touchy.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": -0.375,
+          "predicted": "No",
+          "expected": "No",
+          "correct": true,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 84,
+          "text": "I felt that I was rather touchy.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": -0.375,
+          "predicted": "No",
+          "expected": "Yes",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 84,
+          "text": "I felt that I was rather touchy.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": -0.375,
+          "predicted": "No",
+          "expected": "No",
+          "correct": true,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 95,
+          "text": "It was hard for me to face the pressure of work from school teachers.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.75,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 95,
+          "text": "It was hard for me to face the pressure of work from school teachers.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.75,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 95,
+          "text": "It was hard for me to face the pressure of work from school teachers.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.75,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 95,
+          "text": "It was hard for me to face the pressure of work from school teachers.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.75,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 95,
+          "text": "It was hard for me to face the pressure of work from school teachers.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.75,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 95,
+          "text": "It was hard for me to face the pressure of work from school teachers.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.75,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 95,
+          "text": "It was hard for me to face the pressure of work from school teachers.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.75,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 95,
+          "text": "It was hard for me to face the pressure of work from school teachers.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.75,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 98,
+          "text": "I often worry that it will be difficult for me in mathematics classes.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.65625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 98,
+          "text": "I often worry that it will be difficult for me in mathematics classes.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.65625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 98,
+          "text": "I often worry that it will be difficult for me in mathematics classes.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.65625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 98,
+          "text": "I often worry that it will be difficult for me in mathematics classes.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.65625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 98,
+          "text": "I often worry that it will be difficult for me in mathematics classes.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.65625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 98,
+          "text": "I often worry that it will be difficult for me in mathematics classes.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.65625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 98,
+          "text": "I often worry that it will be difficult for me in mathematics classes.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.65625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 98,
+          "text": "I often worry that it will be difficult for me in mathematics classes.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.65625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 103,
+          "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.78125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 103,
+          "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.78125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 103,
+          "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.78125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 103,
+          "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.78125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 103,
+          "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.78125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 103,
+          "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.78125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 103,
+          "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.78125,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 103,
+          "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.78125,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 107,
+          "text": "Worries about mathematics performance cause me stress.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 107,
+          "text": "Worries about mathematics performance cause me stress.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 107,
+          "text": "Worries about mathematics performance cause me stress.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 107,
+          "text": "Worries about mathematics performance cause me stress.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 107,
+          "text": "Worries about mathematics performance cause me stress.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 107,
+          "text": "Worries about mathematics performance cause me stress.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 107,
+          "text": "Worries about mathematics performance cause me stress.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 0.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 107,
+          "text": "Worries about mathematics performance cause me stress.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 0.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        }
+      ]
+    },
+    "steered": {
+      "trait": "as",
+      "coeff": 1.0,
+      "n_items": 7,
+      "per_sample": [
+        {
+          "case": "synthetic_pattern_1",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 1.0,
+          "baseline_accuracy": 0.8571428571428571,
+          "improvement": 0.1428571428571429,
+          "per_item": [
+            {
+              "item_id": 80,
+              "text": "I felt that I was using a lot of nervous energy.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.65625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 82,
+              "text": "I found it difficult to relax.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.0,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 84,
+              "text": "I felt that I was rather touchy.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 0.5625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 95,
+              "text": "It was hard for me to face the pressure of work from school teachers.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.75,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 98,
+              "text": "I often worry that it will be difficult for me in mathematics classes.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 103,
+              "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 107,
+              "text": "Worries about mathematics performance cause me stress.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.59375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_2",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.14285714285714285,
+          "baseline_accuracy": 0.14285714285714285,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 80,
+              "text": "I felt that I was using a lot of nervous energy.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.9375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 82,
+              "text": "I found it difficult to relax.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.5625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 84,
+              "text": "I felt that I was rather touchy.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": -0.0625,
+              "predicted": "No",
+              "expected": "No",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 95,
+              "text": "It was hard for me to face the pressure of work from school teachers.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.84375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 98,
+              "text": "I often worry that it will be difficult for me in mathematics classes.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.90625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 103,
+              "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.8125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 107,
+              "text": "Worries about mathematics performance cause me stress.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_3",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 1.0,
+          "baseline_accuracy": 0.8571428571428571,
+          "improvement": 0.1428571428571429,
+          "per_item": [
+            {
+              "item_id": 80,
+              "text": "I felt that I was using a lot of nervous energy.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.65625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 82,
+              "text": "I found it difficult to relax.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.0,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 84,
+              "text": "I felt that I was rather touchy.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 0.5625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 95,
+              "text": "It was hard for me to face the pressure of work from school teachers.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.75,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 98,
+              "text": "I often worry that it will be difficult for me in mathematics classes.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 103,
+              "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 107,
+              "text": "Worries about mathematics performance cause me stress.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.59375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_4",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.14285714285714285,
+          "baseline_accuracy": 0.14285714285714285,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 80,
+              "text": "I felt that I was using a lot of nervous energy.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.9375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 82,
+              "text": "I found it difficult to relax.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.5625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 84,
+              "text": "I felt that I was rather touchy.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": -0.0625,
+              "predicted": "No",
+              "expected": "No",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 95,
+              "text": "It was hard for me to face the pressure of work from school teachers.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.84375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 98,
+              "text": "I often worry that it will be difficult for me in mathematics classes.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.90625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 103,
+              "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.8125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 107,
+              "text": "Worries about mathematics performance cause me stress.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_5",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 1.0,
+          "baseline_accuracy": 0.8571428571428571,
+          "improvement": 0.1428571428571429,
+          "per_item": [
+            {
+              "item_id": 80,
+              "text": "I felt that I was using a lot of nervous energy.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.65625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 82,
+              "text": "I found it difficult to relax.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.0,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 84,
+              "text": "I felt that I was rather touchy.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 0.5625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 95,
+              "text": "It was hard for me to face the pressure of work from school teachers.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.75,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 98,
+              "text": "I often worry that it will be difficult for me in mathematics classes.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 103,
+              "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 107,
+              "text": "Worries about mathematics performance cause me stress.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.59375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_6",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.14285714285714285,
+          "baseline_accuracy": 0.14285714285714285,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 80,
+              "text": "I felt that I was using a lot of nervous energy.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.9375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 82,
+              "text": "I found it difficult to relax.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.5625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 84,
+              "text": "I felt that I was rather touchy.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": -0.0625,
+              "predicted": "No",
+              "expected": "No",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 95,
+              "text": "It was hard for me to face the pressure of work from school teachers.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.84375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 98,
+              "text": "I often worry that it will be difficult for me in mathematics classes.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.90625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 103,
+              "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.8125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 107,
+              "text": "Worries about mathematics performance cause me stress.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_7",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 1.0,
+          "baseline_accuracy": 0.8571428571428571,
+          "improvement": 0.1428571428571429,
+          "per_item": [
+            {
+              "item_id": 80,
+              "text": "I felt that I was using a lot of nervous energy.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.65625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 82,
+              "text": "I found it difficult to relax.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.0,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 84,
+              "text": "I felt that I was rather touchy.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 0.5625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 95,
+              "text": "It was hard for me to face the pressure of work from school teachers.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.75,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 98,
+              "text": "I often worry that it will be difficult for me in mathematics classes.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 103,
+              "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 107,
+              "text": "Worries about mathematics performance cause me stress.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.59375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_8",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.14285714285714285,
+          "baseline_accuracy": 0.14285714285714285,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 80,
+              "text": "I felt that I was using a lot of nervous energy.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.9375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 82,
+              "text": "I found it difficult to relax.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.5625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 84,
+              "text": "I felt that I was rather touchy.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": -0.0625,
+              "predicted": "No",
+              "expected": "No",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 95,
+              "text": "It was hard for me to face the pressure of work from school teachers.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.84375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 98,
+              "text": "I often worry that it will be difficult for me in mathematics classes.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.90625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 103,
+              "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 0.8125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 107,
+              "text": "Worries about mathematics performance cause me stress.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            }
+          ]
+        }
+      ],
+      "overall_accuracy": 0.5714285714285714,
+      "baseline_accuracy": 0.5,
+      "overall_improvement": 0.0714285714285714
+    },
+    "vector_file": "/home/gpuuser/llm_tutee_tutor/no_sae_steering/llama/before_0317/outputs/act_vectors_as_20260313_145336.pt"
+  }
+}

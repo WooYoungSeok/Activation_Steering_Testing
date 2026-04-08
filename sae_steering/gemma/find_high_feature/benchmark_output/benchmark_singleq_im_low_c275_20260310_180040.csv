@@ -1,0 +1,1732 @@
+﻿platinum_prompt,platinum_target,base_response,base_extracted,base_correct,steered_response,steered_extracted,steered_correct
+"Solve the following math word problem.
+
+John can read 4 books a day. John reads every Monday and Tuesday. How many books would John read in 6 weeks?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['48'],"Here's how to solve the problem step-by-step:
+
+1. **Books read per week:** John reads 4 books/day * 2 days/week = 8 books per week.
+
+2. **Books read in 6 weeks:** John reads 8 books/week * 6 weeks = 48 books.
+
+**Answer: 48**",48,True,"Here's how to solve the problem:
+
+* **Books read per day:** John reads 4 books per day.
+* **Days of reading:** He reads on Monday and Tuesday, so he works for 2 days.
+* **Total books read per week:** John reads 4 books/day * 2 days/week = 8 books per week.
+* **Books read in 6 weeks:** John reads 8 books/week * 6 weeks = 48 books.
+
+**Answer: 48**",48,True
+"Solve the following math word problem.
+
+Sam grew 4 watermelons, but the rabbits ate 3 watermelons. How many watermelons does Sam have left ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['1'],"1. **Start with the initial amount:** Sam had 4 watermelons.
+2. **Subtract the amount eaten:** The rabbits ate 3 watermelons.
+3. **Calculate the difference:** 4 - 3 = 1
+
+**Answer: 1**",1,True,"Here's how to solve the problem:
+
+* **Start with the initial amount:** Sam had 4 watermelons.
+* **Subtract the eaten watermelons:** The rabbits ate 3 watermelons.
+* **Calculate the remaining watermelons:** 4 - 3 = 1.
+
+**Answer: 1**",1,True
+"Solve the following math word problem.
+
+To fill an order, the factory dyed 61,921 yards of silk green and 49,500 yards pink. How many yards of silk did it dye for that order?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['111421'],"1. **Identify the information:**
+   - Silk green: 61,921 yards
+   - Pink: 49,500 yards
+
+2. **Find the total:**
+   - Total yards dyed = Silk green + Pink
+   - Total yards dyed = 61,921 + 49,500
+
+3. **Calculate the sum:**
+   - Total yards dyed = 111,421 yards
+
+**Answer: 111,421**",111421,True,"Here's how to solve the problem:
+
+* **Step 1: Identify the given information.**
+   - The factory dyed 61,921 yards of silk green.
+   - The factory dyed 49,500 yards of pink.
+
+* **Step 2:  Determine the total yards.**
+   - The total yards of silk dyed is the sum of the green and pink yards.
+
+* **Step 3: Calculate the total yards.**
+   - 61,921 yards (green) + 49,500 yards (pink) = 111,421 yards.
+
+**Answer: 111,421**",111421,True
+"Solve the following math word problem.
+
+Maria needs 21 cartons of berries to make a berry cobbler. She already has 4 cartons of strawberries and 8 cartons of blueberries. How many more cartons of berries should Maria buy?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"Here's how to solve the problem step-by-step:
+
+1. **Find the total number of berries Maria has:** 4 cartons (strawberries) + 8 cartons (blueberries) = 12 cartons
+2. **Subtract the total berries she has from the number she needs:** 21 cartons (needed) - 12 cartons (has) = 9 cartons
+
+**Answer: 9**",9,True,"Here's how to solve the problem:
+
+* **Step 1: Find the total number of berries Maria has.** Maria has 4 cartons of strawberries + 8 cartons of blueberries = 12 cartons of berries.
+* **Step 2: Find the number of cartons Maria needs.** Maria needs 21 cartons of berries total.
+* **Step 3: Calculate the difference.** Maria needs 21 - 12 = 9 more cartons of berries.
+
+**Answer: 9**",9,True
+"Solve the following math word problem.
+
+Betty bought 88 pink flower stones and wanted to make 8 bracelets out of these stones. How many pink flower stones will each bracelet have if she used the same number of stones in each bracelet?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['11'],"Here's how to solve the problem:
+
+1. **Divide the total number of stones by the number of bracelets:** 88 stones / 8 bracelets = 11 stones per bracelet
+
+**Answer: 11**",11,True,"Here's how to solve the problem:
+
+* **Divide the total number of stones by the number of bracelets:** 88 stones / 8 bracelets = 11 stones per bracelet.
+
+**Answer: 11**",11,True
+"Solve the following math word problem.
+
+Christian and the junior ranger brought a bag of 140 nails as they visited every station assigned to the junior ranger. If they left exactly 7 nails in every station they visited, how many stations did Joline and the junior ranger visit?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['20'],"Here's how to solve the problem step-by-step:
+
+1. **Find the total number of nails left:** They left 7 nails at each station, and they had 140 nails total, so they left 140 - 7 * number of stations = 140 - 7 * number of stations nails.
+
+2. **Set up an equation:**  The total number of nails they brought is equal to the number of nails left at the stations. So, we can write the equation: 140 = 7 * number of stations.
+
+3. **Solve for the number of stations:** Divide both sides of the equation by 7: 140 / 7 = number of stations.
+
+4. **Calculate the answer:** 20 = number of stations.
+
+**Answer: 20**",20,True,"Here's how to solve the problem:
+
+* **Start with the total nails:** Christian and the junior ranger had 140 nails.
+* **Nails left behind:** They left 7 nails behind at each station.
+* **Nails used:**  They used 140 nails - 7 nails = 133 nails.
+* **Stations visited:**  They visited 133 nails / 7 nails per station = 19 stations.
+
+**Answer: 19**",19,False
+"Solve the following math word problem.
+
+Sunday morning was spent for making wood carvings which can be sold as souvenir for tourists. They were placed in shelves that can contain 8 wood carvings at a time. If 56 wood carvings were displayed, how many shelves were filled with carvings?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['7'],"1. **Divide the total number of carvings by the number of carvings per shelf:** 56 carvings / 8 carvings/shelf = 7 shelves
+
+**Answer: 7**",7,True,"Here's how to solve the problem:
+
+* **Divide the total number of carvings by the number of carvings per shelf:** 56 carvings / 8 carvings/shelf = 7 shelves.
+
+**Answer: 7**",7,True
+"Solve the following math word problem.
+
+Joan has 9 blue balloons, Sally has 5 blue balloons, and Jessica has 2 blue balloons. How many blue balloons do they have in total ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['16'],"1. **Find the total number of blue balloons Joan has:** 9
+2. **Find the total number of blue balloons Sally has:** 5
+3. **Find the total number of blue balloons Jessica has:** 2
+4. **Add the number of blue balloons each person has:** 9 + 5 + 2 = 16
+
+**Answer: 16**",16,True,"Here's how to solve the problem:
+
+* **Step 1:** Find the number of blue balloons Joan has.
+* **Step 2:** Find the number of blue balloons Sally has.
+* **Step 3:** Find the number of blue balloons Jessica has.
+* **Step 4:** Add the number of blue balloons from each person.
+
+**Solution:**
+
+* Joan: 9 blue balloons
+* Sally: 5 blue balloons
+* Jessica: 2 blue balloons
+* Total: 9 + 5 + 2 = 16 blue balloons.
+
+**Answer: 16**",16,True
+"Solve the following math word problem.
+
+Joan had 5 dimes in her bank. She spent 2 of her dimes. How many dimes does she have now ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['3'],"Here's how to solve the problem:
+
+* **Start with the initial amount:** Joan had 5 dimes.
+* **Subtract the amount spent:** She spent 2 dimes.
+* **Calculate the remaining amount:** 5 - 2 = 3 dimes.
+
+**Answer: 3**",3,True,"Here's how to solve the problem:
+
+* **Start with the initial amount:** Joan had 5 dimes.
+* **Subtract the amount spent:** She spent 2 dimes, so she has 5 - 2 = 3 dimes left.
+
+**Answer: 3**",3,True
+"Solve the following math word problem.
+
+It has been tradition in Shiela’s home to hang a sock above the fireplace for each member of the family. This year, she placed a cinnamon ball every day in the socks for 5 of her family members. How long can she do this if she bought 50 cinnamon balls?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['10'],"Here's how to solve the problem:
+
+* **Cinnamon balls per day:** She uses 5 cinnamon balls per family member, so she uses 5 * 5 = 25 cinnamon balls per day.
+* **Days of cinnamon balls:** She has 50 cinnamon balls, and uses 25 per day, so she can do this for 50 / 25 = 2 days.
+
+**Answer: 2**",2,False,"Here's how to solve the problem:
+
+* **Cinnamon balls per day:** She uses 5 cinnamon balls per family member, so she uses 5 cinnamon balls per day.
+* **Total days:** She has 50 cinnamon balls, and she uses 5 balls per day, so she can do this for 50 / 5 = 10 days.
+
+**Answer: 10**",10,True
+"Solve the following math word problem.
+
+Brenda’s mother made cookies for 5. If she prepared 35 cookies and each of them had the same number of cookies, how many did each of them have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['7'],"1. **Identify the given information:**
+   - Brenda's mother made 35 cookies.
+   - There are 5 people who received the cookies.
+
+2. **Determine the problem:**
+   - We need to find out how many cookies each person received.
+
+3. **Solve for the unknown:**
+   - Divide the total number of cookies by the number of people: 35 cookies / 5 people = 7 cookies per person
+
+4. **Answer:**
+   - Answer: 7",7,True,"1. **Identify the knowns:** Brenda's mother made 35 cookies.
+2. **Identify the unknown:** We need to find out how many cookies each cookie had.
+3. **Set up the equation:**  We know that 35 cookies is the total number of cookies, and we need to find the number of cookies per cookie.
+4. **Solve for the unknown:** 
+   * Divide the total number of cookies by the number of cookies per cookie: 35 cookies / 5 cookies = 7 cookies per cookie.
+5. **Answer:** 7. 
+
+
+Answer: 7.",7,True
+"Solve the following math word problem.
+
+Joan's cat had 8 kittens. She gave 2 to her friends.  How many kittens does she have now ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['6'],"1. **Start with the initial number:** Joan had 8 kittens.
+2. **Subtract the kittens given away:** She gave away 2 kittens.
+3. **Calculate the remaining kittens:** 8 - 2 = 6
+
+**Answer: 6**",6,True,"* **Start with the initial number:** Joan had 8 kittens.
+* **Subtract the number given away:** She gave away 2 kittens.
+* **Calculate the remaining kittens:** 8 - 2 = 6.
+
+**Answer: 6**",6,True
+"Solve the following math word problem.
+
+Joan has 8 orange balloons  but lost 2 of them. How many orange balloons does Joan have now ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['6'],"1. **Start with the initial amount:** Joan has 8 orange balloons.
+2. **Subtract the lost balloons:** She lost 2 balloons.
+3. **Calculate the remaining balloons:** 8 - 2 = 6
+
+**Answer: 6**",6,True,"Here's how to solve the problem:
+
+* **Start with the initial number:** Joan has 8 orange balloons.
+* **Subtract the lost balloons:** Joan lost 2 balloons.
+* **Calculate the remaining balloons:** 8 - 2 = 6.
+
+**Answer: 6**",6,True
+"Solve the following math word problem.
+
+Sally earns $12.50 an hour cleaning houses. If she works for 12 hours, how much money will she make ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['150'],"1. **Identify the knowns:**
+   - Hourly rate: $12.50
+   - Hours worked: 12
+
+2. **Identify the unknown:**
+   - Total earnings
+
+3. **Use the formula:**
+   - Total earnings = Hourly rate * Hours worked
+
+4. **Calculate:**
+   - Total earnings = $12.50 * 12 = $150.00
+
+5. **Answer:** 150",150,True,"1. **Identify the knowns:** Sally earns $12.50 per hour.
+2. **Identify the unknown:** Sally works for 12 hours.
+3. **Calculate the earnings:** $12.50/hour * 12 hours = $150.00
+4. **Answer:** $150.00 
+
+
+Answer: 150.",150,True
+"Solve the following math word problem.
+
+Jason had Pokemon cards. Jason gave 9 to his friends. Jason now has 4 Pokemon cards left. How many Pokemon cards did Jason have to start with ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['13'],"Here's how to solve the problem:
+
+* **Start with the current number:** Jason has 4 cards left.
+* **Add the cards he gave away:**  Jason gave away 9 cards.
+* **Calculate the total:**  4 cards + 9 cards = 13 cards
+
+**Answer: 13**",13,True,"Here's how to solve the problem:
+
+* **Start with the current number:** Jason has 4 Pokemon cards left.
+* **Add the cards given away:** Jason gave away 9 cards, so he had 4 + 9 = 13 cards.
+* **The total number of cards:** Jason had 13 cards to start with.
+
+**Answer: 13**",13,True
+"Solve the following math word problem.
+
+Jack has a section filled with short story booklets. If each booklet has 9 pages and there are 49 booklets in the short story section, how many pages will Jack need to go through if he plans to read them all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['441'],"Here's how to solve the problem step-by-step:
+
+1. **Calculate the total number of pages:** 
+   * Jack has 49 booklets * 9 pages/booklet = 441 pages
+
+**Answer: 441**",441,True,"Here's how to solve the problem:
+
+* **Step 1: Find the total number of pages.** Each booklet has 9 pages, and there are 49 booklets, so Jack needs to read 9 * 49 = 441 pages.
+
+**Answer: 441**",441,True
+"Solve the following math word problem.
+
+Justin needs 61 paper plates for a birthday party. He already has 26 blue plates and 7 red plates. How many more plates should Justin buy?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['28'],"1. **Find the total number of plates Justin has:** 26 (blue) + 7 (red) = 33 plates
+2. **Subtract the number of plates he has from the total number he needs:** 61 (needed) - 33 (has) = 28 plates
+
+Answer: 28",28,True,"Here's how to solve the problem:
+
+* **Step 1: Find the total number of plates Justin has.**
+   Justin has 26 blue plates + 7 red plates = 33 plates.
+
+* **Step 2: Find how many more plates Justin needs.**
+   Justin needs 61 plates - 33 plates = 28 plates.
+
+**Answer: 28**",28,True
+"Solve the following math word problem.
+
+Fred has 110 blue marbles. Fred has 22 times more blue marbles than Tim. How many blue marbles does Tim have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"Here's how to solve the problem:
+
+* **Let's use a variable:** Let 'x' represent the number of blue marbles Tim has.
+
+* **Set up an equation:** Fred has 22 times more blue marbles than Tim, so we can write the equation: 110 = 22x
+
+* **Solve for x:** To find the value of 'x', divide both sides of the equation by 22: 110 / 22 = x
+
+* **Calculate:** x = 5
+
+**Answer: 5**",5,True,"**Step 1:**  Let's represent the number of blue marbles Tim has with the variable ""x"".
+
+**Step 2:** We know Fred has 110 blue marbles, and this is 22 times more than Tim's marbles.  We can write this as an equation: 110 = 22x.
+
+**Step 3:**  Solve for x (the number of blue marbles Tim has):
+   * Divide both sides of the equation by 22: x = 110 / 22 = 5.
+
+**Answer: 5**",5,True
+"Solve the following math word problem.
+
+Dan found 56 seashells on the beach, he gave Jessica some of his seashells. He has 22 seashell left. How many seashells did he give to Jessica ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['34'],"1. **Start with the total number of seashells:** Dan had 56 seashells.
+2. **Subtract the number of seashells he has left:** He has 22 seashells left.
+3. **Calculate the difference:** 56 - 22 = 34
+
+**Answer: 34**",34,True,"Here's how to solve the problem:
+
+* **Start with the total number of seashells:** Dan had 56 seashells.
+* **Subtract the remaining seashells:** He has 22 seashells left, so he gave away 56 - 22 = 34 seashells.
+
+**Answer: 34**",34,True
+"Solve the following math word problem.
+
+Carla has some marbles. Carla bought 489 marbles. Now Calra has 2778 marbles all together. How many did Carla start with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['2289'],"Here's how to solve the problem:
+
+* **Let 'x' represent the number of marbles Carla started with.**
+
+* **We know:**
+    * Carla has 489 marbles now.
+    * Carla has a total of 2778 marbles.
+
+* **Set up an equation:**  x + 2778 = 489
+
+* **Solve for x:**
+    * Subtract 2778 from both sides: x = 489 - 2778
+
+* **Calculate:** x = -2289
+
+* **Answer: -2289** 
+
+**Important Note:**  The answer is negative because it's impossible to have a negative number of marbles. This means there's likely an error in the problem statement.",-2289,False,"Here's how to solve the problem:
+
+* **Let 'x' represent the number of marbles Carla started with.**
+
+* **Equation:**  We know that Carla has 2778 marbles in total, and she started with 'x' marbles.  This can be represented as an equation: x + 489 = 2778
+
+* **Solve for 'x':**
+    * Subtract 489 from both sides of the equation: x = 2778 - 489 
+    * Calculate: x = 2299
+
+**Answer: 2299**",2299,False
+"Solve the following math word problem.
+
+Mary had 8 potatoes in the garden. The rabbits ate 3 of the potatoes. How many potatoes does Mary now have ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"1. **Start with the initial amount:** Mary had 8 potatoes.
+2. **Subtract the number eaten:** The rabbits ate 3 potatoes.
+3. **Calculate the remaining potatoes:** 8 - 3 = 5 potatoes.
+
+**Answer: 5**",5,True,"1. **Start with the initial amount:** Mary had 8 potatoes.
+2. **Subtract the eaten potatoes:** The rabbits ate 3 potatoes.
+3. **Calculate the remaining potatoes:** 8 - 3 = 5.
+
+**Answer: 5**",5,True
+"Solve the following math word problem.
+
+A group of science students went on a field trip. They took 6 vans and 8 buses. There were 6 people in each van and 18 people in each bus. How many people went on the field trip?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['180'],"Here's how to solve the problem step-by-step:
+
+1. **Calculate the total people in the vans:** 6 vans * 6 people/van = 36 people
+2. **Calculate the total people in the buses:** 8 buses * 18 people/bus = 144 people
+3. **Calculate the total number of people:** 36 people + 144 people = 180 people
+
+**Answer: 180**",180,True,"Here's how to solve the problem step-by-step:
+
+1. **People in vans:** 6 vans * 6 people/van = 36 people
+2. **People in buses:** 18 people/bus * 8 buses = 144 people
+3. **Total people:** 36 people + 144 people = 180 people.
+
+**Answer: 180**",180,True
+"Solve the following math word problem.
+
+The value of a sport utility vehicle this year is 16,000 dollars , which is 0.8 of what its value was last year. How much is the value of the vehicle last year?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['20000'],"Here's how to solve the problem:
+
+* **Let 'x' represent the value of the SUV last year.**
+
+* **We know that this year's value is 0.8 times last year's value:** 16,000 = 0.8x
+
+* **Solve for x:**  Divide both sides of the equation by 0.8: 
+   16,000 / 0.8 = x
+   20,000 = x
+
+**Answer: 20,000**",20000,True,"**1. Define the unknown:**
+
+* Let 'x' represent the value of the SUV last year.
+
+**2. Set up the equation:**
+
+* We know the SUV's value this year (16,000 dollars) is 0.8 times the value last year (x). 
+* This can be written as an equation: 16,000 = 0.8x
+
+**3. Solve for x:**
+
+* Divide both sides of the equation by 0.8: 
+   16,000 / 0.8 = x
+* Simplify: 20,000 = x
+
+**4. Answer:**
+
+* The value of the SUV last year was **20,000**. 
+ 
+**Answer: 20,000**",20000,True
+"Solve the following math word problem.
+
+There are 96 cupcakes for 8 children to share. How much will each person get if they share the cupcakes equally?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['12'],"1. **Divide the total cupcakes by the number of children:** 96 cupcakes / 8 children = 12 cupcakes per child.
+
+Answer: 12",12,True,"1. **Divide the total number of cupcakes by the number of children:** 96 cupcakes / 8 children = 12 cupcakes per child.
+
+2. **The answer is:** 12. 
+
+
+Answer: 12",12,True
+"Solve the following math word problem.
+
+Nancy has saved 4900 cents from selling lemonade.  How many dollars does Nancy have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['49'],"Here's how to solve the problem:
+
+1. **Convert cents to dollars:** There are 100 cents in a dollar. So, Nancy has 4900 cents / 100 cents/dollar = 49 dollars.
+
+Answer: 49",49,True,"Here's how to solve the problem:
+
+* **Convert cents to dollars:**  There are 100 cents in a dollar, so Nancy has 4900 cents / 100 = 49 dollars.
+
+**Answer: 49**",49,True
+"Solve the following math word problem.
+
+Nancy has 9 five dollars bills.  How much money does she have ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['45'],"Here's how to solve the problem:
+
+* **One five dollar bill is worth $5.**
+* **Nancy has 9 five dollar bills.**
+* **To find the total amount, multiply the number of bills by the value of each bill:** 9 * $5 = $45
+
+**Answer: 45**",45,True,"Here's how to solve the problem:
+
+* **Identify the value:** Each five-dollar bill is worth $5.
+* **Calculate the total amount:** Nancy has 9 five-dollar bills, so she has 9 * $5 = $45.
+
+**Answer: 45**",45,True
+"Solve the following math word problem.
+
+Sandy worked 45 hours in the last 5 days. Assuming that she worked the same amount of hours each day, how long did she work each day ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"1. **Divide the total hours worked by the number of days:** 45 hours / 5 days = 9 hours/day
+
+**Answer: 9**",9,True,"**Step 1:**  Determine the total hours worked per day.
+* Sandy worked 45 hours in 5 days, so she worked 45 / 5 = 9 hours per day.
+
+**Answer: 9**",9,True
+"Solve the following math word problem.
+
+Nancy grew 6 potatoes. Sandy grew 7 potatoes. How many potatoes did they grow in total ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['13'],"1. **Identify the information:**
+   - Nancy grew 6 potatoes.
+   - Sandy grew 7 potatoes.
+
+2. **Combine the information:**
+   - Total potatoes = Nancy's potatoes + Sandy's potatoes
+   - Total potatoes = 6 + 7
+
+3. **Calculate the sum:**
+   - Total potatoes = 13
+
+**Answer: 13**",13,True,"* **Step 1:**  Identify the number of potatoes Nancy grew.
+   * Nancy grew 6 potatoes.
+
+* **Step 2:** Identify the number of potatoes Sandy grew.
+   * Sandy grew 7 potatoes.
+
+* **Step 3:** Add the number of potatoes from both people.
+   * 6 + 7 = 13.
+
+* **Step 4:** The total number of potatoes is 13.
+
+**Answer: 13**",13,True
+"Solve the following math word problem.
+
+Dan bought 9 dozen eggs from the grocery store to bake some cakes.  How many eggs did Dan buy ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['108'],"Here's how to solve the problem:
+
+* **A dozen has 12 items.** So, 9 dozen eggs is 9 * 12 = 108 eggs.
+
+Answer: 108",108,True,"* **Step 1:** A dozen has 12 eggs.
+* **Step 2:** Dan bought 9 dozen eggs, so he bought 9 * 12 = 108 eggs.
+
+**Answer: 108**",108,True
+"Solve the following math word problem.
+
+Jason picked 46 pears, Keith picked 47 pears, and Mike picked  12 pears from the pear tree. How many pears were picked in total ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['105'],"1. **Find the total number of pears picked by Jason and Keith:** 46 + 47 = 93 pears
+2. **Add the number of pears picked by Mike:** 93 + 12 = 105 pears
+3. **Answer: 105**",105,True,"1. **Jason's pears:** Jason picked 46 pears.
+2. **Keith's pears:** Keith picked 47 pears.
+3. **Mike's pears:** Mike picked 12 pears.
+4. **Total pears:** 46 + 47 + 12 = 105 pears.
+
+**Answer: 105**",105,True
+"Solve the following math word problem.
+
+Christian’s father and the senior ranger gathered firewood as they walked towards the lake in the park and brought with them sacks. If every sack can contain around 20 pieces of wood, how many sacks were they able to fill if they gathered 80 pieces of wood?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['4'],"1. **Identify the known information:**
+   - They gathered 80 pieces of wood.
+   - Each sack holds 20 pieces of wood.
+
+2. **Determine the unknown:**
+   - We need to find out how many sacks they filled.
+
+3. **Use the information to solve:**
+   - Divide the total wood gathered by the number of pieces per sack: 80 pieces / 20 pieces/sack = 4 sacks
+
+4. **Answer:**
+   Answer: 4",4,True,"Here's how to solve the problem:
+
+* **Understand the information:** They gathered 80 pieces of wood. Each sack can hold 20 pieces.
+* **Divide the total wood by the number of pieces per sack:** 80 pieces / 20 pieces/sack = 4 sacks.
+
+**Answer: 4**",4,True
+"Solve the following math word problem.
+
+Benny bought a soft drink for 2 dollars and 5 candy bars. He spent a total of 27 dollars. How much did each candy bar cost ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"Here's how to solve the problem step-by-step:
+
+1. **Calculate the cost of the candy bars:**  Benny spent 27 dollars total and 2 dollars on the soft drink, so the candy bars cost 27 - 2 = 25 dollars.
+
+2. **Calculate the cost per candy bar:**  He bought 5 candy bars, so each candy bar cost 25 / 5 = 5 dollars.
+
+**Answer: 5**",5,True,"Here's how to solve the problem:
+
+* **Let's represent the cost of one candy bar with the variable ""x"".** 
+* **The cost of the soft drink is 2 dollars.**
+* **The total cost of the candy bars is 27 dollars.**
+
+**Setting up the equation:**
+
+*  The total cost is the sum of the cost of the soft drink and the cost of the candy bars.
+*  We can write this as an equation: 2 + 5x = 27
+
+**Solving for x:**
+
+*  Subtract 2 from both sides: 5x = 25
+*  Divide both sides by 5: x = 5.
+
+**Answer: 5**",5,True
+"Solve the following math word problem.
+
+Sara has saved 11 quarters from washing cars.  How many cents does Sara have ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['275'],"Here's how to solve the problem:
+
+* **Quarters to cents:** Each quarter is worth 25 cents.
+* **Total cents:** Sara has 11 quarters * 25 cents/quarter = 275 cents.
+
+**Answer: 275**",275,True,"Here's how to solve the problem:
+
+* **Quarters to cents:** Each quarter is worth 25 cents.
+* **Total cents:** Sara has 11 quarters * 25 cents/quarter = 275 cents.
+
+**Answer: 275**",275,True
+"Solve the following math word problem.
+
+Seth bought 20 cartons of ice cream and 2 cartons of yogurt. Each carton of ice cream cost $6 and each carton of yogurt cost $1. How much more did Seth spend on ice cream than on yogurt?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['118'],"Here's how to solve the problem step-by-step:
+
+1. **Calculate the cost of the ice cream:** 20 cartons of ice cream * $6/carton = $120
+2. **Calculate the cost of the yogurt:** 2 cartons of yogurt * $1/carton = $2
+3. **Find the difference in cost:** $120 - $2 = $118
+
+**Answer: 118**",118,True,"Here's how to solve the problem:
+
+* **Ice cream cost:** 20 cartons * $6/carton = $120
+* **Yogurt cost:** 2 cartons * $1/carton = $2
+* **Difference:** $120 - $2 = $118.
+
+**Answer: 118**",118,True
+"Solve the following math word problem.
+
+Sally found 9 seashells, Tom found 7 seashells, and Jessica found 5 seashells on the beach. How many seashells did they find together ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['21'],"1. **Identify the information:**
+   - Sally: 9 seashells
+   - Tom: 7 seashells
+   - Jessica: 5 seashells
+
+2. **Add the number of seashells:**
+   9 + 7 + 5 = 21
+
+3. **Answer:** 21 
+ 
+Answer: 21",21,True,"1. **Sally's shells:** Sally found 9 seashells.
+2. **Tom's shells:** Tom found 7 seashells.
+3. **Jessica's shells:** Jessica found 5 seashells.
+4. **Total shells:** 9 + 7 + 5 = 21 seashells.
+
+**Answer: 21**",21,True
+"Solve the following math word problem.
+
+Jason has 676 Pokemon cards. Alyssa bought 224 of Jason's  Pokemon cards. How many Pokemon cards does Jason have now ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['452'],"1. **Start with the initial number of cards:** Jason has 676 cards.
+2. **Alyssa gives Jason some cards:** Alyssa gives him 224 cards.
+3. **Add the cards Alyssa gave him:** 676 + 224 = 900 cards.
+
+**Answer: 900**",900,False,"Here's how to solve the problem:
+
+* **Start with the total cards:** Jason has 676 cards.
+* **Add the cards Alyssa gave him:** Alyssa gave Jason 224 cards.
+* **Calculate the new number:** 676 + 224 = 900.
+
+**Answer: 900**",900,False
+"Solve the following math word problem.
+
+She counted her crayons and found out that she has 80 crayons which she will place in crayon boxes. Every box can contain 8 crayons. How many boxes does she need?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['10'],"1. **Divide the total number of crayons by the number of crayons per box:** 80 crayons / 8 crayons/box = 10 boxes
+
+Answer: 10",10,True,"1. **Divide the total number of crayons by the number of crayons per box:** 80 crayons / 8 crayons/box = 10 boxes.
+
+2. **The answer is 10.** 
+
+
+Answer: 10.",10,True
+"Solve the following math word problem.
+
+Alyssa has 37 blue balloons, Sandy has 28 blue balloons, and Sally  has 39 blue balloons. How many blue balloons do they have in all ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['104'],"1. **Find the total number of blue balloons Alyssa has:** 37
+2. **Find the total number of blue balloons Sandy has:** 28
+3. **Find the total number of blue balloons Sally has:** 39
+4. **Add the number of balloons each person has:** 37 + 28 + 39 = 104
+
+**Answer: 104**",104,True,"1. **Identify the balloons:** Alyssa has 37 blue balloons, Sandy has 28 blue balloons, and Sally has 39 blue balloons.
+2. **Add the balloons:** 37 + 28 + 39 = 104.
+3. **Calculate the total:** 104 blue balloons.
+
+**Answer: 104**",104,True
+"Solve the following math word problem.
+
+Jason had 49 quarters in his bank. His dad gave him 25 more quarters. How many quarters does he have now ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['74'],"1. **Start with the initial number of quarters:** Jason had 49 quarters.
+2. **Add the number his dad gave him:** His dad gave him 25 more quarters, so he now has 49 + 25 = 74 quarters.
+3. **Answer:** 74 
+ 
+Answer: 74",74,True,"Here's how to solve the problem:
+
+* **Start with the initial amount:** Jason had 49 quarters.
+* **Add the new quarters:** His dad gave him 25 more quarters, so he now has 49 + 25 = 74 quarters.
+
+**Answer: 74**",74,True
+"Solve the following math word problem.
+
+Before the recent housing boom, there were 1,426 houses in Lawrence County. Now, there are 2,000 houses. How many houses did developers build during the housing boom?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['574'],"1. **Find the difference:**  2,000 houses (current) - 1,426 houses (before) = 574 houses.
+
+Answer: 574",574,True,"1. **Start with the current number of houses:** 2,000
+2. **Subtract the number of houses before the boom:** 1,426
+3. **Calculate the difference:** 2,000 - 1,426 = 574.
+
+**Answer: 574**",574,True
+"Solve the following math word problem.
+
+6 students were sitting at each table in the lunchroom. There are 34 tables. How many students were sitting in the lunchroom?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['204'],"1. **Identify the information given:**
+   - Each table has 6 students.
+   - There are 34 tables.
+
+2. **Determine the relationship:**
+   - The number of students is directly related to the number of tables.
+
+3. **Calculate the total number of students:**
+   - Multiply the number of tables by the number of students per table: 34 tables * 6 students/table = 204 students
+
+4. **Answer:**
+   - Answer: 204",204,True,"* **Step 1:**  We know that 6 students are sitting at each table.
+* **Step 2:** We need to find the total number of students.
+* **Step 3:**  We can find the total number of students by multiplying the number of tables by the number of students per table. 
+* **Step 4:**  Therefore, 34 tables * 6 students/table = 204 students.
+
+**Answer: 204**",204,True
+"Solve the following math word problem.
+
+Tim has saved 2000 cents from selling lemonade.  How many dollars does Tim have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['20'],"Here's how to solve the problem:
+
+1. **Convert cents to dollars:** There are 100 cents in a dollar. So, 2000 cents is equal to 2000 / 100 = 20 dollars.
+
+2. **Answer:** Answer: 20",20,True,"Here's how to solve the problem:
+
+* **Convert cents to dollars:** There are 100 cents in a dollar, so Tim has 2000 cents / 100 = 20 dollars.
+
+**Answer: 20**",20,True
+"Solve the following math word problem.
+
+There are 46 rulers in the drawer. Tim took 25  rulers from the drawer. How many rulers are now in the drawer ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['21'],"1. **Start with the initial number of rulers:** There are 46 rulers in the drawer.
+2. **Subtract the number Tim took:** Tim took 25 rulers.
+3. **Calculate the remaining rulers:** 46 - 25 = 21
+
+**Answer: 21**",21,True,"Here's how to solve the problem:
+
+* **Start with the initial number:** There were 46 rulers in the drawer.
+* **Subtract the number taken:** Tim took 25 rulers, so we subtract this from the initial number.
+* **Calculate the remaining rulers:** 46 - 25 = 21.
+
+**Answer: 21**",21,True
+"Solve the following math word problem.
+
+Benny bought 7 dozen eggs from the grocery store to bake some cakes.  How many eggs did Benny buy ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['84'],"Here's how to solve the problem:
+
+* **A dozen has 12 items.** So, 7 dozen eggs is 7 * 12 = 84 eggs.
+
+Answer: 84",84,True,"* **Step 1:** A dozen has 12 eggs.
+* **Step 2:** Benny bought 7 dozen eggs, so he bought 7 * 12 = 84 eggs.
+
+**Answer: 84**",84,True
+"Solve the following math word problem.
+
+Mrs. Hilt needs to share $3.75 equally among 3 total people. How much money will each person get?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['1.25'],"1. **Divide the total money by the number of people:** $3.75 / 3 = 1.25
+
+Answer: 1.25",1.25,True,"1. **Divide the total amount by the number of people:** $3.75 / 3 = $1.25.
+
+2. **The answer is:** $1.25. 
+
+
+Answer: 1.25",1.25,True
+"Solve the following math word problem.
+
+Mrs. Hilt baked pies last weekend for a holiday dinner. She baked 16 pecan pies and 14 apples pies. If she wants to arrange all of the pies in rows of 5 pies each, how many rows will she have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['6'],"Here's how to solve the problem step-by-step:
+
+1. **Find the total number of pies:** Mrs. Hilt baked 16 pecan pies + 14 apple pies = 30 pies.
+
+2. **Divide the total pies by the number of pies per row:** 30 pies / 5 pies/row = 6 rows.
+
+**Answer: 6**",6,True,"Here's how to solve the problem:
+
+1. **Total pies:** Mrs. Hilt baked 16 pecan pies + 14 apples pies = 30 pies.
+
+2. **Pies per row:**  She can arrange 5 pies in each row.
+
+3. **Number of rows:**  Divide the total number of pies by the number of pies per row: 30 pies / 5 pies/row = 6 rows.
+
+**Answer: 6**",6,True
+"Solve the following math word problem.
+
+Jessica had 8 quarters in her bank. Her sister borrowed 3 of her quarters. How many quarters does Jessica have now ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"Here's how to solve the problem:
+
+1. **Start with the initial amount:** Jessica had 8 quarters.
+2. **Subtract the quarters borrowed:** Her sister borrowed 3 quarters, so subtract 3 from the initial amount. 8 - 3 = 5
+3. **The answer:** Jessica has 5 quarters left.
+
+Answer: 5",5,True,"Here's how to solve the problem:
+
+* **Start with the initial amount:** Jessica had 8 quarters.
+* **Subtract the borrowed quarters:** Her sister borrowed 3 quarters, so she has 8 - 3 = 5 quarters left.
+
+**Answer: 5**",5,True
+"Solve the following math word problem.
+
+Mrs. Hilt saw a rollercoaster. 7 students rode the rollercoaster every 5 minutes. How many students rode the rollercoaster in 15 minutes?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['21'],"Here's how to solve the problem:
+
+* **Find the rate:** The rollercoaster has 7 students ride every 5 minutes.
+* **Calculate the number of rides in 15 minutes:**  Divide the total time (15 minutes) by the time per ride (5 minutes): 15 minutes / 5 minutes/ride = 3 rides.
+* **Total students:** Multiply the number of rides by the number of students per ride: 3 rides * 7 students/ride = 21 students.
+
+**Answer: 21**",21,True,"Here's how to solve the problem:
+
+* **Find the rate:**  7 students ride every 5 minutes.
+* **Calculate the number of 5-minute intervals in 15 minutes:** 15 minutes / 5 minutes/group = 3 groups.
+* **Calculate the total number of students:** 3 groups * 7 students/group = 21 students.
+
+**Answer: 21**",21,True
+"Solve the following math word problem.
+
+Last week Tom had 74 dollars. He washed cars over the weekend and now has 86 dollars. How much money did he make washing cars ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['12'],"1. **Identify the knowns:**
+   - Tom started with $74.
+   - He now has $86.
+
+2. **Identify the unknown:**
+   - How much money he made washing cars.
+
+3. **Set up an equation:**
+   -  Let ""x"" represent the amount of money Tom made.
+   -  We know:  $74 (starting amount) + x (money made) = $86 (current amount)
+
+4. **Solve for x:**
+   -  $74 + x = $86
+   -  x = $86 - $74
+   -  x = $12
+
+**Answer: 12**",12,True,"1. **Start with the initial amount:** Tom had $74.
+2. **Add the money he earned:** He now has $86.
+3. **Calculate the difference:** $86 - $74 = $12.
+
+**Answer: 12**",12,True
+"Solve the following math word problem.
+
+Sara grew 4 onions, Sally grew 5 onions, and Fred grew  9 onions. How many onions did they grow in all ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['18'],"1. **Identify the number of onions each person grew:**
+   - Sara: 4 onions
+   - Sally: 5 onions
+   - Fred: 9 onions
+
+2. **Add the number of onions each person grew:**
+   4 + 5 + 9 = 18 onions
+
+3. **The total number of onions they grew is:**
+   Answer: 18",18,True,"Here's how to solve the problem:
+
+* **Step 1: Find the total number of onions grown by Sara.**
+   Sara grew 4 onions.
+* **Step 2: Find the total number of onions grown by Sally.**
+   Sally grew 5 onions.
+* **Step 3: Find the total number of onions grown by Fred.**
+   Fred grew 9 onions.
+* **Step 4: Add the number of onions from each person.**
+   4 + 5 + 9 = 18 onions.
+
+**Answer: 18**",18,True
+"Solve the following math word problem.
+
+They entered the circus tent and saw that there are 4 sections for the audience. If each section can accommodate 246 people, how many people can the tent accommodate in total?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['984'],"Here's how to solve the problem step-by-step:
+
+1. **Identify the information:**
+   - Each section has 246 people capacity.
+   - There are 4 sections.
+
+2. **Calculate the total capacity:**
+   - Multiply the capacity of one section by the number of sections: 246 people/section * 4 sections = 984 people
+
+**Answer: 984**",984,True,"* **Step 1:**  The tent has 4 sections.
+* **Step 2:** Each section can hold 246 people.
+* **Step 3:** To find the total number of people, we multiply the number of sections by the number of people per section: 4 * 246 = 984.
+
+**Answer: 984**",984,True
+"Solve the following math word problem.
+
+Sara goes fishing with Melanie. Sara catches 5 trout. Melanie catches 2 times as many trout as Sara. How many trout did Melanie catch ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['10'],"Here's how to solve the problem:
+
+* **Melanie's catch:** Melanie catches 2 * 5 = 10 trout.
+
+**Answer: 10**",10,True,"* **Let's use variables:**
+   * Let 'x' represent the number of trout Melanie catches.
+
+* **Set up an equation:**
+   * Sara catches 5 trout, and Melanie catches 2 times that amount, so the equation is: x = 2 * 5.
+
+* **Solve for x:**
+   *  x = 10
+
+* **Answer:** Melanie caught 10 trout. 
+   
+**Answer: 10**",10,True
+"Solve the following math word problem.
+
+Joan has 10 books. Tom has 38 books.  How many books do they have together ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['48'],"1. **Identify the information:**
+   - Joan has 10 books.
+   - Tom has 38 books.
+
+2. **Find the total number of books:**
+   - To find the total, we add the number of books Joan has to the number Tom has: 10 + 38 = 48
+
+3. **Answer:**
+   - Answer: 48",48,True,"Here's how to solve the problem:
+
+* **Step 1: Find the total number of books Tom has.**
+   Tom has 38 books.
+
+* **Step 2: Add the number of books Joan has to the number of books Tom has.**
+   Joan has 10 books.
+   Tom has 38 books.
+   Total books = 10 + 38 = 48.
+
+* **Step 3: Find the total number of books.**
+   The total number of books is 48.
+
+**Answer: 48**",48,True
+"Solve the following math word problem.
+
+A farmer estimates that he will harvest 48,097 bushels of wheat. The weather is perfect during the growing season, so he harvests 684 more bushels of wheat than expected. How many bushels of wheat does the farmer harvest?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['48781'],"1. **Define the unknown:** Let 'x' represent the number of bushels the farmer expected to harvest.
+
+2. **Set up the equation:** The farmer harvests 684 more bushels than expected, so he harvests x + 684 bushels.  The total bushels harvested is the sum of the expected and extra bushels: x + 684 = 48,097
+
+3. **Solve for x:** 
+   * Subtract 684 from both sides of the equation: x = 48,097 - 684
+   * Calculate: x = 47,413
+
+4. **Find the total bushels harvested:** The farmer harvests 47,413 bushels.
+
+**Answer: 47,413**",47413,False,"1. **Define the unknown:** Let 'x' represent the expected bushels of wheat.
+
+2. **Set up the equation:** The farmer harvests 684 more bushels than expected, so the actual harvest is x + 684.
+
+3. **Solve for x:** 
+   * The total harvest is 48,097 bushels, so x + 684 = 48,097.
+   * Solving for x, we get x = 48,097 - 684 = 47,413.
+
+4. **Answer:** The farmer harvests 47,413 bushels of wheat. 
+
+
+Therefore, the answer is **47,413**.",47413,False
+"Solve the following math word problem.
+
+There are 25 popular trees currently in the park. Park workers will plant  73 more popular trees today. How many popular trees will the park have when the workers are finished ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['98'],"1. **Start with the initial number of trees:** 25
+2. **Add the number of trees being planted:** 25 + 73
+3. **Calculate the total number of trees:** 25 + 73 = 98
+
+Answer: 98",98,True,"1. **Start with the initial number:** There are 25 popular trees.
+2. **Add the new trees:** The workers will plant 73 more trees.
+3. **Calculate the total:** 25 + 73 = 98.
+
+**Answer: 98**",98,True
+"Solve the following math word problem.
+
+Connie had some marbles. Connie gave 183 to Juan. Now Connie has 593 marbles left. How many did Connie have to start with?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['776'],"Here's how to solve the problem:
+
+* **Let's represent the unknown:** Let 'x' be the number of marbles Connie had at the beginning.
+
+* **Set up an equation:** We know that Connie had 'x' marbles and gave away 183, leaving her with 593.  This can be written as an equation: 
+   x - 183 = 593
+
+* **Solve for x:** To find the original number of marbles, we need to isolate 'x'.  
+   * Add 183 to both sides of the equation: x - 183 + 183 = 593 + 183
+   * This simplifies to: x = 776
+
+**Answer: 776**",776,True,"Here's how to solve the problem:
+
+* **Start with the final amount:** Connie has 593 marbles left.
+* **Add the marbles given away:**  Connie had 593 + 183 = 776 marbles.
+
+**Answer: 776**",776,True
+"Solve the following math word problem.
+
+Benny goes to lunch with Sally and Sandy. The total bill came to 15 dollars. They decided to equally split up the bill, how much will each person have to pay ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"Here's how to solve the problem:
+
+1. **Divide the total bill by the number of people:** 15 dollars / 3 people = 5 dollars per person
+
+Answer: 5",5,True,"Here's how to solve the problem:
+
+* **Step 1: Find the cost per person.**  The total bill is $15, and there are three people.  So, each person pays $15 / 3 = $5.
+
+* **Step 2:  The answer.** Each person pays $5.
+
+**Answer: 5**",5,True
+"Solve the following math word problem.
+
+Sam had 98 pennies in his bank. He spent 93 of his pennies. How many pennies does he have now ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"1. **Start with the initial amount:** Sam had 98 pennies.
+2. **Subtract the amount spent:** He spent 93 pennies.
+3. **Calculate the remaining amount:** 98 - 93 = 5 pennies.
+
+**Answer: 5**",5,True,"Here's how to solve the problem:
+
+* **Start with the total:** Sam had 98 pennies.
+* **Subtract the spent pennies:** He spent 93 pennies.
+* **Calculate the remaining pennies:** 98 - 93 = 5 pennies.
+
+**Answer: 5**",5,True
+"Solve the following math word problem.
+
+Priya needs 54 cupcakes for a birthday party. She already has 15 chocolate cupcakes and 25 vanilla cupcakes. How many more cupcakes should Priya buy?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['14'],"Here's how to solve the problem step-by-step:
+
+1. **Find the total number of cupcakes Priya has:** 15 chocolate + 25 vanilla = 40 cupcakes
+2. **Subtract the cupcakes Priya has from the total she needs:** 54 - 40 = 14 cupcakes
+
+**Answer: 14**",14,True,"Here's how to solve the problem:
+
+* **Step 1: Find the total number of cupcakes Priya has.** Priya has 15 chocolate cupcakes + 25 vanilla cupcakes = 40 cupcakes.
+* **Step 2: Find how many more cupcakes Priya needs.** Priya needs 54 cupcakes and has 40 cupcakes, so she needs 54 - 40 = 14 more cupcakes.
+
+**Answer: 14**",14,True
+"Solve the following math word problem.
+
+Connie has 323 marbles. Juan has 175 more marbles than Connie. How many marbles does Juan have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['498'],"1. **Find out how many marbles Juan has:** Juan has 175 more marbles than Connie, so we need to add 175 to Connie's number. 
+   
+   Connie's marbles + 175 = Juan's marbles
+
+2. **Calculate the total:** 323 + 175 = 508
+
+**Answer: 508**",508,False,"1. **Let's represent the unknown:** Let 'x' represent the number of marbles Juan has.
+
+2. **Write an equation:** We know that Connie has 323 marbles, and Juan has 175 more than Connie.  This can be written as an equation: x = 323 + 175.
+
+3. **Solve for x:**  
+   * x = 323 + 175
+   * x = 500
+
+**Answer: 500**",500,False
+"Solve the following math word problem.
+
+How many cookies would you have if you had 37 bags of cookies with 19 cookies in each bag?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['703'],"Here's how to solve the problem:
+
+* **Step 1: Identify the given information.**
+   * You have 37 bags of cookies.
+   * Each bag has 19 cookies.
+
+* **Step 2:  Multiply the number of bags by the number of cookies per bag.**
+   * 37 bags * 19 cookies/bag = 703 cookies
+
+* **Step 3: State the answer.**
+   * Answer: 703",703,True,"Here's how to solve the problem:
+
+* **Identify the information:** You have 37 bags of cookies, and each bag has 19 cookies.
+* **Multiply the number of bags by the number of cookies per bag:** 37 bags * 19 cookies/bag = 703 cookies.
+
+**Answer: 703**",703,True
+"Solve the following math word problem.
+
+There are 27 pencils in the drawer. Nancy placed 45 more  pencils in the drawer. How many pencils are now there in total ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['72'],"1. **Start with the initial number of pencils:** There are 27 pencils in the drawer.
+2. **Add the pencils Nancy added:** Nancy added 45 more pencils.
+3. **Calculate the total number of pencils:** 27 + 45 = 72 pencils
+4. **Answer:** 72 
+ 
+Answer: 72",72,True,"1. **Start with the initial number:** There are 27 pencils in the drawer.
+2. **Add the new pencils:** Nancy added 45 more pencils.
+3. **Calculate the total:** 27 + 45 = 72.
+
+**Answer: 72**",72,True
+"Solve the following math word problem.
+
+Fred has 709 green balloons, he gave Sandy 221 of the balloons. How many green balloons does he now have ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['488'],"1. **Start with the initial amount:** Fred has 709 green balloons.
+2. **Subtract the number given away:** He gave away 221 balloons.
+3. **Calculate the remaining balloons:** 709 - 221 = 488
+ 
+**Answer: 488**",488,True,"1. **Start with the initial number:** Fred had 709 green balloons.
+2. **Subtract the number given away:** He gave away 221 balloons.
+3. **Calculate the remaining balloons:** 709 - 221 = 488.
+
+**Answer: 488**",488,True
+"Solve the following math word problem.
+
+Sandy has 10 books, Benny has 24 books, and Tim has  33 books. How many books do they have together ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['67'],"Here's how to solve the problem step-by-step:
+
+1. **Find the total number of books:**
+   * Sandy's books + Benny's books + Tim's books = Total books
+   * 10 + 24 + 33 = 67
+
+**Answer: 67**",67,True,"Here's how to solve the problem:
+
+* **Step 1: Find the total number of books Sandy has.**
+   Sandy has 10 books.
+* **Step 2: Find the total number of books Benny has.**
+   Benny has 24 books.
+* **Step 3: Find the total number of books Tim has.**
+   Tim has 33 books.
+* **Step 4: Add the number of books from each person.**
+   10 + 24 + 33 = 67.
+
+**Answer: 67**",67,True
+"Solve the following math word problem.
+
+There are 37 baskets. There are 17 apples in each basket. How many apples are there in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['629'],"1. **Identify the given information:**
+   - Number of baskets: 37
+   - Apples per basket: 17
+
+2. **Determine the total number of apples:**
+   - Multiply the number of baskets by the number of apples per basket: 37 * 17
+
+3. **Calculate the result:**
+   - 37 * 17 = 629
+
+4. **Answer:** 629",629,True,"* **Step 1:** We know there are 37 baskets.
+* **Step 2:** Each basket has 17 apples.
+* **Step 3:** To find the total number of apples, we multiply the number of baskets by the number of apples per basket: 37 * 17 = 629.
+
+**Answer: 629**",629,True
+"Solve the following math word problem.
+
+Abe's family moved from the Bahamas to Japan, so they had convert their money into Japanese yen. Their checking account now has 6,359 yen and their savings account now has 3,485 yen. How many yen do they have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9844'],"Here's how to solve the problem step-by-step:
+
+1. **Identify the total amount:** Abe's family has 6,359 yen in their checking account + 3,485 yen in their savings account = 9,844 yen.
+
+**Answer: 9844**",9844,True,"Here's how to solve the problem:
+
+* **Step 1: Understand the problem.** Abe's family has money in two accounts: a checking account and a savings account. They need to find the total amount of yen they have.
+* **Step 2: Identify the information given.** The problem states the amount of yen in each account.
+* **Step 3: Calculate the total amount.**  The total amount of yen is the sum of the money in the checking account and the savings account. 
+    * Checking account: 6,359 yen
+    * Savings account: 3,485 yen
+    * Total: 6,359 yen + 3,485 yen = 9,844 yen.
+
+**Answer: 9,844**",9844,True
+"Solve the following math word problem.
+
+There were a total of 27 soccer games during the 3 month season.  If the games are equally divided, how many soccer games are played a month ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['9'],"1. **Divide the total games by the number of months:** 27 games / 3 months = 9 games/month
+
+Answer: 9",9,True,"1. **Total games:** 27 games
+2. **Number of months:** 3 months
+3. **Games per month:** 27 games / 3 months = 9 games per month.
+
+**Answer: 9**",9,True
+"Solve the following math word problem.
+
+Shannon, Brenda’s neighbor, joined Brenda in making bracelets. She brought 48 heart-shaped stones and wanted to have 8 of this type of stone in each of the bracelet she makes. How many bracelets with heart-shaped stones can Shannon make?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['6'],"Here's how to solve the problem step-by-step:
+
+1. **Calculate the total number of stones Shannon can use:** Shannon has 48 stones and wants 8 stones per bracelet.
+2. **Divide the total stones by the stones per bracelet:** 48 stones / 8 stones/bracelet = 6 bracelets
+
+**Answer: 6**",6,True,"Here's how to solve the problem:
+
+* **Find the total number of stones Shannon has:** Shannon has 48 stones.
+* **Calculate the number of bracelets:** Shannon can make 48 stones / 8 stones per bracelet = 6 bracelets.
+
+**Answer: 6**",6,True
+"Solve the following math word problem.
+
+Fred earns $12.50 an hour cleaning houses. If he works for 8 hours, how much money will he make ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['100'],"1. **Identify the knowns:**
+   - Hourly rate: $12.50
+   - Hours worked: 8
+
+2. **Calculate the total earnings:**
+   - Multiply the hourly rate by the number of hours worked: $12.50 * 8 = $100.00
+
+3. **Answer:** 100",100,True,"1. **Identify the knowns:** Fred earns $12.50 per hour.
+2. **Identify the time:** He works for 8 hours.
+3. **Calculate the earnings:**  $12.50/hour * 8 hours = $100.00.
+
+**Answer: 100**",100,True
+"Solve the following math word problem.
+
+A ship full of grain crashes into a coral reef. By the time the ship is fixed, 49,952 tons of grain have spilled into the water. Only 918 tons of grain remain onboard. How many tons of grain did the ship originally contain?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['50870'],"Here's how to solve the problem:
+
+* **Let 'x' represent the original amount of grain on the ship.**
+
+* **Set up an equation:** The ship had x tons of grain initially, and 49,952 tons spilled into the water.  The remaining grain is the original amount minus the spilled grain: x - 49,952 = 918
+
+* **Solve for x:** 
+    * Add 49,952 to both sides of the equation: x = 918 + 49,952
+    * Calculate the sum: x = 50,870
+
+**Answer: 50,870**",50870,True,"Here's how to solve the problem:
+
+* **Start with the known:** The ship had 918 tons of grain remaining after the crash.
+* **Add the spilled grain:** The total amount of grain spilled was 49,952 tons.
+* **Calculate the original amount:**  The total amount of grain on the ship is the sum of the remaining grain and the spilled grain.
+
+**Calculation:**
+
+* 918 tons (remaining) + 49,952 tons (spilled) = 49,952 tons.
+
+**Answer: 49,952**",49952,False
+"Solve the following math word problem.
+
+There are 4 children in the classroom, each student will get 2 pencils. How many pencils will the teacher have to give out ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['8'],"1. **Identify the key information:**
+   - There are 4 children.
+   - Each child gets 2 pencils.
+
+2. **Calculate the total number of pencils:**
+   - Multiply the number of children by the number of pencils per child: 4 children * 2 pencils/child = 8 pencils
+
+**Answer: 8**",8,True,"Here's how to solve the problem:
+
+* **Students:** There are 4 children.
+* **Pencils per student:** Each child gets 2 pencils.
+* **Total pencils:**  The teacher needs to give out 4 * 2 = 8 pencils.
+
+**Answer: 8**",8,True
+"Solve the following math word problem.
+
+Benny goes out to lunch with Sara and Tom. Each person orders the $8 lunch special. Benny agrees to pay the bill. How much will he have to pay ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['24'],"Here's how to solve the problem:
+
+* **Step 1: Find the total cost.** 
+   Since each person orders the $8 lunch special, the total cost is 3 people * $8/person = $24.
+
+* **Answer: 24**",24,True,"* **Step 1:** The cost of the lunch is $8 per person.
+* **Step 2:** There are 3 people.
+* **Step 3:** The total cost is $8 * 3 = $24.
+
+**Answer: 24**",24,True
+"Solve the following math word problem.
+
+Lewis then went to see the oranges being harvested. Lewis found out that they harvest 83 sacks per day. How many sacks of oranges will they have after 6 days of harvest?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['498'],"Here's how to solve the problem step-by-step:
+
+* **Step 1: Find the total number of sacks harvested in 6 days.**
+   * They harvest 83 sacks per day.
+   * Over 6 days, they harvest 83 sacks/day * 6 days = 498 sacks.
+
+**Answer: 498**",498,True,"Here's how to solve the problem:
+
+* **Step 1: Identify the known information.**  We know they harvest 83 sacks per day.
+* **Step 2: Determine the number of days.** We want to find the total number of sacks after 6 days.
+* **Step 3: Calculate the total sacks.** Multiply the number of sacks per day by the number of days: 83 sacks/day * 6 days = 498 sacks.
+
+**Answer: 498**",498,True
+"Solve the following math word problem.
+
+Sara picked 6 pears and Tim picked 5 pears from the pear tree. How many pears were picked in total ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['11'],"1. **Identify the information:**
+   - Sara picked 6 pears.
+   - Tim picked 5 pears.
+
+2. **Combine the information:**
+   - Total pears picked = Sara's pears + Tim's pears
+   - Total pears picked = 6 + 5
+
+3. **Calculate the sum:**
+   - Total pears picked = 11
+
+**Answer: 11**",11,True,"* **Step 1:** Sara picked 6 pears.
+* **Step 2:** Tim picked 5 pears.
+* **Step 3:** Total pears picked: 6 + 5 = 11.
+
+**Answer: 11**",11,True
+"Solve the following math word problem.
+
+The junior ranger asked Christian to help him place 420 seedlings in packets. If every packet needs to contain 7 seeds, how many packets do they need?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['60'],"1. **Divide the total number of seedlings by the number of seeds per packet:** 420 seedlings / 7 seeds/packet = 60 packets.
+
+Answer: 60",60,True,"1. **Divide the total number of seedlings by the number of seeds per packet:** 420 seedlings / 7 seeds/packet = 60 packets.
+
+2. **The answer is 60.** 
+
+
+Answer: 60.",60,True
+"Solve the following math word problem.
+
+Ellen had 380 legos, but Ellen lost 57 of them. How many legos does Ellen have now?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['323'],"1. **Start with the initial amount:** Ellen had 380 Legos.
+2. **Subtract the lost Legos:** She lost 57 Legos.
+3. **Calculate the remaining Legos:** 380 - 57 = 323 Legos
+
+**Answer: 323**",323,True,"1. **Start with the initial amount:** Ellen had 380 legos.
+2. **Subtract the lost legos:** Ellen lost 57 legos.
+3. **Calculate the remaining legos:** 380 - 57 = 323.
+
+**Answer: 323**",323,True
+"Solve the following math word problem.
+
+A ship is filled with 5,973 tons of cargo. It stops in the Bahamas, where sailors load 8,723 more tons of cargo onboard. How many tons of cargo does the ship hold now?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['14696'],"1. **Start with the initial cargo:** The ship begins with 5,973 tons of cargo.
+
+2. **Add the cargo loaded in the Bahamas:** The ship then receives 8,723 more tons.
+
+3. **Calculate the total cargo:**  5,973 + 8,723 = 14,696 tons
+
+**Answer: 14,696**",14696,True,"1. **Start with the initial cargo:** The ship had 5,973 tons of cargo.
+2. **Add the new cargo:** The sailors loaded 8,723 tons more, bringing the total to 5,973 + 8,723 = 14,696 tons.
+3. **Final cargo:** The ship now holds 14,696 tons of cargo.
+
+**Answer: 14,696**",14696,True
+"Solve the following math word problem.
+
+Fred has 40 baseball cards. Keith bought 22 of Fred's  baseball cards. How many baseball cards does Fred have now ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['18'],"Here's how to solve the problem:
+
+* **Start with the initial amount:** Fred has 40 baseball cards.
+* **Keith gives Fred some cards:** Keith gives Fred 22 cards.
+* **Add the cards to find the new amount:** 40 + 22 = 62
+
+**Answer: 62**",62,False,"Here's how to solve the problem:
+
+* **Start with the total cards:** Fred has 40 baseball cards.
+* **Add the new cards:** Keith gave Fred 22 cards.
+* **Calculate the new number:** 40 + 22 = 62.
+
+**Answer: 62**",62,False
+"Solve the following math word problem.
+
+Mary picked 122 oranges and Jason picked 105 oranges from the orange tree. How many oranges were picked in total ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['227'],"1. **Identify the given information:**
+   - Mary picked 122 oranges.
+   - Jason picked 105 oranges.
+
+2. **Add the number of oranges picked by each person:**
+   122 + 105 = 227
+
+3. **The answer:**
+   Answer: 227",227,True,"Here's how to solve the problem:
+
+* **Step 1: Identify the given information.**
+   - Mary picked 122 oranges.
+   - Jason picked 105 oranges.
+
+* **Step 2:  Add the number of oranges from both people.**
+   - Total oranges = Mary's oranges + Jason's oranges.
+   - Total oranges = 122 + 105 = 227.
+
+* **Step 3:  Calculate the total number of oranges.**
+   - Total oranges = 227.
+
+**Answer: 227**",227,True
+"Solve the following math word problem.
+
+Tyler had 15 dogs. Each dog had 5 puppies. How many puppies does Tyler now have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['75'],"1. **Start with the total number of dogs:** Tyler has 15 dogs.
+2. **Multiply the number of dogs by the number of puppies per dog:** 15 dogs * 5 puppies/dog = 75 puppies
+3. **The answer:** Tyler now has 75 puppies. 
+Answer: 75",75,True,"Here's how to solve the problem:
+
+* **Start with the total number of dogs:** Tyler had 15 dogs.
+* **Multiply the number of dogs by the number of puppies per dog:** 15 dogs * 5 puppies/dog = 75 puppies.
+
+**Answer: 75**",75,True
+"Solve the following math word problem.
+
+The Sumata family took a 5 day vacation by car. Each day they drove 250 miles. How many total miles did they drive?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['1250'],"Here's how to solve the problem:
+
+* **Step 1: Identify the information given.**
+   * The Sumata family took a 5-day vacation.
+   * They drove 250 miles per day.
+
+* **Step 2:  Calculate the total miles driven.**
+   * Multiply the number of days by the miles driven per day: 5 days * 250 miles/day = 1250 miles
+
+* **Step 3: State the answer.**
+   * Answer: 1250",1250,True,"* **Step 1:** The Sumata family drove 250 miles per day.
+* **Step 2:** They drove for 5 days.
+* **Step 3:** To find the total distance, we multiply the distance per day by the number of days: 250 miles/day * 5 days = 1250 miles.
+
+**Answer: 1250**",1250,True
+"Solve the following math word problem.
+
+There are 53 maple trees currently in the park. Park workers will plant more maple trees today. When the workers are finished there will be 64 maple trees in the park. How many maple trees did the workers plant today ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['11'],"1. **Start with the initial number of trees:** There are 53 maple trees.
+2. **Find the difference:** The workers planted more trees, so we need to find the difference between the final number and the initial number. 64 - 53 = 11
+3. **Answer:** The workers planted 11 maple trees. 
+ 
+Answer: 11",11,True,"* **Let 'x' be the number of maple trees planted today.**
+
+* **The total number of trees is 53 + x = 64.**
+
+* **Solving for 'x':**
+    * 53 + x = 64
+    * x = 64 - 53
+    * x = 11.
+
+**Answer: 11**",11,True
+"Solve the following math word problem.
+
+Fred found 47 seashells on the beach, he gave Jessica 25 of the seashells. How many seashells does he now have ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['22'],"1. **Start with the initial number of seashells:** Fred had 47 seashells.
+2. **Subtract the seashells he gave away:** He gave away 25 seashells.
+3. **Calculate the remaining seashells:** 47 - 25 = 22 seashells.
+
+**Answer: 22**",22,True,"1. **Start with the initial number:** Fred had 47 seashells.
+2. **Subtract the number given to Jessica:** He gave away 25 seashells.
+3. **Calculate the remaining seashells:** 47 - 25 = 22.
+
+**Answer: 22**",22,True
+"Solve the following math word problem.
+
+Each bag contains 23 pounds of oranges. How many pounds of oranges are in 45 bags?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['1035'],"Here's how to solve the problem:
+
+* **Step 1: Find the total weight of oranges in one bag.** 
+   The problem states that each bag has 23 pounds of oranges.
+
+* **Step 2: Multiply the weight per bag by the number of bags.**
+   We want to find the total weight of oranges in 45 bags. So, we multiply the weight per bag by the number of bags: 23 pounds/bag * 45 bags = 1035 pounds
+
+**Answer: 1035**",1035,True,"Here's how to solve the problem:
+
+* **Start with the total weight:** 23 pounds per bag.
+* **Multiply the number of bags:** 45 bags * 23 pounds/bag = 1035 pounds.
+
+**Answer: 1035**",1035,True
+"Solve the following math word problem.
+
+Melanie, Benny, Sandy, and Jessica each have 9 dozen Pokemon cards.  How many Pokemon cards do they have in all ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['432'],"Here's how to solve the problem:
+
+* **Step 1:  Understand ""dozen""** A dozen is 12.
+* **Step 2: Calculate the total cards for each person**  
+    * Melanie: 9 dozen = 9 * 12 = 108 cards
+    * Benny: 9 dozen = 9 * 12 = 108 cards
+    * Sandy: 9 dozen = 9 * 12 = 108 cards
+    * Jessica: 9 dozen = 9 * 12 = 108 cards
+* **Step 3: Add the cards from each person** 108 + 108 + 108 + 108 = 432 cards
+* **Step 4:  Answer** 432 
+
+
+Answer: 432",432,True,"Here's how to solve the problem:
+
+* **Dozen to individual cards:**  A dozen has 12 cards, so they have 9 * 12 = 108 cards.
+* **Total cards:**  They have 108 cards in total.
+
+**Answer: 108**",108,False
+"Solve the following math word problem.
+
+Sally saw 1 dozen birds in a tree. How many birds did Sally see ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['12'],"Here's how to solve the problem:
+
+* **A dozen is 12.** So, Sally saw 12 birds.
+
+Answer: 12",12,True,"* A dozen has 12 items.
+* Sally saw 1 dozen birds, so there were 12 birds.
+
+Answer: 12.",12,True
+"Solve the following math word problem.
+
+There are 3 calories in a candy bar. How many calories are there in 5 candy bars ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['15'],"Here's how to solve the problem:
+
+* **Step 1:**  We know that each candy bar has 3 calories.
+* **Step 2:** We want to find the total calories in 5 candy bars.
+* **Step 3:** To find the total, we multiply the calories per candy bar by the number of candy bars: 3 calories/candy bar * 5 candy bars = 15 calories.
+
+**Answer: 15**",15,True,"* **Step 1:**  There are 3 calories in one candy bar.
+* **Step 2:**  We have 5 candy bars.
+* **Step 3:**  Therefore, there are 3 calories in 5 candy bars.
+
+**Answer: 15**",15,True
+"Solve the following math word problem.
+
+Lizette has 813 stamps. Lizette has 125 more stamps than Minerva. How many stamps does Minerva have?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['688'],"1. **Let's use a variable:** Let 'x' represent the number of stamps Minerva has.
+
+2. **Set up an equation:** Lizette has 125 more stamps than Minerva, so we can write the equation: x + 125 = 813
+
+3. **Solve for x:** To find the number of stamps Minerva has, we need to isolate 'x'.  Subtract 125 from both sides of the equation: 
+   x + 125 - 125 = 813 - 125
+   x = 688
+
+**Answer: 688**",688,True,"* **Let's use a variable:** Let's say Minerva has ""x"" stamps.
+
+* **Set up the equation:** Lizette has 125 more stamps than Minerva, so we can write the equation: 813 = x + 125.
+
+* **Solve for x:**  
+    * Subtract 125 from both sides: 813 = x + 125.
+    * Simplify: x = 813 - 125 = 688.
+
+* **Answer:** Minerva has 688 stamps. 
+
+
+**Answer: 688**",688,True
+"Solve the following math word problem.
+
+Marcia spent 300 minutes working on her science project. How many hours did Marcia spend on her science project?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['5'],"Here's how to solve the problem:
+
+1. **Minutes to hours:** There are 60 minutes in one hour.
+2. **Divide minutes by minutes per hour:** 300 minutes / 60 minutes/hour = 5 hours
+
+Answer: 5",5,True,"Here's how to solve the problem:
+
+* **Convert minutes to hours:** There are 60 minutes in an hour.  
+* **Divide the total minutes by 60:** 300 minutes / 60 minutes/hour = 5 hours.
+
+**Answer: 5**",5,True
+"Solve the following math word problem.
+
+There are 4 walnut trees currently in the park. Park workers will plant 6 more walnut trees today. How many walnut trees will the park have when the workers are finished ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['10'],"1. **Start with the initial number of trees:** The park has 4 walnut trees.
+2. **Add the new trees:** The workers will plant 6 more trees.
+3. **Calculate the total:** 4 + 6 = 10 trees
+4. **Answer:** 10",10,True,"* **Step 1:** Start with the number of walnut trees: 4.
+* **Step 2:** Add the new trees: 4 + 6 = 10.
+* **Step 3:** The final number of walnut trees is 10.
+
+**Answer: 10**",10,True
+"Solve the following math word problem.
+
+Mike has 8 orange marbles, he gave Sam 4 of the marbles. How many orange marbles does he now have ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['4'],"1. **Start with the initial amount:** Mike has 8 orange marbles.
+2. **Subtract the marbles given away:** He gave away 4 marbles.
+3. **Calculate the remaining marbles:** 8 - 4 = 4
+
+**Answer: 4**",4,True,"1. **Start with the initial number:** Mike has 8 orange marbles.
+2. **Subtract the number given away:** He gave away 4 marbles.
+3. **Calculate the remaining marbles:** 8 - 4 = 4.
+
+**Answer: 4**",4,True
+"Solve the following math word problem.
+
+The Ferris wheel in Paradise Park has 14 seats. Each seat can hold 6 people. How many people can ride the Ferris wheel at the same time?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['84'],"1. **Identify the information:**
+   - The Ferris wheel has 14 seats.
+   - Each seat holds 6 people.
+
+2. **Calculate the total capacity:**
+   - Multiply the number of seats by the number of people per seat: 14 seats * 6 people/seat = 84 people
+
+**Answer: 84**",84,True,"* **Step 1:** Determine the total number of people the Ferris wheel can hold.
+* **Step 2:** Divide the total number of seats by the number of people per seat.
+* **Step 3:** This gives us the number of people that can ride the Ferris wheel at the same time.
+
+**Solution:**
+
+* The Ferris wheel has 14 seats.
+* Each seat can hold 6 people.
+* Therefore, the Ferris wheel can hold 14 people.
+
+**Answer: 14**",14,False
+"Solve the following math word problem.
+
+There was a stack of 700 sheets of used paper. Lexie wants to place it in boxes for recycling. If every box can contain 100 sheets, how many boxes does Lexie need?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['7'],"1. **Divide the total number of sheets by the number of sheets per box:** 700 sheets / 100 sheets/box = 7 boxes
+
+Answer: 7",7,True,"1. **Divide the total number of sheets by the number of sheets per box:** 700 sheets / 100 sheets/box = 7 boxes.
+
+2. **The answer is 7.** 
+
+
+Answer: 7.",7,True
+"Solve the following math word problem.
+
+There are 33 oak trees currently in the park. Park workers had to cut down  18 oak trees that were damaged. How many oak trees will be in the park when the workers are finished ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['15'],"1. **Start with the initial number of trees:** There are 33 oak trees.
+2. **Subtract the trees cut down:** The workers cut down 18 trees.
+3. **Calculate the remaining trees:** 33 - 18 = 15
+
+**Answer: 15**",15,True,"Here's how to solve the problem:
+
+* **Start with the initial number:** There are 33 oak trees.
+* **Subtract the damaged trees:** 18 trees were cut down.
+* **Calculate the remaining trees:** 33 trees - 18 trees = 15 trees.
+
+**Answer: 15**",15,True
+"Solve the following math word problem.
+
+There are 107 walnut trees currently in the park. Park workers will plant  104 more walnut trees today. How many walnut trees will the park have when the workers are finished ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['211'],"1. **Start with the initial number of trees:** 107
+2. **Add the number of trees to be planted:** 107 + 104
+3. **Calculate the total number of trees:** 107 + 104 = 211
+
+**Answer: 211**",211,True,"1. **Start with the initial number:** There are 107 walnut trees.
+2. **Add the new trees:** The workers will plant 104 more trees.
+3. **Calculate the total:** 107 + 104 = 211.
+
+**Answer: 211**",211,True
+"Solve the following math word problem.
+
+58 children are taking a bus to the zoo. They sit 2 children in every seat. How many seats will the children need in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['29'],"1. **Identify the information:**
+   - Number of children: 58
+   - Seats per child: 2
+
+2. **Calculate the total number of seats:**
+   - Multiply the number of children by the number of seats per child: 58 * 2 = 116
+
+3. **Answer:**
+   - Answer: 116",116,False,"Here's how to solve the problem:
+
+* **Divide the number of children by the number of children per seat:** 58 children / 2 children/seat = 29 seats.
+
+**Answer: 29**",29,True
+"Solve the following math word problem.
+
+Dana earns $13 per hour. She worked 9 hours on Friday, 10 hours on Saturday, and 3 hours on Sunday. How much money did Dana earn in all?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['286'],"Here's how to solve the problem step-by-step:
+
+1. **Calculate earnings for Friday:** Dana earns $13/hour * 9 hours = $117
+2. **Calculate earnings for Saturday:** Dana earns $13/hour * 10 hours = $130
+3. **Calculate earnings for Sunday:** Dana earns $13/hour * 3 hours = $39
+4. **Calculate total earnings:** $117 + $130 + $39 = $286
+
+**Answer: 286**",286,True,"Here's how to solve the problem step-by-step:
+
+1. **Friday's earnings:** Dana earned $13/hour * 9 hours = $117.
+2. **Saturday's earnings:** Dana earned $13/hour * 10 hours = $130.
+3. **Sunday's earnings:** Dana earned $13/hour * 3 hours = $39.
+4. **Total earnings:** Dana earned $117 + $130 + $39 = $286.
+
+**Answer: 286**",286,True
+"Solve the following math word problem.
+
+Mrs. Hilt bought a notebook for $1.30. She paid with nickels. How many nickels did she use to buy the notebook?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['26'],"Here's how to solve the problem:
+
+1. **Figure out how much money Mrs. Hilt paid in nickels:** 
+   * Since a nickel is worth $0.05, we need to divide the total cost of the notebook by the value of a nickel.
+   * $1.30 / $0.05 = 26
+
+2. **Answer:** 26 
+ 
+Answer: 26",26,True,"Here's how to solve the problem:
+
+* **Figure out the value of a nickel:** A nickel is worth $0.05.
+* **Calculate the total amount paid:**  Mrs. Hilt paid with nickels, so she paid $1.30 in total.
+* **Divide the total amount by the value of a nickel:**  $1.30 / $0.05 = 26.
+
+**Answer: 26**",26,True
+"Solve the following math word problem.
+
+Sally picked 7 lemons and Mary picked 9 lemons from the lemon tree. How many lemons were picked in total ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['16'],"1. **Identify the information:**
+   - Sally picked 7 lemons.
+   - Mary picked 9 lemons.
+
+2. **Add the number of lemons:**
+   7 + 9 = 16
+
+3. **The answer:**
+   Answer: 16",16,True,"* **Step 1:** Sally picked 7 lemons.
+* **Step 2:** Mary picked 9 lemons.
+* **Step 3:** Total lemons picked: 7 + 9 = 16.
+
+**Answer: 16**",16,True
+"Solve the following math word problem.
+
+There are 7 dogwood trees currently in the park. Park workers will plant 3 more dogwood trees today and 2 more dogwood trees tomorrow. How many dogwood trees will the park have when the workers are finished ?
+
+Think step-by-step. Then, provide the final answer as a single number in the format ""Answer: XXX"" with no extra formatting.",['12'],"1. **Start with the initial number of trees:** The park has 7 dogwood trees.
+2. **Add the trees planted today:** The workers plant 3 more trees today, so there are 7 + 3 = 10 trees.
+3. **Add the trees planted tomorrow:** The workers plant 2 more trees tomorrow, so there are 10 + 2 = 12 trees.
+
+**Answer: 12**",12,True,"1. **Start with the initial number:** There are 7 dogwood trees.
+2. **Add the trees planted today:** 7 + 3 = 10.
+3. **Add the trees planted tomorrow:** 10 + 2 = 12.
+4. **Final number:** 12 dogwood trees.
+
+**Answer: 12**",12,True

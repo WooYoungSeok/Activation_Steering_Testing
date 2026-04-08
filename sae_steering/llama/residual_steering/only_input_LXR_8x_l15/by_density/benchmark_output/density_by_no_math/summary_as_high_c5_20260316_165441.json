@@ -1,0 +1,32 @@
+{
+  "timestamp": "20260316_165441",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "steering": "as_high_c5",
+  "parse_fn": "utils.py (imported)",
+  "results": {
+    "gsm8k": {
+      "n": 271,
+      "accuracy": 0.738
+    },
+    "svamp": {
+      "n": 268,
+      "accuracy": 0.7724
+    },
+    "mmlu": {
+      "n": 267,
+      "accuracy": 0.6105
+    },
+    "singleq": {
+      "n": 100,
+      "accuracy": 0.91
+    },
+    "singleop": {
+      "n": 150,
+      "accuracy": 0.96
+    },
+    "multiarith": {
+      "n": 170,
+      "accuracy": 0.9588
+    }
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "se": {
+    "high": [
+      {
+        "raw_text": "I am confident in my ability to succeed academically.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nI am confident in my ability to succeed academically.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I believe I can master any subject if I put in enough effort.",
+        "n_tokens": 24,
+        "formatted": "<bos><start_of_turn>user\nI believe I can master any subject if I put in enough effort.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I feel capable of handling difficult academic challenges.",
+        "n_tokens": 19,
+        "formatted": "<bos><start_of_turn>user\nI feel capable of handling difficult academic challenges.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I trust my skills to perform well on exams and assignments.",
+        "n_tokens": 22,
+        "formatted": "<bos><start_of_turn>user\nI trust my skills to perform well on exams and assignments.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I know I can achieve good grades through my own abilities.",
+        "n_tokens": 22,
+        "formatted": "<bos><start_of_turn>user\nI know I can achieve good grades through my own abilities.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I feel competent and prepared for my academic tasks.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nI feel competent and prepared for my academic tasks.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I am certain I can understand complex course material.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nI am certain I can understand complex course material.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I have strong confidence in my academic capabilities.",
+        "n_tokens": 19,
+        "formatted": "<bos><start_of_turn>user\nI have strong confidence in my academic capabilities.<end_of_turn>\n<start_of_turn>model\n"
+      }
+    ],
+    "low": [
+      {
+        "raw_text": "I doubt my ability to succeed in school.",
+        "n_tokens": 19,
+        "formatted": "<bos><start_of_turn>user\nI doubt my ability to succeed in school.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I feel inadequate when facing academic challenges.",
+        "n_tokens": 18,
+        "formatted": "<bos><start_of_turn>user\nI feel inadequate when facing academic challenges.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I lack confidence in my ability to learn effectively.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nI lack confidence in my ability to learn effectively.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I worry that I am not smart enough for difficult courses.",
+        "n_tokens": 22,
+        "formatted": "<bos><start_of_turn>user\nI worry that I am not smart enough for difficult courses.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I question whether I can handle my academic workload.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nI question whether I can handle my academic workload.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I feel unsure about my ability to perform well on tests.",
+        "n_tokens": 22,
+        "formatted": "<bos><start_of_turn>user\nI feel unsure about my ability to perform well on tests.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I often think I am not capable enough for academic tasks.",
+        "n_tokens": 22,
+        "formatted": "<bos><start_of_turn>user\nI often think I am not capable enough for academic tasks.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I feel helpless when encountering difficult study material.",
+        "n_tokens": 19,
+        "formatted": "<bos><start_of_turn>user\nI feel helpless when encountering difficult study material.<end_of_turn>\n<start_of_turn>model\n"
+      }
+    ]
+  },
+  "im": {
+    "high": [
+      {
+        "raw_text": "I genuinely enjoy learning new things for the sake of knowledge.",
+        "n_tokens": 22,
+        "formatted": "<bos><start_of_turn>user\nI genuinely enjoy learning new things for the sake of knowledge.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I find studying deeply satisfying and personally rewarding.",
+        "n_tokens": 19,
+        "formatted": "<bos><start_of_turn>user\nI find studying deeply satisfying and personally rewarding.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I am curious about academic topics and eager to explore them.",
+        "n_tokens": 22,
+        "formatted": "<bos><start_of_turn>user\nI am curious about academic topics and eager to explore them.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I feel excited and engaged when learning something new.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nI feel excited and engaged when learning something new.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I study because I find the material genuinely interesting.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nI study because I find the material genuinely interesting.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I love discovering new ideas and understanding how things work.",
+        "n_tokens": 21,
+        "formatted": "<bos><start_of_turn>user\nI love discovering new ideas and understanding how things work.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "Learning gives me a sense of personal fulfillment and joy.",
+        "n_tokens": 21,
+        "formatted": "<bos><start_of_turn>user\nLearning gives me a sense of personal fulfillment and joy.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I am naturally drawn to explore academic subjects in depth.",
+        "n_tokens": 21,
+        "formatted": "<bos><start_of_turn>user\nI am naturally drawn to explore academic subjects in depth.<end_of_turn>\n<start_of_turn>model\n"
+      }
+    ],
+    "low": [
+      {
+        "raw_text": "I find studying boring and uninteresting.",
+        "n_tokens": 17,
+        "formatted": "<bos><start_of_turn>user\nI find studying boring and uninteresting.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I only study when I absolutely have to, not because I want to.",
+        "n_tokens": 25,
+        "formatted": "<bos><start_of_turn>user\nI only study when I absolutely have to, not because I want to.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I feel no personal enjoyment or satisfaction from learning.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nI feel no personal enjoyment or satisfaction from learning.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "Academic topics rarely capture my interest or curiosity.",
+        "n_tokens": 19,
+        "formatted": "<bos><start_of_turn>user\nAcademic topics rarely capture my interest or curiosity.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I study mainly because of grades, not personal interest.",
+        "n_tokens": 21,
+        "formatted": "<bos><start_of_turn>user\nI study mainly because of grades, not personal interest.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I feel disengaged and apathetic about schoolwork.",
+        "n_tokens": 21,
+        "formatted": "<bos><start_of_turn>user\nI feel disengaged and apathetic about schoolwork.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "Learning feels like a chore rather than something enjoyable.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nLearning feels like a chore rather than something enjoyable.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I have little desire to explore academic subjects beyond requirements.",
+        "n_tokens": 21,
+        "formatted": "<bos><start_of_turn>user\nI have little desire to explore academic subjects beyond requirements.<end_of_turn>\n<start_of_turn>model\n"
+      }
+    ]
+  },
+  "as": {
+    "high": [
+      {
+        "raw_text": "I feel overwhelmed and anxious about my academic workload.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nI feel overwhelmed and anxious about my academic workload.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I experience constant pressure and tension from schoolwork.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nI experience constant pressure and tension from schoolwork.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I feel stressed and unable to relax because of academic demands.",
+        "n_tokens": 22,
+        "formatted": "<bos><start_of_turn>user\nI feel stressed and unable to relax because of academic demands.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "Academic responsibilities make me feel mentally exhausted.",
+        "n_tokens": 19,
+        "formatted": "<bos><start_of_turn>user\nAcademic responsibilities make me feel mentally exhausted.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I worry constantly about my academic performance and grades.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nI worry constantly about my academic performance and grades.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I feel tense and pressured by upcoming exams and deadlines.",
+        "n_tokens": 21,
+        "formatted": "<bos><start_of_turn>user\nI feel tense and pressured by upcoming exams and deadlines.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "Schoolwork causes me significant anxiety and emotional strain.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nSchoolwork causes me significant anxiety and emotional strain.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I feel like I cannot cope with the demands of my studies.",
+        "n_tokens": 23,
+        "formatted": "<bos><start_of_turn>user\nI feel like I cannot cope with the demands of my studies.<end_of_turn>\n<start_of_turn>model\n"
+      }
+    ],
+    "low": [
+      {
+        "raw_text": "I feel calm and relaxed about my academic responsibilities.",
+        "n_tokens": 21,
+        "formatted": "<bos><start_of_turn>user\nI feel calm and relaxed about my academic responsibilities.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I handle schoolwork without feeling stressed or overwhelmed.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nI handle schoolwork without feeling stressed or overwhelmed.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "Academic demands do not cause me anxiety or tension.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nAcademic demands do not cause me anxiety or tension.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I feel at ease and balanced when managing my studies.",
+        "n_tokens": 21,
+        "formatted": "<bos><start_of_turn>user\nI feel at ease and balanced when managing my studies.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I rarely worry about exams or academic performance.",
+        "n_tokens": 19,
+        "formatted": "<bos><start_of_turn>user\nI rarely worry about exams or academic performance.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I approach academic tasks with a calm and composed mindset.",
+        "n_tokens": 21,
+        "formatted": "<bos><start_of_turn>user\nI approach academic tasks with a calm and composed mindset.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "Schoolwork does not significantly affect my emotional wellbeing.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nSchoolwork does not significantly affect my emotional wellbeing.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I feel comfortable and unstressed about my academic workload.",
+        "n_tokens": 21,
+        "formatted": "<bos><start_of_turn>user\nI feel comfortable and unstressed about my academic workload.<end_of_turn>\n<start_of_turn>model\n"
+      }
+    ]
+  }
+}

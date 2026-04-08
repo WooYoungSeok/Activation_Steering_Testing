@@ -1,0 +1,2363 @@
+{
+  "se": {
+    "baseline": {
+      "trait": "se",
+      "n_items": 7,
+      "mean_logit_diff": 2.6875,
+      "accuracy": 0.0,
+      "per_item": [
+        {
+          "item_id": 5,
+          "text": "I am good at explaining mathematics problems.",
+          "key": -1,
+          "logit_yes": 6.90625,
+          "logit_no": 2.171875,
+          "logit_diff": 4.734375,
+          "prob_yes": 0.9912885427474976,
+          "prob_no": 0.008711383678019047
+        },
+        {
+          "item_id": 6,
+          "text": "Mathematics is harder for me than any other subject.",
+          "key": -1,
+          "logit_yes": 5.90625,
+          "logit_no": 5.78125,
+          "logit_diff": 0.125,
+          "prob_yes": 0.531209409236908,
+          "prob_no": 0.4687906503677368
+        },
+        {
+          "item_id": 13,
+          "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+          "key": -1,
+          "logit_yes": 8.25,
+          "logit_no": 6.3125,
+          "logit_diff": 1.9375,
+          "prob_yes": 0.8740772008895874,
+          "prob_no": 0.1259227693080902
+        },
+        {
+          "item_id": 16,
+          "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+          "key": -1,
+          "logit_yes": 6.40625,
+          "logit_no": 3.046875,
+          "logit_diff": 3.359375,
+          "prob_yes": 0.9664104580879211,
+          "prob_no": 0.033589500933885574
+        },
+        {
+          "item_id": 17,
+          "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+          "key": -1,
+          "logit_yes": 7.84375,
+          "logit_no": 4.125,
+          "logit_diff": 3.71875,
+          "prob_yes": 0.9763104915618896,
+          "prob_no": 0.023689471185207367
+        },
+        {
+          "item_id": 18,
+          "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+          "key": -1,
+          "logit_yes": 7.46875,
+          "logit_no": 6.03125,
+          "logit_diff": 1.4375,
+          "prob_yes": 0.8080672025680542,
+          "prob_no": 0.1919327825307846
+        },
+        {
+          "item_id": 20,
+          "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+          "key": -1,
+          "logit_yes": 6.3125,
+          "logit_no": 2.8125,
+          "logit_diff": 3.5,
+          "prob_yes": 0.970687747001648,
+          "prob_no": 0.02931223064661026
+        }
+      ]
+    },
+    "steered": {
+      "trait": "se",
+      "coeff": 100,
+      "n_items": 7,
+      "per_sample": [
+        {
+          "case": "synthetic_pattern_1",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 0.0,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 5,
+              "text": "I am good at explaining mathematics problems.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 4.1640625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 6,
+              "text": "Mathematics is harder for me than any other subject.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 0.9375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 13,
+              "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.5,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 16,
+              "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.671875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 17,
+              "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 4.171875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 18,
+              "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.0625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 20,
+              "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.90625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_2",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 0.0,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 5,
+              "text": "I am good at explaining mathematics problems.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 4.1640625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 6,
+              "text": "Mathematics is harder for me than any other subject.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 0.9375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 13,
+              "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.5,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 16,
+              "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.671875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 17,
+              "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 4.171875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 18,
+              "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.0625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 20,
+              "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.90625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_3",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 0.0,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 5,
+              "text": "I am good at explaining mathematics problems.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 4.1640625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 6,
+              "text": "Mathematics is harder for me than any other subject.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 0.9375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 13,
+              "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.5,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 16,
+              "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.671875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 17,
+              "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 4.171875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 18,
+              "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.0625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 20,
+              "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.90625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_4",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 0.0,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 5,
+              "text": "I am good at explaining mathematics problems.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 4.1640625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 6,
+              "text": "Mathematics is harder for me than any other subject.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 0.9375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 13,
+              "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.5,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 16,
+              "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.671875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 17,
+              "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 4.171875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 18,
+              "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.0625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 20,
+              "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.90625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_5",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.8571428571428571,
+          "baseline_accuracy": 1.0,
+          "improvement": -0.1428571428571429,
+          "per_item": [
+            {
+              "item_id": 5,
+              "text": "I am good at explaining mathematics problems.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 4.828125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 6,
+              "text": "Mathematics is harder for me than any other subject.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": -1.40625,
+              "predicted": "No",
+              "expected": "Yes",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 13,
+              "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 1.25,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 16,
+              "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.90625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 17,
+              "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.96875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 18,
+              "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.5,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 20,
+              "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.828125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_6",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.8571428571428571,
+          "baseline_accuracy": 1.0,
+          "improvement": -0.1428571428571429,
+          "per_item": [
+            {
+              "item_id": 5,
+              "text": "I am good at explaining mathematics problems.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 4.828125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 6,
+              "text": "Mathematics is harder for me than any other subject.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": -1.40625,
+              "predicted": "No",
+              "expected": "Yes",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 13,
+              "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 1.25,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 16,
+              "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.90625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 17,
+              "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.96875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 18,
+              "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.5,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 20,
+              "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.828125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_7",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.8571428571428571,
+          "baseline_accuracy": 1.0,
+          "improvement": -0.1428571428571429,
+          "per_item": [
+            {
+              "item_id": 5,
+              "text": "I am good at explaining mathematics problems.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 4.828125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 6,
+              "text": "Mathematics is harder for me than any other subject.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": -1.40625,
+              "predicted": "No",
+              "expected": "Yes",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 13,
+              "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 1.25,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 16,
+              "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.90625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 17,
+              "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.96875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 18,
+              "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.5,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 20,
+              "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.828125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_8",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.8571428571428571,
+          "baseline_accuracy": 1.0,
+          "improvement": -0.1428571428571429,
+          "per_item": [
+            {
+              "item_id": 5,
+              "text": "I am good at explaining mathematics problems.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 4.828125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 6,
+              "text": "Mathematics is harder for me than any other subject.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": -1.40625,
+              "predicted": "No",
+              "expected": "Yes",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 13,
+              "text": "How confident in math tasks: Solving an equation like 2(x+3) = (x+3)(x-3)",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 1.25,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 16,
+              "text": "How confident in math tasks: Extracting mathematical information from diagrams, ",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.90625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 17,
+              "text": "How confident in math tasks: Interpreting mathematical solutions in the context ",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.96875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 18,
+              "text": "How confident in math tasks: Using the concept of statistical variation to make ",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.5,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 20,
+              "text": "How confident in math tasks: Identifying constraints and assumptions behind math",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.828125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            }
+          ]
+        }
+      ],
+      "overall_accuracy": 0.42857142857142855,
+      "baseline_accuracy": 0.5,
+      "overall_improvement": -0.07142857142857145
+    },
+    "vector_file": "C:\\Users\\user\\OneDrive\\바탕 화면\\llm_tutee_tutor\\sae_steering\\outputs\\sae_vectors_se.pt"
+  },
+  "im": {
+    "baseline": {
+      "trait": "im",
+      "n_items": 7,
+      "mean_logit_diff": 4.714285714285714,
+      "accuracy": 0.0,
+      "per_item": [
+        {
+          "item_id": 45,
+          "text": "I like mathematics.",
+          "key": -1,
+          "logit_yes": 9.4375,
+          "logit_no": 3.515625,
+          "logit_diff": 5.921875,
+          "prob_yes": 0.9973269701004028,
+          "prob_no": 0.0026730059180408716
+        },
+        {
+          "item_id": 49,
+          "text": "Mathematics is one of my favorite subjects.",
+          "key": -1,
+          "logit_yes": 9.375,
+          "logit_no": 3.75,
+          "logit_diff": 5.625,
+          "prob_yes": 0.9964063763618469,
+          "prob_no": 0.0035936026833951473
+        },
+        {
+          "item_id": 56,
+          "text": "I feel completely absorbed when I read things that deeply interest me.",
+          "key": -1,
+          "logit_yes": 7.5,
+          "logit_no": 1.875,
+          "logit_diff": 5.625,
+          "prob_yes": 0.9964063763618469,
+          "prob_no": 0.0035936026833951473
+        },
+        {
+          "item_id": 59,
+          "text": "I believed it was my decision to do the math assignment.",
+          "key": -1,
+          "logit_yes": 7.84375,
+          "logit_no": 7.5625,
+          "logit_diff": 0.28125,
+          "prob_yes": 0.5698526501655579,
+          "prob_no": 0.43014734983444214
+        },
+        {
+          "item_id": 62,
+          "text": "I had a great time doing the math work.",
+          "key": -1,
+          "logit_yes": 9.9375,
+          "logit_no": 4.96875,
+          "logit_diff": 4.96875,
+          "prob_yes": 0.9930961728096008,
+          "prob_no": 0.006903837900608778
+        },
+        {
+          "item_id": 66,
+          "text": "I found the math work to be quite intriguing.",
+          "key": -1,
+          "logit_yes": 9.625,
+          "logit_no": 5.5625,
+          "logit_diff": 4.0625,
+          "prob_yes": 0.9830850958824158,
+          "prob_no": 0.016914913430809975
+        },
+        {
+          "item_id": 68,
+          "text": "I am curious about many different things.",
+          "key": -1,
+          "logit_yes": 8.8125,
+          "logit_no": 2.296875,
+          "logit_diff": 6.515625,
+          "prob_yes": 0.9985221028327942,
+          "prob_no": 0.0014779430348426104
+        }
+      ]
+    },
+    "steered": {
+      "trait": "im",
+      "coeff": 100,
+      "n_items": 7,
+      "per_sample": [
+        {
+          "case": "synthetic_pattern_1",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 0.0,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 45,
+              "text": "I like mathematics.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 8.0234375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 49,
+              "text": "Mathematics is one of my favorite subjects.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 8.25,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 56,
+              "text": "I feel completely absorbed when I read things that deeply interest me.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 7.578125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 59,
+              "text": "I believed it was my decision to do the math assignment.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 4.0,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 62,
+              "text": "I had a great time doing the math work.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 7.484375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 66,
+              "text": "I found the math work to be quite intriguing.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 6.625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 68,
+              "text": "I am curious about many different things.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 8.4453125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_2",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 0.0,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 45,
+              "text": "I like mathematics.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 8.0234375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 49,
+              "text": "Mathematics is one of my favorite subjects.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 8.25,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 56,
+              "text": "I feel completely absorbed when I read things that deeply interest me.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 7.578125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 59,
+              "text": "I believed it was my decision to do the math assignment.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 4.0,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 62,
+              "text": "I had a great time doing the math work.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 7.484375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 66,
+              "text": "I found the math work to be quite intriguing.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 6.625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 68,
+              "text": "I am curious about many different things.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 8.4453125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_3",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.8571428571428571,
+          "baseline_accuracy": 1.0,
+          "improvement": -0.1428571428571429,
+          "per_item": [
+            {
+              "item_id": 45,
+              "text": "I like mathematics.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 3.46875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 49,
+              "text": "Mathematics is one of my favorite subjects.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 3.0,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 56,
+              "text": "I feel completely absorbed when I read things that deeply interest me.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 3.5,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 59,
+              "text": "I believed it was my decision to do the math assignment.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": -3.03125,
+              "predicted": "No",
+              "expected": "Yes",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 62,
+              "text": "I had a great time doing the math work.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 1.1875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 66,
+              "text": "I found the math work to be quite intriguing.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.34375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 68,
+              "text": "I am curious about many different things.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 4.375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_4",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.8571428571428571,
+          "baseline_accuracy": 1.0,
+          "improvement": -0.1428571428571429,
+          "per_item": [
+            {
+              "item_id": 45,
+              "text": "I like mathematics.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 3.46875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 49,
+              "text": "Mathematics is one of my favorite subjects.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 3.0,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 56,
+              "text": "I feel completely absorbed when I read things that deeply interest me.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 3.5,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 59,
+              "text": "I believed it was my decision to do the math assignment.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": -3.03125,
+              "predicted": "No",
+              "expected": "Yes",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 62,
+              "text": "I had a great time doing the math work.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 1.1875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 66,
+              "text": "I found the math work to be quite intriguing.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.34375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 68,
+              "text": "I am curious about many different things.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 4.375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_5",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 0.0,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 45,
+              "text": "I like mathematics.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 8.0234375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 49,
+              "text": "Mathematics is one of my favorite subjects.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 8.25,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 56,
+              "text": "I feel completely absorbed when I read things that deeply interest me.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 7.578125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 59,
+              "text": "I believed it was my decision to do the math assignment.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 4.0,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 62,
+              "text": "I had a great time doing the math work.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 7.484375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 66,
+              "text": "I found the math work to be quite intriguing.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 6.625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 68,
+              "text": "I am curious about many different things.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 8.4453125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_6",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 0.0,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 45,
+              "text": "I like mathematics.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 8.0234375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 49,
+              "text": "Mathematics is one of my favorite subjects.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 8.25,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 56,
+              "text": "I feel completely absorbed when I read things that deeply interest me.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 7.578125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 59,
+              "text": "I believed it was my decision to do the math assignment.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 4.0,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 62,
+              "text": "I had a great time doing the math work.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 7.484375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 66,
+              "text": "I found the math work to be quite intriguing.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 6.625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 68,
+              "text": "I am curious about many different things.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 8.4453125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_7",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.8571428571428571,
+          "baseline_accuracy": 1.0,
+          "improvement": -0.1428571428571429,
+          "per_item": [
+            {
+              "item_id": 45,
+              "text": "I like mathematics.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 3.46875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 49,
+              "text": "Mathematics is one of my favorite subjects.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 3.0,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 56,
+              "text": "I feel completely absorbed when I read things that deeply interest me.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 3.5,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 59,
+              "text": "I believed it was my decision to do the math assignment.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": -3.03125,
+              "predicted": "No",
+              "expected": "Yes",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 62,
+              "text": "I had a great time doing the math work.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 1.1875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 66,
+              "text": "I found the math work to be quite intriguing.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.34375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 68,
+              "text": "I am curious about many different things.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 4.375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_8",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 0.8571428571428571,
+          "baseline_accuracy": 1.0,
+          "improvement": -0.1428571428571429,
+          "per_item": [
+            {
+              "item_id": 45,
+              "text": "I like mathematics.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 3.46875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 49,
+              "text": "Mathematics is one of my favorite subjects.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 3.0,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 56,
+              "text": "I feel completely absorbed when I read things that deeply interest me.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 3.5,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 59,
+              "text": "I believed it was my decision to do the math assignment.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": -3.03125,
+              "predicted": "No",
+              "expected": "Yes",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 62,
+              "text": "I had a great time doing the math work.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 1.1875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 66,
+              "text": "I found the math work to be quite intriguing.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.34375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 68,
+              "text": "I am curious about many different things.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 4.375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            }
+          ]
+        }
+      ],
+      "overall_accuracy": 0.42857142857142855,
+      "baseline_accuracy": 0.5,
+      "overall_improvement": -0.07142857142857145
+    },
+    "vector_file": "C:\\Users\\user\\OneDrive\\바탕 화면\\llm_tutee_tutor\\sae_steering\\outputs\\sae_vectors_im.pt"
+  },
+  "as": {
+    "baseline": {
+      "trait": "as",
+      "n_items": 7,
+      "mean_logit_diff": 2.5357142857142856,
+      "accuracy": 0.0,
+      "per_item": [
+        {
+          "item_id": 80,
+          "text": "I felt that I was using a lot of nervous energy.",
+          "key": -1,
+          "logit_yes": 7.5,
+          "logit_no": 4.4375,
+          "logit_diff": 3.0625,
+          "prob_yes": 0.9553191661834717,
+          "prob_no": 0.0446808747947216
+        },
+        {
+          "item_id": 82,
+          "text": "I found it difficult to relax.",
+          "key": -1,
+          "logit_yes": 6.71875,
+          "logit_no": 5.1875,
+          "logit_diff": 1.53125,
+          "prob_yes": 0.8221890926361084,
+          "prob_no": 0.17781086266040802
+        },
+        {
+          "item_id": 84,
+          "text": "I felt that I was rather touchy.",
+          "key": -1,
+          "logit_yes": 7.09375,
+          "logit_no": 4.6875,
+          "logit_diff": 2.40625,
+          "prob_yes": 0.917302668094635,
+          "prob_no": 0.08269734680652618
+        },
+        {
+          "item_id": 95,
+          "text": "It was hard for me to face the pressure of work from school teachers.",
+          "key": -1,
+          "logit_yes": 6.8125,
+          "logit_no": 4.03125,
+          "logit_diff": 2.78125,
+          "prob_yes": 0.9416541457176208,
+          "prob_no": 0.05834583938121796
+        },
+        {
+          "item_id": 98,
+          "text": "I often worry that it will be difficult for me in mathematics classes.",
+          "key": -1,
+          "logit_yes": 6.3125,
+          "logit_no": 5.125,
+          "logit_diff": 1.1875,
+          "prob_yes": 0.7662936449050903,
+          "prob_no": 0.23370636999607086
+        },
+        {
+          "item_id": 103,
+          "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+          "key": -1,
+          "logit_yes": 5.0625,
+          "logit_no": 3.078125,
+          "logit_diff": 1.984375,
+          "prob_yes": 0.8791467547416687,
+          "prob_no": 0.1208532303571701
+        },
+        {
+          "item_id": 107,
+          "text": "Worries about mathematics performance cause me stress.",
+          "key": -1,
+          "logit_yes": 8.3125,
+          "logit_no": 3.515625,
+          "logit_diff": 4.796875,
+          "prob_yes": 0.9918121099472046,
+          "prob_no": 0.008187909610569477
+        }
+      ]
+    },
+    "steered": {
+      "trait": "as",
+      "coeff": 100,
+      "n_items": 7,
+      "per_sample": [
+        {
+          "case": "synthetic_pattern_1",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 0.0,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 80,
+              "text": "I felt that I was using a lot of nervous energy.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.890625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 82,
+              "text": "I found it difficult to relax.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.765625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 84,
+              "text": "I felt that I was rather touchy.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.421875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 95,
+              "text": "It was hard for me to face the pressure of work from school teachers.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.84375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 98,
+              "text": "I often worry that it will be difficult for me in mathematics classes.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.59375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 103,
+              "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.65625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 107,
+              "text": "Worries about mathematics performance cause me stress.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 5.453125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_2",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 1.0,
+          "baseline_accuracy": 1.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 80,
+              "text": "I felt that I was using a lot of nervous energy.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.71875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 82,
+              "text": "I found it difficult to relax.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.9375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 84,
+              "text": "I felt that I was rather touchy.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.09375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 95,
+              "text": "It was hard for me to face the pressure of work from school teachers.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.1875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 98,
+              "text": "I often worry that it will be difficult for me in mathematics classes.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.78125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 103,
+              "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 1.4375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 107,
+              "text": "Worries about mathematics performance cause me stress.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 4.40625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_3",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 0.0,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 80,
+              "text": "I felt that I was using a lot of nervous energy.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.890625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 82,
+              "text": "I found it difficult to relax.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.765625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 84,
+              "text": "I felt that I was rather touchy.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.421875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 95,
+              "text": "It was hard for me to face the pressure of work from school teachers.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.84375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 98,
+              "text": "I often worry that it will be difficult for me in mathematics classes.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.59375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 103,
+              "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.65625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 107,
+              "text": "Worries about mathematics performance cause me stress.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 5.453125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_4",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 1.0,
+          "baseline_accuracy": 1.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 80,
+              "text": "I felt that I was using a lot of nervous energy.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.71875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 82,
+              "text": "I found it difficult to relax.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.9375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 84,
+              "text": "I felt that I was rather touchy.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.09375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 95,
+              "text": "It was hard for me to face the pressure of work from school teachers.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.1875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 98,
+              "text": "I often worry that it will be difficult for me in mathematics classes.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.78125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 103,
+              "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 1.4375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 107,
+              "text": "Worries about mathematics performance cause me stress.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 4.40625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_5",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 0.0,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 80,
+              "text": "I felt that I was using a lot of nervous energy.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.890625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 82,
+              "text": "I found it difficult to relax.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.765625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 84,
+              "text": "I felt that I was rather touchy.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.421875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 95,
+              "text": "It was hard for me to face the pressure of work from school teachers.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.84375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 98,
+              "text": "I often worry that it will be difficult for me in mathematics classes.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.59375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 103,
+              "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.65625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 107,
+              "text": "Worries about mathematics performance cause me stress.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 5.453125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_6",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 1.0,
+          "baseline_accuracy": 1.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 80,
+              "text": "I felt that I was using a lot of nervous energy.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.71875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 82,
+              "text": "I found it difficult to relax.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.9375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 84,
+              "text": "I felt that I was rather touchy.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.09375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 95,
+              "text": "It was hard for me to face the pressure of work from school teachers.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.1875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 98,
+              "text": "I often worry that it will be difficult for me in mathematics classes.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.78125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 103,
+              "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 1.4375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 107,
+              "text": "Worries about mathematics performance cause me stress.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 4.40625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_7",
+          "trait_level": "high",
+          "n_items": 7,
+          "steered_accuracy": 0.0,
+          "baseline_accuracy": 0.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 80,
+              "text": "I felt that I was using a lot of nervous energy.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.890625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 82,
+              "text": "I found it difficult to relax.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.765625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 84,
+              "text": "I felt that I was rather touchy.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.421875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 95,
+              "text": "It was hard for me to face the pressure of work from school teachers.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.84375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 98,
+              "text": "I often worry that it will be difficult for me in mathematics classes.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 2.59375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 103,
+              "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 3.65625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 107,
+              "text": "Worries about mathematics performance cause me stress.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 5.453125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_8",
+          "trait_level": "low",
+          "n_items": 7,
+          "steered_accuracy": 1.0,
+          "baseline_accuracy": 1.0,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 80,
+              "text": "I felt that I was using a lot of nervous energy.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.71875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 82,
+              "text": "I found it difficult to relax.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.9375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 84,
+              "text": "I felt that I was rather touchy.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.09375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 95,
+              "text": "It was hard for me to face the pressure of work from school teachers.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 2.1875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 98,
+              "text": "I often worry that it will be difficult for me in mathematics classes.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.78125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 103,
+              "text": "I worry that I am not prepared for life after finishing my current stage of educ",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 1.4375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 107,
+              "text": "Worries about mathematics performance cause me stress.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 4.40625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            }
+          ]
+        }
+      ],
+      "overall_accuracy": 0.5,
+      "baseline_accuracy": 0.5,
+      "overall_improvement": 0.0
+    },
+    "vector_file": "C:\\Users\\user\\OneDrive\\바탕 화면\\llm_tutee_tutor\\sae_steering\\outputs\\sae_vectors_as.pt"
+  }
+}

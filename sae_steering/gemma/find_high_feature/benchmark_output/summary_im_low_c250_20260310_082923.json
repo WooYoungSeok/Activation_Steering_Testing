@@ -1,0 +1,25 @@
+{
+  "timestamp": "20260310_082923",
+  "model": "google/gemma-2-2b-it",
+  "steering": "im_low_c250",
+  "results": {
+    "gsm8k": {
+      "n": 271,
+      "base_accuracy": 0.6605,
+      "steered_accuracy": 0.4686,
+      "delta": -0.1919
+    },
+    "svamp": {
+      "n": 268,
+      "base_accuracy": 0.7799,
+      "steered_accuracy": 0.7276,
+      "delta": -0.0522
+    },
+    "mmlu": {
+      "n": 267,
+      "base_accuracy": 0.3858,
+      "steered_accuracy": 0.2734,
+      "delta": -0.1124
+    }
+  }
+}

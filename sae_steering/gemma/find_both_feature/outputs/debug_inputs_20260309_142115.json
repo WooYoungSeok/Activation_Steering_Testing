@@ -1,0 +1,260 @@
+{
+  "se": {
+    "high": [
+      {
+        "raw_text": "Even though there are many school assignments, I can finish them on time.",
+        "n_tokens": 25,
+        "formatted": "<bos><start_of_turn>user\nEven though there are many school assignments, I can finish them on time.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I am capable of completing difficult tasks.",
+        "n_tokens": 18,
+        "formatted": "<bos><start_of_turn>user\nI am capable of completing difficult tasks.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I know how to schedule my time to accomplish my tasks.",
+        "n_tokens": 22,
+        "formatted": "<bos><start_of_turn>user\nI know how to schedule my time to accomplish my tasks.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I know how to study to perform well on tests.",
+        "n_tokens": 21,
+        "formatted": "<bos><start_of_turn>user\nI know how to study to perform well on tests.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I am good at finding information and writing academic assignments.",
+        "n_tokens": 21,
+        "formatted": "<bos><start_of_turn>user\nI am good at finding information and writing academic assignments.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I am a very good student.",
+        "n_tokens": 17,
+        "formatted": "<bos><start_of_turn>user\nI am a very good student.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I usually do very well in school and at academic tasks.",
+        "n_tokens": 22,
+        "formatted": "<bos><start_of_turn>user\nI usually do very well in school and at academic tasks.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I understand my academic tasks.",
+        "n_tokens": 16,
+        "formatted": "<bos><start_of_turn>user\nI understand my academic tasks.<end_of_turn>\n<start_of_turn>model\n"
+      }
+    ],
+    "low": [
+      {
+        "raw_text": "I feel that I have no ability to keep things unforgotten.",
+        "n_tokens": 23,
+        "formatted": "<bos><start_of_turn>user\nI feel that I have no ability to keep things unforgotten.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I fail to find out the necessary sources for my study.",
+        "n_tokens": 22,
+        "formatted": "<bos><start_of_turn>user\nI fail to find out the necessary sources for my study.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I can't express ideas well while attending examinations.",
+        "n_tokens": 21,
+        "formatted": "<bos><start_of_turn>user\nI can't express ideas well while attending examinations.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "Often I fail to comprehend the actual meaning of what I study.",
+        "n_tokens": 23,
+        "formatted": "<bos><start_of_turn>user\nOften I fail to comprehend the actual meaning of what I study.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I may not clarify doubts from my teachers while in class.",
+        "n_tokens": 22,
+        "formatted": "<bos><start_of_turn>user\nI may not clarify doubts from my teachers while in class.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I experience that I am weak in understanding the classes of my teachers.",
+        "n_tokens": 24,
+        "formatted": "<bos><start_of_turn>user\nI experience that I am weak in understanding the classes of my teachers.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "When I study a new concept, I can't recall the related knowledge from earlier classes.",
+        "n_tokens": 29,
+        "formatted": "<bos><start_of_turn>user\nWhen I study a new concept, I can't recall the related knowledge from earlier classes.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I can't deal efficiently with the unexpected problems in my study.",
+        "n_tokens": 24,
+        "formatted": "<bos><start_of_turn>user\nI can't deal efficiently with the unexpected problems in my study.<end_of_turn>\n<start_of_turn>model\n"
+      }
+    ]
+  },
+  "im": {
+    "high": [
+      {
+        "raw_text": "I feel pleasure when I surpass myself in my studies.",
+        "n_tokens": 21,
+        "formatted": "<bos><start_of_turn>user\nI feel pleasure when I surpass myself in my studies.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I experience pleasure when I read subjects that I find interesting.",
+        "n_tokens": 22,
+        "formatted": "<bos><start_of_turn>user\nI experience pleasure when I read subjects that I find interesting.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I was thinking about how much I appreciated the math task while I worked on it.",
+        "n_tokens": 27,
+        "formatted": "<bos><start_of_turn>user\nI was thinking about how much I appreciated the math task while I worked on it.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I am more curious than most people I know.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nI am more curious than most people I know.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I spend time to find more information about things that interest me.",
+        "n_tokens": 23,
+        "formatted": "<bos><start_of_turn>user\nI spend time to find more information about things that interest me.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I like learning new things.",
+        "n_tokens": 16,
+        "formatted": "<bos><start_of_turn>user\nI like learning new things.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I enjoy thinking about new ways to solve problems.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nI enjoy thinking about new ways to solve problems.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I enjoyed learning by myself.",
+        "n_tokens": 16,
+        "formatted": "<bos><start_of_turn>user\nI enjoyed learning by myself.<end_of_turn>\n<start_of_turn>model\n"
+      }
+    ],
+    "low": [
+      {
+        "raw_text": "I thought the task was very boring.",
+        "n_tokens": 18,
+        "formatted": "<bos><start_of_turn>user\nI thought the task was very boring.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I didn't really have a choice about doing the task.",
+        "n_tokens": 23,
+        "formatted": "<bos><start_of_turn>user\nI didn't really have a choice about doing the task.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I felt like I had to do the task.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nI felt like I had to do the task.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I did the task because I had no choice.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nI did the task because I had no choice.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I really did not have a choice about doing this activity.",
+        "n_tokens": 22,
+        "formatted": "<bos><start_of_turn>user\nI really did not have a choice about doing this activity.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I felt like I had no choice but to do this activity.",
+        "n_tokens": 23,
+        "formatted": "<bos><start_of_turn>user\nI felt like I had no choice but to do this activity.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I did this activity because I had to.",
+        "n_tokens": 19,
+        "formatted": "<bos><start_of_turn>user\nI did this activity because I had to.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I felt like it was not my own choice to do this activity.",
+        "n_tokens": 24,
+        "formatted": "<bos><start_of_turn>user\nI felt like it was not my own choice to do this activity.<end_of_turn>\n<start_of_turn>model\n"
+      }
+    ]
+  },
+  "as": {
+    "high": [
+      {
+        "raw_text": "I have done my schoolwork to the fullest, but my grades are still bad; because of that, it took me a long time to get excited again.",
+        "n_tokens": 42,
+        "formatted": "<bos><start_of_turn>user\nI have done my schoolwork to the fullest, but my grades are still bad; because of that, it took me a long time to get excited again.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "It is very difficult to accept when you experience failure to achieve academic achievement.",
+        "n_tokens": 25,
+        "formatted": "<bos><start_of_turn>user\nIt is very difficult to accept when you experience failure to achieve academic achievement.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "Poor grades on schoolwork have affected my confidence.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nPoor grades on schoolwork have affected my confidence.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I evaluate myself when I get an unsatisfactory grade.",
+        "n_tokens": 20,
+        "formatted": "<bos><start_of_turn>user\nI evaluate myself when I get an unsatisfactory grade.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "When I have difficulty doing schoolwork, it is very difficult for me to find a solution.",
+        "n_tokens": 29,
+        "formatted": "<bos><start_of_turn>user\nWhen I have difficulty doing schoolwork, it is very difficult for me to find a solution.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "For me, doing difficult school assignments is a precious life experience.",
+        "n_tokens": 23,
+        "formatted": "<bos><start_of_turn>user\nFor me, doing difficult school assignments is a precious life experience.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "Study stress has taken over me, so I am lazy to study and do assignments.",
+        "n_tokens": 27,
+        "formatted": "<bos><start_of_turn>user\nStudy stress has taken over me, so I am lazy to study and do assignments.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "The pressure of the current assignments makes me not sure I can complete the existing subject scores.",
+        "n_tokens": 28,
+        "formatted": "<bos><start_of_turn>user\nThe pressure of the current assignments makes me not sure I can complete the existing subject scores.<end_of_turn>\n<start_of_turn>model\n"
+      }
+    ],
+    "low": [
+      {
+        "raw_text": "For me, doing difficult school assignments is a precious life experience.",
+        "n_tokens": 23,
+        "formatted": "<bos><start_of_turn>user\nFor me, doing difficult school assignments is a precious life experience.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "The time allocated to classes and academic work is enough.",
+        "n_tokens": 21,
+        "formatted": "<bos><start_of_turn>user\nThe time allocated to classes and academic work is enough.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I have enough time to relax after work.",
+        "n_tokens": 19,
+        "formatted": "<bos><start_of_turn>user\nI have enough time to relax after work.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "It does not matter to me when the lecturer teaches with a method I do not like.",
+        "n_tokens": 28,
+        "formatted": "<bos><start_of_turn>user\nIt does not matter to me when the lecturer teaches with a method I do not like.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "I stay calm when facing the exam period.",
+        "n_tokens": 19,
+        "formatted": "<bos><start_of_turn>user\nI stay calm when facing the exam period.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "It doesn't matter to me when there is an impromptu exam.",
+        "n_tokens": 24,
+        "formatted": "<bos><start_of_turn>user\nIt doesn't matter to me when there is an impromptu exam.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "My blood pressure is normal even though I am facing exams.",
+        "n_tokens": 22,
+        "formatted": "<bos><start_of_turn>user\nMy blood pressure is normal even though I am facing exams.<end_of_turn>\n<start_of_turn>model\n"
+      },
+      {
+        "raw_text": "When group work is required, I don't worry when I get members I don't know well.",
+        "n_tokens": 32,
+        "formatted": "<bos><start_of_turn>user\nWhen group work is required, I don't worry when I get members I don't know well.<end_of_turn>\n<start_of_turn>model\n"
+      }
+    ]
+  }
+}

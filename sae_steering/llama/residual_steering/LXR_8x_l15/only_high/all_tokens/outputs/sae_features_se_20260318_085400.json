@@ -1,0 +1,110 @@
+{
+  "trait": "se",
+  "trait_name": "Self-Efficacy",
+  "sae_release": "llama_scope_lxr_8x",
+  "sae_id": "l15r_8x",
+  "timestamp": "20260318_085400",
+  "top_k": 20,
+  "features": [
+    {
+      "index": 24295,
+      "score": 0.024594441056251526,
+      "high_mean_act": 0.024594441056251526
+    },
+    {
+      "index": 20229,
+      "score": 0.022158104926347733,
+      "high_mean_act": 0.022158104926347733
+    },
+    {
+      "index": 26035,
+      "score": 0.020445138216018677,
+      "high_mean_act": 0.020445138216018677
+    },
+    {
+      "index": 23081,
+      "score": 0.019801240414381027,
+      "high_mean_act": 0.019801240414381027
+    },
+    {
+      "index": 4240,
+      "score": 0.013382410630583763,
+      "high_mean_act": 0.013382410630583763
+    },
+    {
+      "index": 434,
+      "score": 0.0065419175662100315,
+      "high_mean_act": 0.0065419175662100315
+    },
+    {
+      "index": 12046,
+      "score": 0.0,
+      "high_mean_act": 0.0
+    },
+    {
+      "index": 12047,
+      "score": 0.0,
+      "high_mean_act": 0.0
+    },
+    {
+      "index": 12045,
+      "score": 0.0,
+      "high_mean_act": 0.0
+    },
+    {
+      "index": 12043,
+      "score": 0.0,
+      "high_mean_act": 0.0
+    },
+    {
+      "index": 12032,
+      "score": 0.0,
+      "high_mean_act": 0.0
+    },
+    {
+      "index": 12033,
+      "score": 0.0,
+      "high_mean_act": 0.0
+    },
+    {
+      "index": 12034,
+      "score": 0.0,
+      "high_mean_act": 0.0
+    },
+    {
+      "index": 12051,
+      "score": 0.0,
+      "high_mean_act": 0.0
+    },
+    {
+      "index": 12054,
+      "score": 0.0,
+      "high_mean_act": 0.0
+    },
+    {
+      "index": 12052,
+      "score": 0.0,
+      "high_mean_act": 0.0
+    },
+    {
+      "index": 12053,
+      "score": 0.0,
+      "high_mean_act": 0.0
+    },
+    {
+      "index": 12055,
+      "score": 0.0,
+      "high_mean_act": 0.0
+    },
+    {
+      "index": 12040,
+      "score": 0.0,
+      "high_mean_act": 0.0
+    },
+    {
+      "index": 12041,
+      "score": 0.0,
+      "high_mean_act": 0.0
+    }
+  ]
+}

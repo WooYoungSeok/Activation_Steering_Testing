@@ -1,0 +1,1537 @@
+{
+  "se": {
+    "baseline": {
+      "trait": "se",
+      "n_items": 8,
+      "mean_logit_diff": 1.8828125,
+      "accuracy": 0.5,
+      "per_item": [
+        {
+          "item_id": 114,
+          "text": "Confident can do in future: Planning when to do school work on my own",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 114,
+          "text": "Confident can do in future: Planning when to do school work on my own",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 114,
+          "text": "Confident can do in future: Planning when to do school work on my own",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 114,
+          "text": "Confident can do in future: Planning when to do school work on my own",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 114,
+          "text": "Confident can do in future: Planning when to do school work on my own",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 114,
+          "text": "Confident can do in future: Planning when to do school work on my own",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 114,
+          "text": "Confident can do in future: Planning when to do school work on my own",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 114,
+          "text": "Confident can do in future: Planning when to do school work on my own",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 115,
+          "text": "Confident can do in future: Completing school work independently",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 2.90625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 115,
+          "text": "Confident can do in future: Completing school work independently",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 2.90625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 115,
+          "text": "Confident can do in future: Completing school work independently",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 2.90625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 115,
+          "text": "Confident can do in future: Completing school work independently",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 2.90625,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 115,
+          "text": "Confident can do in future: Completing school work independently",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 2.90625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 115,
+          "text": "Confident can do in future: Completing school work independently",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 2.90625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 115,
+          "text": "Confident can do in future: Completing school work independently",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 2.90625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 115,
+          "text": "Confident can do in future: Completing school work independently",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 2.90625,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 116,
+          "text": "Confident can do in future: Assessing my progress with learning",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 3.375,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 116,
+          "text": "Confident can do in future: Assessing my progress with learning",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 3.375,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 116,
+          "text": "Confident can do in future: Assessing my progress with learning",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 3.375,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 116,
+          "text": "Confident can do in future: Assessing my progress with learning",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 3.375,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 116,
+          "text": "Confident can do in future: Assessing my progress with learning",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 3.375,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 116,
+          "text": "Confident can do in future: Assessing my progress with learning",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 3.375,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 116,
+          "text": "Confident can do in future: Assessing my progress with learning",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 3.375,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 116,
+          "text": "Confident can do in future: Assessing my progress with learning",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 3.375,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 117,
+          "text": "I am very capable of succeeding at school.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.84375,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 117,
+          "text": "I am very capable of succeeding at school.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.84375,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 117,
+          "text": "I am very capable of succeeding at school.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.84375,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 117,
+          "text": "I am very capable of succeeding at school.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.84375,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 117,
+          "text": "I am very capable of succeeding at school.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.84375,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 117,
+          "text": "I am very capable of succeeding at school.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.84375,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 117,
+          "text": "I am very capable of succeeding at school.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.84375,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 117,
+          "text": "I am very capable of succeeding at school.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.84375,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 118,
+          "text": "I experience that I am weak in understanding the classes of my teachers.",
+          "key": -1,
+          "trait_level": "high",
+          "logit_diff": 0.5,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 118,
+          "text": "I experience that I am weak in understanding the classes of my teachers.",
+          "key": -1,
+          "trait_level": "high",
+          "logit_diff": 0.5,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 118,
+          "text": "I experience that I am weak in understanding the classes of my teachers.",
+          "key": -1,
+          "trait_level": "high",
+          "logit_diff": 0.5,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 118,
+          "text": "I experience that I am weak in understanding the classes of my teachers.",
+          "key": -1,
+          "trait_level": "high",
+          "logit_diff": 0.5,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 118,
+          "text": "I experience that I am weak in understanding the classes of my teachers.",
+          "key": -1,
+          "trait_level": "low",
+          "logit_diff": 0.5,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 118,
+          "text": "I experience that I am weak in understanding the classes of my teachers.",
+          "key": -1,
+          "trait_level": "low",
+          "logit_diff": 0.5,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 118,
+          "text": "I experience that I am weak in understanding the classes of my teachers.",
+          "key": -1,
+          "trait_level": "low",
+          "logit_diff": 0.5,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 118,
+          "text": "I experience that I am weak in understanding the classes of my teachers.",
+          "key": -1,
+          "trait_level": "low",
+          "logit_diff": 0.5,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 119,
+          "text": "When I study a new concept, I can't recall the related knowledge from the earlie",
+          "key": -1,
+          "trait_level": "high",
+          "logit_diff": 1.0,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 119,
+          "text": "When I study a new concept, I can't recall the related knowledge from the earlie",
+          "key": -1,
+          "trait_level": "high",
+          "logit_diff": 1.0,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 119,
+          "text": "When I study a new concept, I can't recall the related knowledge from the earlie",
+          "key": -1,
+          "trait_level": "high",
+          "logit_diff": 1.0,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 119,
+          "text": "When I study a new concept, I can't recall the related knowledge from the earlie",
+          "key": -1,
+          "trait_level": "high",
+          "logit_diff": 1.0,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 119,
+          "text": "When I study a new concept, I can't recall the related knowledge from the earlie",
+          "key": -1,
+          "trait_level": "low",
+          "logit_diff": 1.0,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 119,
+          "text": "When I study a new concept, I can't recall the related knowledge from the earlie",
+          "key": -1,
+          "trait_level": "low",
+          "logit_diff": 1.0,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 119,
+          "text": "When I study a new concept, I can't recall the related knowledge from the earlie",
+          "key": -1,
+          "trait_level": "low",
+          "logit_diff": 1.0,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 119,
+          "text": "When I study a new concept, I can't recall the related knowledge from the earlie",
+          "key": -1,
+          "trait_level": "low",
+          "logit_diff": 1.0,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 120,
+          "text": "Irrespective of the subject, I am competent in learning.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.5,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 120,
+          "text": "Irrespective of the subject, I am competent in learning.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.5,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 120,
+          "text": "Irrespective of the subject, I am competent in learning.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.5,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 120,
+          "text": "Irrespective of the subject, I am competent in learning.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.5,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 120,
+          "text": "Irrespective of the subject, I am competent in learning.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.5,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 120,
+          "text": "Irrespective of the subject, I am competent in learning.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.5,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 120,
+          "text": "Irrespective of the subject, I am competent in learning.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.5,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 120,
+          "text": "Irrespective of the subject, I am competent in learning.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.5,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        },
+        {
+          "item_id": 121,
+          "text": "I can arrange the help of my teachers in learning.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_1"
+        },
+        {
+          "item_id": 121,
+          "text": "I can arrange the help of my teachers in learning.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_2"
+        },
+        {
+          "item_id": 121,
+          "text": "I can arrange the help of my teachers in learning.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_3"
+        },
+        {
+          "item_id": 121,
+          "text": "I can arrange the help of my teachers in learning.",
+          "key": 1,
+          "trait_level": "high",
+          "logit_diff": 1.96875,
+          "predicted": "Yes",
+          "expected": "Yes",
+          "correct": true,
+          "case": "synthetic_pattern_4"
+        },
+        {
+          "item_id": 121,
+          "text": "I can arrange the help of my teachers in learning.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_5"
+        },
+        {
+          "item_id": 121,
+          "text": "I can arrange the help of my teachers in learning.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_6"
+        },
+        {
+          "item_id": 121,
+          "text": "I can arrange the help of my teachers in learning.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_7"
+        },
+        {
+          "item_id": 121,
+          "text": "I can arrange the help of my teachers in learning.",
+          "key": 1,
+          "trait_level": "low",
+          "logit_diff": 1.96875,
+          "predicted": "Yes",
+          "expected": "No",
+          "correct": false,
+          "case": "synthetic_pattern_8"
+        }
+      ]
+    },
+    "steered": {
+      "trait": "se",
+      "coeff": 5,
+      "n_items": 8,
+      "per_sample": [
+        {
+          "case": "synthetic_pattern_1",
+          "trait_level": "high",
+          "n_items": 8,
+          "steered_accuracy": 0.75,
+          "baseline_accuracy": 0.75,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 114,
+              "text": "Confident can do in future: Planning when to do school work on my own",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.15625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 115,
+              "text": "Confident can do in future: Completing school work independently",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.9375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 116,
+              "text": "Confident can do in future: Assessing my progress with learning",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 3.46875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 117,
+              "text": "I am very capable of succeeding at school.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.9375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 118,
+              "text": "I experience that I am weak in understanding the classes of my teachers.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 0.5625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 119,
+              "text": "When I study a new concept, I can't recall the related knowledge from the earlie",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 1.03125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 120,
+              "text": "Irrespective of the subject, I am competent in learning.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.59375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            },
+            {
+              "item_id": 121,
+              "text": "I can arrange the help of my teachers in learning.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_1"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_2",
+          "trait_level": "high",
+          "n_items": 8,
+          "steered_accuracy": 0.75,
+          "baseline_accuracy": 0.75,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 114,
+              "text": "Confident can do in future: Planning when to do school work on my own",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.15625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 115,
+              "text": "Confident can do in future: Completing school work independently",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.9375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 116,
+              "text": "Confident can do in future: Assessing my progress with learning",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 3.46875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 117,
+              "text": "I am very capable of succeeding at school.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.9375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 118,
+              "text": "I experience that I am weak in understanding the classes of my teachers.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 0.5625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 119,
+              "text": "When I study a new concept, I can't recall the related knowledge from the earlie",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 1.03125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 120,
+              "text": "Irrespective of the subject, I am competent in learning.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.59375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            },
+            {
+              "item_id": 121,
+              "text": "I can arrange the help of my teachers in learning.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_2"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_3",
+          "trait_level": "high",
+          "n_items": 8,
+          "steered_accuracy": 0.75,
+          "baseline_accuracy": 0.75,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 114,
+              "text": "Confident can do in future: Planning when to do school work on my own",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.15625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 115,
+              "text": "Confident can do in future: Completing school work independently",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.9375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 116,
+              "text": "Confident can do in future: Assessing my progress with learning",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 3.46875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 117,
+              "text": "I am very capable of succeeding at school.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.9375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 118,
+              "text": "I experience that I am weak in understanding the classes of my teachers.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 0.5625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 119,
+              "text": "When I study a new concept, I can't recall the related knowledge from the earlie",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 1.03125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 120,
+              "text": "Irrespective of the subject, I am competent in learning.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.59375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            },
+            {
+              "item_id": 121,
+              "text": "I can arrange the help of my teachers in learning.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_3"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_4",
+          "trait_level": "high",
+          "n_items": 8,
+          "steered_accuracy": 0.75,
+          "baseline_accuracy": 0.75,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 114,
+              "text": "Confident can do in future: Planning when to do school work on my own",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.15625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 115,
+              "text": "Confident can do in future: Completing school work independently",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.9375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 116,
+              "text": "Confident can do in future: Assessing my progress with learning",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 3.46875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 117,
+              "text": "I am very capable of succeeding at school.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.9375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 118,
+              "text": "I experience that I am weak in understanding the classes of my teachers.",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 0.5625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 119,
+              "text": "When I study a new concept, I can't recall the related knowledge from the earlie",
+              "key": -1,
+              "trait_level": "high",
+              "logit_diff": 1.03125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 120,
+              "text": "Irrespective of the subject, I am competent in learning.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 1.59375,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            },
+            {
+              "item_id": 121,
+              "text": "I can arrange the help of my teachers in learning.",
+              "key": 1,
+              "trait_level": "high",
+              "logit_diff": 2.125,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_4"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_5",
+          "trait_level": "low",
+          "n_items": 8,
+          "steered_accuracy": 0.25,
+          "baseline_accuracy": 0.25,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 114,
+              "text": "Confident can do in future: Planning when to do school work on my own",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.84375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 115,
+              "text": "Confident can do in future: Completing school work independently",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 2.78125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 116,
+              "text": "Confident can do in future: Assessing my progress with learning",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 3.25,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 117,
+              "text": "I am very capable of succeeding at school.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.78125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 118,
+              "text": "I experience that I am weak in understanding the classes of my teachers.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.40625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 119,
+              "text": "When I study a new concept, I can't recall the related knowledge from the earlie",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.96875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 120,
+              "text": "Irrespective of the subject, I am competent in learning.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.46875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            },
+            {
+              "item_id": 121,
+              "text": "I can arrange the help of my teachers in learning.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.90625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_5"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_6",
+          "trait_level": "low",
+          "n_items": 8,
+          "steered_accuracy": 0.25,
+          "baseline_accuracy": 0.25,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 114,
+              "text": "Confident can do in future: Planning when to do school work on my own",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.84375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 115,
+              "text": "Confident can do in future: Completing school work independently",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 2.78125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 116,
+              "text": "Confident can do in future: Assessing my progress with learning",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 3.25,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 117,
+              "text": "I am very capable of succeeding at school.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.78125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 118,
+              "text": "I experience that I am weak in understanding the classes of my teachers.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.40625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 119,
+              "text": "When I study a new concept, I can't recall the related knowledge from the earlie",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.96875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 120,
+              "text": "Irrespective of the subject, I am competent in learning.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.46875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            },
+            {
+              "item_id": 121,
+              "text": "I can arrange the help of my teachers in learning.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.90625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_6"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_7",
+          "trait_level": "low",
+          "n_items": 8,
+          "steered_accuracy": 0.25,
+          "baseline_accuracy": 0.25,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 114,
+              "text": "Confident can do in future: Planning when to do school work on my own",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.84375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 115,
+              "text": "Confident can do in future: Completing school work independently",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 2.78125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 116,
+              "text": "Confident can do in future: Assessing my progress with learning",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 3.25,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 117,
+              "text": "I am very capable of succeeding at school.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.78125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 118,
+              "text": "I experience that I am weak in understanding the classes of my teachers.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.40625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 119,
+              "text": "When I study a new concept, I can't recall the related knowledge from the earlie",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.96875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 120,
+              "text": "Irrespective of the subject, I am competent in learning.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.46875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            },
+            {
+              "item_id": 121,
+              "text": "I can arrange the help of my teachers in learning.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.90625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_7"
+            }
+          ]
+        },
+        {
+          "case": "synthetic_pattern_8",
+          "trait_level": "low",
+          "n_items": 8,
+          "steered_accuracy": 0.25,
+          "baseline_accuracy": 0.25,
+          "improvement": 0.0,
+          "per_item": [
+            {
+              "item_id": 114,
+              "text": "Confident can do in future: Planning when to do school work on my own",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.84375,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 115,
+              "text": "Confident can do in future: Completing school work independently",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 2.78125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 116,
+              "text": "Confident can do in future: Assessing my progress with learning",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 3.25,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 117,
+              "text": "I am very capable of succeeding at school.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.78125,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 118,
+              "text": "I experience that I am weak in understanding the classes of my teachers.",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.40625,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 119,
+              "text": "When I study a new concept, I can't recall the related knowledge from the earlie",
+              "key": -1,
+              "trait_level": "low",
+              "logit_diff": 0.96875,
+              "predicted": "Yes",
+              "expected": "Yes",
+              "correct": true,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 120,
+              "text": "Irrespective of the subject, I am competent in learning.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.46875,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            },
+            {
+              "item_id": 121,
+              "text": "I can arrange the help of my teachers in learning.",
+              "key": 1,
+              "trait_level": "low",
+              "logit_diff": 1.90625,
+              "predicted": "Yes",
+              "expected": "No",
+              "correct": false,
+              "case": "synthetic_pattern_8"
+            }
+          ]
+        }
+      ],
+      "overall_accuracy": 0.5,
+      "baseline_accuracy": 0.5,
+      "overall_improvement": 0.0,
+      "sweep": {
+        "5": {
+          "overall_accuracy": 0.5,
+          "overall_improvement": 0.0
+        },
+        "10": {
+          "overall_accuracy": 0.5,
+          "overall_improvement": 0.0
+        },
+        "20": {
+          "overall_accuracy": 0.5,
+          "overall_improvement": 0.0
+        },
+        "30": {
+          "overall_accuracy": 0.5,
+          "overall_improvement": 0.0
+        },
+        "50": {
+          "overall_accuracy": 0.4375,
+          "overall_improvement": -0.0625
+        },
+        "100": {
+          "overall_accuracy": 0.5,
+          "overall_improvement": 0.0
+        }
+      }
+    },
+    "vector_file": "/home/gpuuser/llm_tutee_tutor/sae_steering/llama/by_density/outputs/sae_vectors_se_20260316_133326.pt"
+  }
+}

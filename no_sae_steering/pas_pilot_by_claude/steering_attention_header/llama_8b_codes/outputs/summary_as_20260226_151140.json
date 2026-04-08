@@ -1,0 +1,21 @@
+{
+  "timestamp": "20260226_151140",
+  "trait": "as",
+  "trait_name": "Academic Stress",
+  "config": {
+    "model_name": "meta-llama/Meta-Llama-3-8B-Instruct",
+    "num_heads": 48,
+    "train_ratio": 0.6,
+    "num_samples": 8
+  },
+  "probe_stats": {
+    "mean_val_acc": 0.86572265625,
+    "std_val_acc": 0.23652527207561636,
+    "max_val_acc": 1.0,
+    "min_val_acc": 0.0,
+    "mean_train_acc": 0.8959673713235294,
+    "above_random": 0.92578125
+  },
+  "num_intervention_layers": 6,
+  "num_intervention_heads": 48
+}
